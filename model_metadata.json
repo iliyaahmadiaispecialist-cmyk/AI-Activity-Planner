@@ -1,0 +1,49 @@
+{
+    "target": "observed_chosen",
+    "selected_model": "Extra Trees",
+    "input_features": [
+        "city",
+        "num_people",
+        "total_budget_usd",
+        "primary_interest",
+        "nature_affinity",
+        "weekend",
+        "weather",
+        "activity",
+        "setting",
+        "duration_hours",
+        "base_cost_per_person_usd",
+        "budget_per_person_usd",
+        "estimated_total_cost_usd",
+        "budget_remaining_usd"
+    ],
+    "dropped_columns": [
+        "request_id",
+        "activity_tags",
+        "interest_fit",
+        "nature_fit",
+        "group_fit",
+        "budget_fit",
+        "overall_match_score",
+        "country"
+    ],
+    "cross_validation": [
+        {
+            "model": "Extra Trees",
+            "roc_auc_mean": 0.8775583703470776,
+            "roc_auc_std": 0.02092332494180099
+        },
+        {
+            "model": "Random Forest",
+            "roc_auc_mean": 0.8223576058798976,
+            "roc_auc_std": 0.03418397611333053
+        },
+        {
+            "model": "Logistic Regression",
+            "roc_auc_mean": 0.6967234413516988,
+            "roc_auc_std": 0.026441325324175365
+        }
+    ],
+    "training_rows": 800,
+    "testing_rows": 200
+}
