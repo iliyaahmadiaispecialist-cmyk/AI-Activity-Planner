@@ -1,0 +1,1001 @@
+﻿request_id,city,country,num_people,total_budget_usd,primary_interest,nature_affinity,weekend,weather,activity,activity_tags,setting,duration_hours,base_cost_per_person_usd,budget_per_person_usd,estimated_total_cost_usd,budget_remaining_usd,interest_fit,nature_fit,group_fit,budget_fit,overall_match_score,observed_chosen
+1,Ganja,Azerbaijan,1,45,social,medium,1,sunny,Photography walk,art|nature|culture,outdoor,1.6,10,45.0,10.13032327727305,34.86967672272695,0.2,0.75,1,1.0,0.61,0
+2,Baku,Azerbaijan,5,145,adventure,medium,0,cloudy,Restaurant food tour,food|social,indoor,3.4,45,29.0,239.72584278298166,0.0,0.2,0.9,1,0.6048576086611789,0.569,0
+3,Lankaran,Azerbaijan,2,55,food,low,0,mild,Museum visit,culture|history|art,indoor,2.5,12,27.5,23.648614355581522,31.351385644418478,0.2,1.0,1,1.0,0.66,0
+4,Lankaran,Azerbaijan,5,85,culture,medium,0,sunny,Museum visit,culture|history|art,indoor,1.9,12,17.0,60.53783817707548,24.46216182292452,1.0,0.9,1,1.0,0.976,1
+5,Shaki,Azerbaijan,4,40,shopping,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.3,18,10.0,75.24399269097361,0.0,0.2,0.75,1,0.5316039004506264,0.526,0
+6,Qabala,Azerbaijan,6,50,culture,high,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.1,35,8.333333333333334,206.59418749103963,0.0,0.2,1.0,1,0.24202036178858416,0.524,0
+7,Quba,Azerbaijan,2,120,social,medium,1,sunny,Cooking class,food|social|culture,indoor,3.0,35,60.0,68.0112613269915,51.9887386730085,1.0,0.9,1,1.0,0.976,0
+8,Ganja,Azerbaijan,2,20,sports,medium,1,mild,Beach day,nature|relaxation|social,outdoor,4.9,10,10.0,18.8183680323017,1.1816319676983014,0.55,0.75,1,1.0,0.757,0
+9,Ganja,Azerbaijan,6,70,relaxation,low,0,mild,Beach day,nature|relaxation|social,outdoor,4.9,10,11.666666666666666,63.199682736759904,6.800317263240096,1.0,0.45,1,1.0,0.886,1
+10,Ganja,Azerbaijan,8,35,relaxation,low,1,mild,Shopping & cafe day,shopping|food|social,indoor,4.8,25,4.375,199.79412760464635,0.0,0.2,1.0,1,0.17518032396456706,0.512,0
+11,Ganja,Azerbaijan,9,50,history,high,0,mild,City walking tour,culture|history|social,outdoor,3.5,8,5.555555555555555,75.21978764260214,0.0,1.0,1.0,1,0.6647187072312547,0.936,1
+12,Mingachevir,Azerbaijan,10,30,relaxation,high,1,cloudy,Kayaking,adventure|sports|nature,outdoor,3.4,40,3.0,371.85156128304567,0.0,0.2,1.0,1,0.08067735387875546,0.495,0
+13,Lankaran,Azerbaijan,4,65,culture,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.0,18,16.25,73.03471896587338,0.0,0.2,0.75,1,0.889987678741836,0.59,1
+14,Ganja,Azerbaijan,9,25,culture,low,1,mild,Horse riding,nature|adventure|sports,outdoor,1.9,35,2.7777777777777777,321.0134888036174,0.0,0.2,0.45,1,0.07787834739646704,0.384,0
+15,Ganja,Azerbaijan,2,55,adventure,high,1,windy,Museum visit,culture|history|art,indoor,1.6,12,27.5,22.408486286700406,32.59151371329959,0.2,0.75,1,1.0,0.61,0
+16,Ganja,Azerbaijan,3,35,adventure,low,0,rainy,Spa & wellness,relaxation,indoor,3.6,50,11.666666666666666,154.48376931047883,0.0,0.2,1.0,1,0.22656101774457355,0.521,0
+17,Baku,Azerbaijan,10,30,culture,medium,0,sunny,Concert,music|social,indoor,2.5,30,3.0,293.46567361053826,0.0,0.2,0.9,1,0.10222660671316998,0.478,0
+18,Sumqayit,Azerbaijan,6,215,relaxation,medium,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.2,20,35.833333333333336,116.61939407959655,98.38060592040345,1.0,0.75,1,1.0,0.946,1
+19,Baku,Azerbaijan,1,45,sports,low,0,cloudy,City walking tour,culture|history|social,outdoor,2.7,8,45.0,8.372346327016926,36.62765367298307,0.2,0.45,1,1.0,0.55,0
+20,Ganja,Azerbaijan,10,80,nature,low,1,mild,Bowling,sports|social,indoor,2.4,15,8.0,144.14418181461986,0.0,0.55,1.0,1,0.5549998549569344,0.727,0
+21,Qabala,Azerbaijan,3,20,adventure,high,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,30.0,55,6.666666666666667,153.89120727752592,0.0,1.0,1.0,1,0.1299619409959673,0.839,1
+22,Qabala,Azerbaijan,4,35,nature,low,0,sunny,Historical site visit,history|culture|nature,outdoor,2.6,10,8.75,37.40429129162675,0.0,1.0,0.45,1,0.9357215119280988,0.874,1
+23,Baku,Azerbaijan,6,160,nature,high,0,cloudy,Historical site visit,history|culture|nature,outdoor,1.7,10,26.666666666666668,62.626499942450174,97.37350005754982,1.0,1.0,1,1.0,0.996,1
+24,Lankaran,Azerbaijan,3,80,adventure,high,1,sunny,Photography walk,art|nature|culture,outdoor,3.2,10,26.666666666666668,32.298487302825464,47.701512697174536,0.55,1.0,1,1.0,0.807,1
+25,Shaki,Azerbaijan,5,25,sports,medium,0,sunny,Cooking class,food|social|culture,indoor,3.1,35,5.0,174.72616313048155,0.0,0.2,0.9,1,0.14308103349886167,0.486,0
+26,Shaki,Azerbaijan,4,30,shopping,high,0,sunny,Cycling tour,sports|nature|adventure,outdoor,3.3,18,7.5,68.78935182815785,0.0,0.2,1.0,1,0.4361140089667187,0.559,0
+27,Sumqayit,Azerbaijan,11,45,art,low,0,sunny,Bowling,sports|social,indoor,2.3,15,4.090909090909091,174.8676831191408,0.0,0.2,1.0,1,0.25733742906252505,0.526,0
+28,Qabala,Azerbaijan,3,95,history,high,0,cloudy,Spa & wellness,relaxation,indoor,2.7,50,31.666666666666668,149.74359990710485,0.0,0.2,0.75,1,0.6344177651594748,0.544,0
+29,Qabala,Azerbaijan,1,40,history,high,0,mild,Concert,music|social,indoor,3.4,30,40.0,31.31619484548353,8.68380515451647,0.2,0.75,1,1.0,0.61,0
+30,Baku,Azerbaijan,2,130,nature,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,30.0,55,65.0,103.26728921299232,26.732710787007676,1.0,0.75,1,1.0,0.946,1
+31,Qabala,Azerbaijan,3,180,social,high,1,sunny,City walking tour,culture|history|social,outdoor,3.4,8,60.0,22.287606475286207,157.7123935247138,1.0,1.0,1,1.0,0.996,1
+32,Ganja,Azerbaijan,6,45,adventure,medium,0,sunny,Photography walk,art|nature|culture,outdoor,2.8,10,7.5,58.975570806426354,0.0,0.55,0.75,1,0.7630277992171042,0.714,1
+33,Shaki,Azerbaijan,5,40,nature,medium,0,mild,Bowling,sports|social,indoor,2.0,15,8.0,73.98492411639714,0.0,0.55,0.9,1,0.5406506863083324,0.704,1
+34,Mingachevir,Azerbaijan,7,85,relaxation,medium,0,rainy,Cycling tour,sports|nature|adventure,outdoor,3.3,18,12.142857142857142,133.9587497792668,0.0,0.2,0.75,1,0.6345236883746709,0.544,0
+35,Baku,Azerbaijan,1,115,history,medium,1,sunny,Concert,music|social,indoor,2.5,30,115.0,31.253111655057655,83.74688834494235,0.2,0.9,1,1.0,0.64,1
+36,Ganja,Azerbaijan,7,15,relaxation,medium,1,rainy,Museum visit,culture|history|art,indoor,2.0,12,2.142857142857143,80.349196867384,0.0,0.2,0.9,1,0.18668512673197513,0.494,0
+37,Lankaran,Azerbaijan,10,200,social,medium,1,mild,Restaurant food tour,food|social,indoor,3.5,45,20.0,423.87231252789985,0.0,1.0,0.9,1,0.47184020774377833,0.881,1
+38,Qabala,Azerbaijan,7,20,adventure,low,0,mild,Cycling tour,sports|nature|adventure,outdoor,2.5,18,2.857142857142857,116.21002393314322,0.0,1.0,0.45,1,0.17210219327986886,0.737,1
+39,Shaki,Azerbaijan,2,55,culture,medium,0,mild,Mountain picnic,nature|relaxation|social,outdoor,3.4,20,27.5,40.66743486819392,14.332565131806078,0.2,0.75,1,1.0,0.61,0
+40,Baku,Azerbaijan,8,105,nature,medium,1,cloudy,Photography walk,art|nature|culture,outdoor,2.6,10,13.125,77.10498184252371,27.895018157476287,1.0,0.75,1,1.0,0.946,1
+41,Qabala,Azerbaijan,4,40,food,medium,1,mild,Spa & wellness,relaxation,indoor,3.8,50,10.0,205.15866871014416,0.0,0.2,0.9,1,0.19497104485754632,0.495,0
+42,Sumqayit,Azerbaijan,5,80,adventure,high,0,sunny,Bowling,sports|social,indoor,1.7,15,16.0,71.77843369097545,8.221566309024553,0.55,0.75,1,1.0,0.757,1
+43,Sumqayit,Azerbaijan,3,155,art,medium,1,sunny,Art workshop,art|culture|social,indoor,1.9,25,51.666666666666664,70.51094488698762,84.48905511301238,1.0,0.9,1,1.0,0.976,1
+44,Baku,Azerbaijan,6,20,sports,low,1,cloudy,Restaurant food tour,food|social,indoor,3.2,45,3.3333333333333335,283.65835062047387,0.0,0.2,1.0,1,0.07050735490864989,0.493,0
+45,Shaki,Azerbaijan,10,35,shopping,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.2,18,3.5,182.8453508249779,0.0,0.2,0.75,1,0.19141859414026055,0.464,0
+46,Ganja,Azerbaijan,7,70,sports,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,5.7,15,10.0,107.49861320047772,0.0,1.0,0.75,1,0.6511711911060163,0.863,1
+47,Lankaran,Azerbaijan,5,225,adventure,high,1,sunny,Historical site visit,history|culture|nature,outdoor,2.7,10,45.0,46.67521819271052,178.32478180728947,0.55,1.0,1,1.0,0.807,1
+48,Quba,Azerbaijan,3,40,social,medium,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.8,35,13.333333333333334,100.46847136879565,0.0,0.2,0.75,1,0.39813485220820766,0.502,0
+49,Quba,Azerbaijan,3,270,culture,low,1,sunny,Photography walk,art|nature|culture,outdoor,2.5,10,90.0,31.031816260862467,238.96818373913754,1.0,0.45,1,1.0,0.886,1
+50,Mingachevir,Azerbaijan,4,30,adventure,low,1,sunny,Historical site visit,history|culture|nature,outdoor,2.3,10,7.5,43.0667363313475,0.0,0.55,0.45,1,0.6965933004345988,0.642,0
+51,Lankaran,Azerbaijan,3,60,culture,high,0,mild,Restaurant food tour,food|social,indoor,2.4,45,20.0,143.22874761533362,0.0,0.2,0.75,1,0.41891031653185096,0.505,0
+52,Quba,Azerbaijan,11,110,food,medium,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.9,20,10.0,229.17046585717316,0.0,0.2,0.75,1,0.4799920425547145,0.516,0
+53,Shaki,Azerbaijan,5,90,nature,medium,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.5,20,18.0,104.0466276788091,0.0,1.0,0.75,1,0.8649968000676495,0.922,1
+54,Ganja,Azerbaijan,4,20,nature,low,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.2,18,5.0,72.05237788885623,0.0,1.0,0.45,1,0.27757584948620057,0.756,1
+55,Qabala,Azerbaijan,7,15,food,medium,0,mild,Mountain picnic,nature|relaxation|social,outdoor,4.2,20,2.142857142857143,130.71719210180655,0.0,0.2,0.75,1,0.11475154689918325,0.451,0
+56,Qabala,Azerbaijan,5,50,culture,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.9,55,10.0,290.6896411690482,0.0,0.2,0.75,1,0.17200475324445053,0.441,0
+57,Quba,Azerbaijan,6,55,shopping,high,1,mild,Kayaking,adventure|sports|nature,outdoor,2.9,40,9.166666666666666,250.75154889341547,0.0,0.2,1.0,1,0.21934061920143239,0.519,0
+58,Quba,Azerbaijan,7,30,sports,medium,0,mild,Concert,music|social,indoor,3.9,30,4.285714285714286,226.26945108713275,0.0,0.2,0.9,1,0.1325852865062526,0.484,0
+59,Ganja,Azerbaijan,5,75,culture,medium,1,mild,Forest hiking,nature|adventure|sports,outdoor,6.0,15,15.0,78.67053439167806,0.0,0.2,0.75,1,0.9533429584524808,0.602,0
+60,Baku,Azerbaijan,7,30,adventure,low,1,sunny,Horse riding,nature|adventure|sports,outdoor,3.0,35,4.285714285714286,252.30704705505775,0.0,1.0,0.45,1,0.11890274310670951,0.727,1
+61,Lankaran,Azerbaijan,6,120,relaxation,medium,1,cloudy,Historical site visit,history|culture|nature,outdoor,1.6,10,20.0,55.961652094497936,64.03834790550206,0.2,0.75,1,1.0,0.61,0
+62,Ganja,Azerbaijan,11,50,music,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.0,40,4.545454545454546,448.7853442274402,0.0,0.2,0.75,1,0.1114118378488324,0.45,0
+63,Mingachevir,Azerbaijan,6,30,shopping,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.6,55,5.0,343.325978980828,0.0,0.2,0.75,1,0.08738051250609048,0.446,0
+64,Baku,Azerbaijan,5,155,nature,high,0,mild,Shopping & cafe day,shopping|food|social,indoor,4.4,25,31.0,115.15566626089884,39.84433373910116,0.2,0.75,1,1.0,0.61,0
+65,Mingachevir,Azerbaijan,3,70,shopping,medium,1,cloudy,Beach day,nature|relaxation|social,outdoor,4.5,10,23.333333333333332,28.411524654555002,41.588475345445,0.2,0.75,1,1.0,0.61,0
+66,Quba,Azerbaijan,7,45,sports,high,0,sunny,Historical site visit,history|culture|nature,outdoor,2.2,10,6.428571428571429,67.47936261132477,0.0,0.55,1.0,1,0.66687055506431,0.747,1
+67,Sumqayit,Azerbaijan,4,50,relaxation,medium,0,cloudy,Mountain picnic,nature|relaxation|social,outdoor,3.6,20,12.5,76.51917768134183,0.0,1.0,0.75,1,0.6534309635189902,0.884,1
+68,Sumqayit,Azerbaijan,4,180,music,medium,0,mild,Board game cafe,social|relaxation,indoor,2.0,12,45.0,48.085502291437734,131.91449770856227,0.2,0.9,1,1.0,0.64,0
+69,Ganja,Azerbaijan,4,55,adventure,medium,0,mild,Beach day,nature|relaxation|social,outdoor,3.7,10,13.75,38.953494668033436,16.046505331966564,0.55,0.75,1,1.0,0.757,1
+70,Lankaran,Azerbaijan,8,125,food,medium,1,cloudy,Mountain picnic,nature|relaxation|social,outdoor,4.2,20,15.625,150.39772712313672,0.0,0.2,0.75,1,0.8311295814840169,0.58,0
+71,Quba,Azerbaijan,12,105,nature,medium,1,sunny,Escape room,social|adventure,indoor,2.4,18,8.75,207.5899681234559,0.0,0.55,0.9,1,0.5058047888786005,0.698,0
+72,Quba,Azerbaijan,3,60,adventure,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.7,55,20.0,169.8532223404993,0.0,1.0,0.75,1,0.3532461685049456,0.81,1
+73,Shaki,Azerbaijan,3,85,relaxation,high,0,sunny,Historical site visit,history|culture|nature,outdoor,1.7,10,28.333333333333332,28.32494616486455,56.67505383513545,0.2,1.0,1,1.0,0.66,0
+74,Quba,Azerbaijan,5,60,art,low,0,mild,Cycling tour,sports|nature|adventure,outdoor,2.8,18,12.0,92.81096910127327,0.0,0.2,0.45,1,0.64647530977216,0.486,0
+75,Quba,Azerbaijan,1,120,nature,high,1,windy,Camping weekend,nature|adventure|relaxation,outdoor,29.5,55,120.0,57.580007998610256,62.419992001389744,1.0,1.0,1,1.0,0.996,1
+76,Qabala,Azerbaijan,5,40,relaxation,medium,1,mild,Cooking class,food|social|culture,indoor,3.3,35,8.0,186.4567321565826,0.0,0.2,0.9,1,0.21452698187592822,0.499,0
+77,Quba,Azerbaijan,7,30,nature,high,0,sunny,Kayaking,adventure|sports|nature,outdoor,2.3,40,4.285714285714286,263.5366099337325,0.0,1.0,1.0,1,0.11383617633824628,0.836,1
+78,Quba,Azerbaijan,7,15,adventure,high,1,sunny,Museum visit,culture|history|art,indoor,2.0,12,2.142857142857143,88.30761809913787,0.0,0.2,0.75,1,0.16986076991863108,0.461,0
+79,Qabala,Azerbaijan,8,30,nature,medium,0,mild,Beach day,nature|relaxation|social,outdoor,4.2,10,3.75,79.0283930044443,0.0,1.0,0.75,1,0.37961040152129755,0.834,1
+80,Ganja,Azerbaijan,6,60,shopping,medium,1,mild,Spa & wellness,relaxation,indoor,3.8,50,10.0,306.65070699017394,0.0,0.2,0.9,1,0.19566235665624143,0.495,0
+81,Shaki,Azerbaijan,1,35,sports,medium,0,rainy,Historical site visit,history|culture|nature,outdoor,2.1,10,35.0,10.049525921067747,24.950474078932253,0.55,0.75,1,1.0,0.757,0
+82,Sumqayit,Azerbaijan,5,170,shopping,low,1,sunny,Spa & wellness,relaxation,indoor,3.9,50,34.0,242.3210210305185,0.0,0.2,1.0,1,0.7015487111974069,0.606,0
+83,Lankaran,Azerbaijan,5,150,food,low,0,cloudy,Spa & wellness,relaxation,indoor,2.2,50,30.0,257.71492088720885,0.0,0.2,1.0,1,0.5820384767929242,0.585,0
+84,Baku,Azerbaijan,1,95,art,medium,1,cloudy,Cycling tour,sports|nature|adventure,outdoor,2.7,18,95.0,18.495727251283007,76.504272748717,0.2,0.75,1,1.0,0.61,0
+85,Baku,Azerbaijan,3,80,nature,high,0,sunny,Cycling tour,sports|nature|adventure,outdoor,3.2,18,26.666666666666668,54.300820450624684,25.699179549375316,1.0,1.0,1,1.0,0.996,1
+86,Shaki,Azerbaijan,6,75,adventure,high,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.4,25,12.5,151.97276378005725,0.0,0.2,0.75,1,0.49350948245268367,0.519,0
+87,Quba,Azerbaijan,4,65,relaxation,medium,1,sunny,City walking tour,culture|history|social,outdoor,2.1,8,16.25,33.90096217409361,31.099037825906393,0.2,0.75,1,1.0,0.61,0
+88,Lankaran,Azerbaijan,4,75,sports,medium,1,sunny,Historical site visit,history|culture|nature,outdoor,2.6,10,18.75,39.17215966880905,35.82784033119095,0.55,0.75,1,1.0,0.757,1
+89,Qabala,Azerbaijan,4,120,social,medium,0,sunny,Cooking class,food|social|culture,indoor,3.4,35,30.0,130.49906438643322,0.0,1.0,0.9,1,0.9195468225324326,0.962,1
+90,Ganja,Azerbaijan,2,140,sports,medium,0,sunny,Art workshop,art|culture|social,indoor,3.2,25,70.0,48.58079398066094,91.41920601933906,0.2,0.9,1,1.0,0.64,0
+91,Baku,Azerbaijan,10,75,sports,low,1,sunny,Museum visit,culture|history|art,indoor,1.9,12,7.5,113.49996025631599,0.0,0.2,1.0,1,0.660793182928242,0.599,0
+92,Quba,Azerbaijan,5,95,nature,high,1,sunny,Restaurant food tour,food|social,indoor,2.5,45,19.0,214.7002627467428,0.0,0.2,0.75,1,0.44247733460885685,0.51,0
+93,Lankaran,Azerbaijan,1,170,adventure,low,1,sunny,Shopping & cafe day,shopping|food|social,indoor,3.4,25,170.0,25.203491157219222,144.79650884278078,0.2,1.0,1,1.0,0.66,0
+94,Lankaran,Azerbaijan,3,165,nature,high,0,sunny,Spa & wellness,relaxation,indoor,3.3,50,55.0,160.36461506864927,4.635384931350728,0.2,0.75,1,1.0,0.61,0
+95,Quba,Azerbaijan,3,65,nature,medium,1,mild,Escape room,social|adventure,indoor,1.5,18,21.666666666666668,51.993986150086016,13.006013849913984,0.55,0.9,1,1.0,0.787,1
+96,Baku,Azerbaijan,3,100,nature,medium,0,sunny,Historical site visit,history|culture|nature,outdoor,2.6,10,33.333333333333336,31.59595842638806,68.40404157361195,1.0,0.75,1,1.0,0.946,1
+97,Lankaran,Azerbaijan,2,170,sports,medium,0,sunny,Forest hiking,nature|adventure|sports,outdoor,5.9,15,85.0,28.221828008442774,141.77817199155723,1.0,0.75,1,1.0,0.926,1
+98,Mingachevir,Azerbaijan,7,110,sports,medium,0,sunny,Bowling,sports|social,indoor,1.7,15,15.714285714285714,112.58365131081351,0.0,1.0,0.9,1,0.9770512744902834,0.972,1
+99,Ganja,Azerbaijan,5,15,food,high,1,sunny,Museum visit,culture|history|art,indoor,1.6,12,3.0,59.637072572803156,0.0,0.2,0.75,1,0.2515214002445953,0.475,0
+100,Ganja,Azerbaijan,2,120,social,high,0,rainy,Board game cafe,social|relaxation,indoor,2.5,12,60.0,22.57684055086923,97.42315944913076,1.0,0.75,1,1.0,0.946,1
+101,Lankaran,Azerbaijan,2,25,food,low,0,mild,Escape room,social|adventure,indoor,2.0,18,12.5,34.37499187627216,0.0,0.2,1.0,1,0.7272728991466791,0.611,0
+102,Quba,Azerbaijan,2,85,adventure,medium,1,cloudy,Spa & wellness,relaxation,indoor,3.8,50,42.5,94.20094538055692,0.0,0.2,0.9,1,0.9023264008297734,0.622,0
+103,Mingachevir,Azerbaijan,4,165,art,high,1,sunny,Restaurant food tour,food|social,indoor,2.1,45,41.25,179.91912147751103,0.0,0.2,0.75,1,0.9170787331830328,0.595,0
+104,Shaki,Azerbaijan,3,140,social,medium,0,mild,Bowling,sports|social,indoor,1.6,15,46.666666666666664,42.190841130378786,97.80915886962121,1.0,0.9,1,1.0,0.976,1
+105,Quba,Azerbaijan,3,75,nature,medium,1,sunny,Concert,music|social,indoor,2.3,30,25.0,96.77746430317453,0.0,0.2,0.9,1,0.7749738075906565,0.599,0
+106,Sumqayit,Azerbaijan,5,50,social,high,1,rainy,City walking tour,culture|history|social,outdoor,2.8,8,10.0,38.408185549476094,11.591814450523906,1.0,1.0,1,1.0,0.996,1
+107,Lankaran,Azerbaijan,3,140,social,low,1,sunny,Escape room,social|adventure,indoor,2.3,18,46.666666666666664,51.39891754922756,88.60108245077244,1.0,1.0,1,1.0,0.996,1
+108,Baku,Azerbaijan,6,195,sports,low,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.6,55,32.5,308.8105649668269,0.0,0.55,0.45,1,0.6314550799806584,0.611,0
+109,Sumqayit,Azerbaijan,3,105,art,low,0,rainy,Horse riding,nature|adventure|sports,outdoor,2.9,35,35.0,106.47388394112596,0.0,0.2,0.45,1,0.9861573196490049,0.548,0
+110,Mingachevir,Azerbaijan,4,45,sports,high,1,cloudy,Cooking class,food|social|culture,indoor,3.7,35,11.25,141.40121443258386,0.0,0.2,0.75,1,0.3182433770500234,0.487,0
+111,Lankaran,Azerbaijan,5,110,social,low,1,sunny,Photography walk,art|nature|culture,outdoor,1.7,10,22.0,49.2258142720431,60.7741857279569,0.2,0.45,1,1.0,0.55,0
+112,Lankaran,Azerbaijan,9,55,food,medium,0,sunny,Bowling,sports|social,indoor,2.4,15,6.111111111111111,125.34271827361009,0.0,0.2,0.9,1,0.4387969301889619,0.539,0
+113,Shaki,Azerbaijan,2,15,relaxation,low,1,sunny,Forest hiking,nature|adventure|sports,outdoor,5.8,15,7.5,28.080900418101514,0.0,0.2,0.45,1,0.534170905372062,0.466,0
+114,Shaki,Azerbaijan,5,110,nature,medium,0,sunny,Photography walk,art|nature|culture,outdoor,2.8,10,22.0,52.2523576039921,57.7476423960079,1.0,0.75,1,1.0,0.946,1
+115,Mingachevir,Azerbaijan,5,45,adventure,medium,0,sunny,City walking tour,culture|history|social,outdoor,2.5,8,9.0,37.04764996172018,7.952350038279818,0.2,0.75,1,1.0,0.61,0
+116,Baku,Azerbaijan,4,60,music,low,0,cloudy,Art workshop,art|culture|social,indoor,2.0,25,15.0,98.33658023577976,0.0,0.2,1.0,1,0.6101493447925393,0.59,0
+117,Lankaran,Azerbaijan,2,50,relaxation,high,1,windy,Horse riding,nature|adventure|sports,outdoor,2.4,35,25.0,71.04759155352473,0.0,0.2,1.0,1,0.7037536235458703,0.607,0
+118,Mingachevir,Azerbaijan,1,15,history,medium,0,sunny,Historical site visit,history|culture|nature,outdoor,2.2,10,15.0,10.494058490599624,4.505941509400376,1.0,0.75,1,1.0,0.946,1
+119,Quba,Azerbaijan,3,50,food,high,1,cloudy,Concert,music|social,indoor,2.7,30,16.666666666666668,94.45271865834427,0.0,0.2,0.75,1,0.5293653873623344,0.525,0
+120,Lankaran,Azerbaijan,9,70,social,low,1,cloudy,Historical site visit,history|culture|nature,outdoor,1.9,10,7.777777777777778,91.6099711939341,0.0,0.2,0.45,1,0.7641089620235031,0.508,0
+121,Quba,Azerbaijan,3,80,relaxation,medium,0,cloudy,Art workshop,art|culture|social,indoor,2.7,25,26.666666666666668,80.15604886181552,0.0,0.2,0.9,1,0.9980531867022969,0.64,0
+122,Baku,Azerbaijan,2,85,art,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.4,55,42.5,109.98348403738515,0.0,0.2,0.75,1,0.7728433113748892,0.569,0
+123,Qabala,Azerbaijan,7,50,sports,medium,1,rainy,Art workshop,art|culture|social,indoor,2.4,25,7.142857142857143,173.07020373882733,0.0,0.2,0.9,1,0.28890010481210743,0.512,0
+124,Lankaran,Azerbaijan,4,80,nature,high,0,sunny,Historical site visit,history|culture|nature,outdoor,1.7,10,20.0,43.112428267476176,36.887571732523824,1.0,1.0,1,1.0,0.996,1
+125,Qabala,Azerbaijan,12,65,history,medium,1,sunny,City walking tour,culture|history|social,outdoor,3.1,8,5.416666666666667,91.53362225930904,0.0,1.0,0.75,1,0.7101215749537263,0.894,1
+126,Lankaran,Azerbaijan,6,70,food,low,1,mild,Restaurant food tour,food|social,indoor,3.6,45,11.666666666666666,277.55144747662916,0.0,1.0,1.0,1,0.25220549428370126,0.861,1
+127,Qabala,Azerbaijan,7,35,food,medium,0,windy,Cooking class,food|social|culture,indoor,3.2,35,5.0,234.56793326041583,0.0,1.0,0.9,1,0.14921050594389312,0.823,1
+128,Mingachevir,Azerbaijan,4,355,nature,high,1,sunny,Shopping & cafe day,shopping|food|social,indoor,3.7,25,88.75,104.44602261404332,250.55397738595667,0.2,0.75,1,1.0,0.61,0
+129,Shaki,Azerbaijan,7,30,history,high,0,sunny,Restaurant food tour,food|social,indoor,2.6,45,4.285714285714286,323.0101055619466,0.0,0.2,0.75,1,0.0928763511835286,0.447,0
+130,Quba,Azerbaijan,8,30,sports,low,0,mild,Shopping & cafe day,shopping|food|social,indoor,4.3,25,3.75,203.35977048180024,0.0,0.2,1.0,1,0.14752180300422232,0.507,0
+131,Shaki,Azerbaijan,5,120,art,medium,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.9,20,24.0,100.16759100431263,19.832408995687373,0.2,0.75,1,1.0,0.61,0
+132,Qabala,Azerbaijan,7,50,adventure,medium,0,rainy,Horse riding,nature|adventure|sports,outdoor,1.9,35,7.142857142857143,238.94169465085398,0.0,1.0,0.75,1,0.20925607007626243,0.804,1
+133,Mingachevir,Azerbaijan,2,25,adventure,low,1,sunny,Bowling,sports|social,indoor,2.2,15,12.5,28.42306974975984,0.0,0.55,1.0,1,0.8795672043907656,0.785,1
+134,Shaki,Azerbaijan,7,65,culture,low,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.6,20,9.285714285714286,136.69713963839075,0.0,0.2,0.45,1,0.4755037316212069,0.456,0
+135,Qabala,Azerbaijan,10,45,music,medium,1,mild,City walking tour,culture|history|social,outdoor,3.4,8,4.5,80.50503243027757,0.0,0.2,0.75,1,0.5589712672803757,0.531,0
+136,Qabala,Azerbaijan,5,30,sports,high,1,sunny,Forest hiking,nature|adventure|sports,outdoor,5.7,15,6.0,73.3524637853343,0.0,1.0,1.0,1,0.40898421745989183,0.89,1
+137,Lankaran,Azerbaijan,7,50,sports,low,1,sunny,Shopping & cafe day,shopping|food|social,indoor,3.9,25,7.142857142857143,188.5583305550906,0.0,0.2,1.0,1,0.2651699336370165,0.528,0
+138,Ganja,Azerbaijan,2,30,music,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.0,55,15.0,116.63744628782182,0.0,0.2,0.75,1,0.25720727737788546,0.456,1
+139,Shaki,Azerbaijan,6,130,nature,high,0,rainy,Bowling,sports|social,indoor,1.7,15,21.666666666666668,84.59118592691482,45.40881407308518,0.55,0.75,1,1.0,0.757,1
+140,Quba,Azerbaijan,5,65,adventure,medium,0,sunny,Bowling,sports|social,indoor,2.2,15,13.0,73.14817353396319,0.0,0.55,0.9,1,0.8886072865485843,0.767,1
+141,Baku,Azerbaijan,5,30,music,medium,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.8,35,6.0,182.65449708742366,0.0,0.2,0.75,1,0.16424451890522654,0.46,0
+142,Sumqayit,Azerbaijan,2,80,shopping,low,0,sunny,Cooking class,food|social|culture,indoor,2.8,35,40.0,67.07080941675206,12.929190583247944,0.2,1.0,1,1.0,0.66,0
+143,Mingachevir,Azerbaijan,8,85,nature,low,0,mild,Shopping & cafe day,shopping|food|social,indoor,3.8,25,10.625,204.24460132060972,0.0,0.2,1.0,1,0.41616767077516337,0.555,0
+144,Lankaran,Azerbaijan,5,285,relaxation,high,0,mild,Cycling tour,sports|nature|adventure,outdoor,2.6,18,57.0,84.11336893184327,200.88663106815673,0.2,1.0,1,1.0,0.66,0
+145,Quba,Azerbaijan,7,135,adventure,medium,1,rainy,Beach day,nature|relaxation|social,outdoor,3.6,10,19.285714285714285,66.52143930408421,68.47856069591579,0.55,0.75,1,1.0,0.757,0
+146,Sumqayit,Azerbaijan,7,45,social,medium,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.8,35,6.428571428571429,238.97184329148732,0.0,0.2,0.75,1,0.1883067033345472,0.464,0
+147,Quba,Azerbaijan,2,90,culture,medium,0,mild,Mountain picnic,nature|relaxation|social,outdoor,3.2,20,45.0,38.17524630578088,51.82475369421912,0.2,0.75,1,1.0,0.61,0
+148,Shaki,Azerbaijan,1,145,adventure,high,1,mild,Kayaking,adventure|sports|nature,outdoor,3.5,40,145.0,37.61281617508044,107.38718382491956,1.0,1.0,1,1.0,0.996,1
+149,Baku,Azerbaijan,9,20,sports,high,1,rainy,Restaurant food tour,food|social,indoor,2.8,45,2.2222222222222223,408.4360083816125,0.0,0.2,0.75,1,0.04896727905859239,0.439,0
+150,Baku,Azerbaijan,12,50,shopping,high,1,cloudy,Forest hiking,nature|adventure|sports,outdoor,4.6,15,4.166666666666667,178.91878519455335,0.0,0.2,1.0,1,0.2794564022197603,0.53,0
+151,Lankaran,Azerbaijan,3,60,history,medium,0,sunny,Restaurant food tour,food|social,indoor,3.5,45,20.0,143.55527306071275,0.0,0.2,0.9,1,0.41795747882158707,0.535,0
+152,Baku,Azerbaijan,6,140,social,low,1,cloudy,Photography walk,art|nature|culture,outdoor,2.5,10,23.333333333333332,60.618248298937594,79.3817517010624,0.2,0.45,1,1.0,0.55,0
+153,Shaki,Azerbaijan,11,45,nature,medium,0,sunny,Bowling,sports|social,indoor,1.8,15,4.090909090909091,158.95699059884606,0.0,0.55,0.9,1,0.28309544506642587,0.658,1
+154,Lankaran,Azerbaijan,6,45,sports,high,1,sunny,Museum visit,culture|history|art,indoor,2.1,12,7.5,66.96092679863457,0.0,0.2,0.75,1,0.6720337090811833,0.551,0
+155,Qabala,Azerbaijan,3,40,social,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,2.6,35,13.333333333333334,108.99470290466085,0.0,0.2,0.75,1,0.36699031176761443,0.496,0
+156,Qabala,Azerbaijan,6,105,sports,medium,0,rainy,Museum visit,culture|history|art,indoor,1.6,12,17.5,69.68750517716266,35.31249482283734,0.2,0.9,1,1.0,0.64,0
+157,Shaki,Azerbaijan,2,130,relaxation,medium,0,cloudy,Spa & wellness,relaxation,indoor,3.6,50,65.0,107.31918151004973,22.68081848995027,1.0,0.9,1,1.0,0.976,1
+158,Mingachevir,Azerbaijan,5,80,food,low,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.2,40,16.0,193.73152588680352,0.0,0.2,0.45,1,0.41294259999141103,0.444,0
+159,Ganja,Azerbaijan,5,180,food,low,0,mild,Photography walk,art|nature|culture,outdoor,2.2,10,36.0,50.837351140056086,129.1626488599439,0.2,0.45,1,1.0,0.55,0
+160,Sumqayit,Azerbaijan,4,120,sports,medium,0,sunny,Historical site visit,history|culture|nature,outdoor,2.1,10,30.0,38.10861882765253,81.89138117234748,0.55,0.75,1,1.0,0.757,1
+161,Baku,Azerbaijan,6,175,social,medium,0,sunny,Spa & wellness,relaxation,indoor,2.7,50,29.166666666666668,290.7310936304795,0.0,0.2,0.9,1,0.6019308007777997,0.568,0
+162,Ganja,Azerbaijan,1,105,shopping,high,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.1,55,105.0,52.628429395226355,52.371570604773645,0.2,1.0,1,1.0,0.64,0
+163,Baku,Azerbaijan,3,25,sports,high,1,sunny,Escape room,social|adventure,indoor,1.7,18,8.333333333333334,52.34664471571735,0.0,0.55,0.75,1,0.47758552884849215,0.663,0
+164,Lankaran,Azerbaijan,3,70,culture,medium,1,mild,Restaurant food tour,food|social,indoor,3.3,45,23.333333333333332,133.30567702502506,0.0,0.2,0.9,1,0.5251089193062581,0.555,0
+165,Lankaran,Azerbaijan,10,160,food,medium,0,sunny,Historical site visit,history|culture|nature,outdoor,2.2,10,16.0,104.16965107863999,55.83034892136001,0.2,0.75,1,1.0,0.61,0
+166,Shaki,Azerbaijan,7,185,music,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,2.7,40,26.428571428571427,271.3303509558378,0.0,0.2,0.75,1,0.6818256761482276,0.553,0
+167,Lankaran,Azerbaijan,2,90,culture,medium,1,cloudy,Kayaking,adventure|sports|nature,outdoor,3.6,40,45.0,80.09831351009618,9.901686489903824,0.2,0.75,1,1.0,0.61,0
+168,Qabala,Azerbaijan,4,120,shopping,low,1,rainy,Museum visit,culture|history|art,indoor,2.2,12,30.0,50.499968296460025,69.50003170353997,0.2,1.0,1,1.0,0.66,0
+169,Qabala,Azerbaijan,4,40,food,medium,1,sunny,Art workshop,art|culture|social,indoor,2.5,25,10.0,93.66718759893831,0.0,0.2,0.9,1,0.4270438883173363,0.537,0
+170,Mingachevir,Azerbaijan,7,50,food,low,1,mild,Forest hiking,nature|adventure|sports,outdoor,4.5,15,7.142857142857143,101.74344849856682,0.0,0.2,0.45,1,0.4914321338410729,0.458,0
+171,Sumqayit,Azerbaijan,3,40,sports,low,1,rainy,Bowling,sports|social,indoor,1.8,15,13.333333333333334,45.14635298022741,0.0,1.0,1.0,1,0.8860073374591001,0.975,1
+172,Mingachevir,Azerbaijan,4,95,nature,medium,0,cloudy,Mountain picnic,nature|relaxation|social,outdoor,4.0,20,23.75,74.37529885026865,20.62470114973135,1.0,0.75,1,1.0,0.946,1
+173,Baku,Azerbaijan,7,35,culture,medium,0,mild,Art workshop,art|culture|social,indoor,1.6,25,5.0,168.20399631389708,0.0,1.0,0.9,1,0.20808066851565218,0.833,1
+174,Mingachevir,Azerbaijan,5,60,social,medium,0,mild,Photography walk,art|nature|culture,outdoor,3.1,10,12.0,51.09361000602475,8.906389993975253,0.2,0.75,1,1.0,0.61,0
+175,Ganja,Azerbaijan,4,30,culture,medium,1,sunny,Concert,music|social,indoor,2.9,30,7.5,127.57499176487967,0.0,0.2,0.9,1,0.23515580589093754,0.502,0
+176,Quba,Azerbaijan,6,200,history,high,0,sunny,Historical site visit,history|culture|nature,outdoor,2.2,10,33.333333333333336,57.26923801529013,142.7307619847099,1.0,1.0,1,1.0,0.996,1
+177,Ganja,Azerbaijan,4,45,sports,high,0,mild,Mountain picnic,nature|relaxation|social,outdoor,3.5,20,11.25,85.77685316633531,0.0,0.55,1.0,1,0.5246170538890912,0.721,1
+178,Mingachevir,Azerbaijan,3,40,relaxation,low,1,sunny,Kayaking,adventure|sports|nature,outdoor,3.2,40,13.333333333333334,124.52775189265091,0.0,0.2,0.45,1,0.3212135398901442,0.428,0
+179,Sumqayit,Azerbaijan,9,40,sports,high,1,mild,Concert,music|social,indoor,3.5,30,4.444444444444445,261.72635299074057,0.0,0.2,0.75,1,0.1528313811082491,0.458,0
+180,Ganja,Azerbaijan,4,40,food,high,1,sunny,Bowling,sports|social,indoor,1.5,15,10.0,62.11655418138572,0.0,0.2,0.75,1,0.6439507233964803,0.546,0
+181,Mingachevir,Azerbaijan,3,70,culture,medium,0,cloudy,Escape room,social|adventure,indoor,2.3,18,23.333333333333332,54.62525618860601,15.37474381139399,0.2,0.9,1,1.0,0.64,0
+182,Shaki,Azerbaijan,4,95,food,medium,0,rainy,Spa & wellness,relaxation,indoor,2.7,50,23.75,187.80618842101578,0.0,0.2,0.9,1,0.5058406264389601,0.551,0
+183,Shaki,Azerbaijan,4,75,nature,low,1,mild,Bowling,sports|social,indoor,2.4,15,18.75,57.388822517926705,17.611177482073295,0.55,1.0,1,1.0,0.807,1
+184,Ganja,Azerbaijan,6,35,relaxation,low,0,sunny,Cooking class,food|social|culture,indoor,2.1,35,5.833333333333333,215.11912939300996,0.0,0.2,1.0,1,0.16270054689584146,0.509,0
+185,Mingachevir,Azerbaijan,7,105,relaxation,medium,0,sunny,Concert,music|social,indoor,2.7,30,15.0,221.80898873246866,0.0,0.2,0.9,1,0.4733802746228831,0.545,0
+186,Lankaran,Azerbaijan,4,40,relaxation,medium,0,mild,Kayaking,adventure|sports|nature,outdoor,3.0,40,10.0,151.49084090809174,0.0,0.2,0.75,1,0.26404236559930166,0.478,0
+187,Lankaran,Azerbaijan,3,100,sports,low,0,cloudy,Concert,music|social,indoor,2.7,30,33.333333333333336,96.33381589194924,3.666184108050757,0.2,1.0,1,1.0,0.66,0
+188,Shaki,Azerbaijan,6,215,adventure,medium,0,sunny,City walking tour,culture|history|social,outdoor,3.1,8,35.833333333333336,48.17997853313928,166.82002146686074,0.2,0.75,1,1.0,0.61,0
+189,Mingachevir,Azerbaijan,2,50,nature,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.0,55,25.0,116.9683048205525,0.0,1.0,0.75,1,0.4274662275110146,0.823,1
+190,Sumqayit,Azerbaijan,5,110,history,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,3.3,18,22.0,83.65991222023435,26.340087779765653,0.2,0.75,1,1.0,0.61,0
+191,Baku,Azerbaijan,5,105,music,medium,1,sunny,Museum visit,culture|history|art,indoor,1.8,12,21.0,63.17958006279264,41.82041993720736,0.2,0.9,1,1.0,0.64,0
+192,Qabala,Azerbaijan,4,40,sports,medium,0,sunny,Museum visit,culture|history|art,indoor,1.8,12,10.0,45.667083816503606,0.0,0.2,0.9,1,0.8759044076631934,0.618,0
+193,Shaki,Azerbaijan,3,30,sports,medium,0,mild,Spa & wellness,relaxation,indoor,2.6,50,10.0,156.89802505859666,0.0,0.2,0.9,1,0.1912069956826793,0.494,0
+194,Ganja,Azerbaijan,1,55,art,high,1,mild,Historical site visit,history|culture|nature,outdoor,1.7,10,55.0,9.584696143342402,45.4153038566576,0.2,1.0,1,1.0,0.66,0
+195,Qabala,Azerbaijan,7,80,relaxation,medium,1,cloudy,Spa & wellness,relaxation,indoor,3.2,50,11.428571428571429,370.19754096152957,0.0,1.0,0.9,1,0.21610084116769834,0.835,1
+196,Qabala,Azerbaijan,3,200,sports,high,0,sunny,Kayaking,adventure|sports|nature,outdoor,2.9,40,66.66666666666667,126.5206681561243,73.4793318438757,1.0,1.0,1,1.0,0.996,1
+197,Lankaran,Azerbaijan,5,90,food,high,1,cloudy,Escape room,social|adventure,indoor,2.4,18,18.0,85.45235836101882,4.547641638981176,0.2,0.75,1,1.0,0.61,0
+198,Lankaran,Azerbaijan,2,50,relaxation,medium,0,sunny,Concert,music|social,indoor,2.8,30,25.0,61.023179145136034,0.0,0.2,0.9,1,0.8193607855316949,0.607,0
+199,Shaki,Azerbaijan,5,65,food,medium,0,sunny,Forest hiking,nature|adventure|sports,outdoor,5.0,15,13.0,77.24925513013201,0.0,0.2,0.75,1,0.8414320615843188,0.581,0
+200,Mingachevir,Azerbaijan,4,65,adventure,low,1,cloudy,Cycling tour,sports|nature|adventure,outdoor,2.6,18,16.25,72.42836044030227,0.0,1.0,0.45,1,0.8974385117218695,0.868,1
+201,Shaki,Azerbaijan,7,90,adventure,medium,1,sunny,Historical site visit,history|culture|nature,outdoor,2.7,10,12.857142857142858,66.28466141115887,23.715338588841135,0.55,0.75,1,1.0,0.757,1
+202,Baku,Azerbaijan,7,60,adventure,high,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.9,20,8.571428571428571,146.8135284027189,0.0,0.55,1.0,1,0.4086816838528406,0.701,1
+203,Mingachevir,Azerbaijan,8,20,relaxation,high,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.3,55,2.5,406.3214501542278,0.0,1.0,1.0,1,0.04922211217844537,0.825,1
+204,Baku,Azerbaijan,5,70,culture,high,0,mild,Shopping & cafe day,shopping|food|social,indoor,5.0,25,14.0,119.58787213055876,0.0,0.2,0.75,1,0.5853436368829964,0.535,0
+205,Sumqayit,Azerbaijan,9,25,art,high,1,mild,Board game cafe,social|relaxation,indoor,2.4,12,2.7777777777777777,112.16388241327594,0.0,0.2,0.75,1,0.2228881477897287,0.47,0
+206,Ganja,Azerbaijan,5,65,shopping,medium,1,sunny,Forest hiking,nature|adventure|sports,outdoor,5.7,15,13.0,79.72207489042925,0.0,0.2,0.75,1,0.8153325172398811,0.577,0
+207,Mingachevir,Azerbaijan,5,280,art,medium,1,cloudy,Horse riding,nature|adventure|sports,outdoor,1.9,35,56.0,186.17372698422864,93.82627301577136,0.2,0.75,1,1.0,0.61,0
+208,Shaki,Azerbaijan,5,65,relaxation,low,0,cloudy,Spa & wellness,relaxation,indoor,2.0,50,13.0,246.12166927549302,0.0,1.0,1.0,1,0.26409702238466093,0.864,1
+209,Mingachevir,Azerbaijan,1,85,relaxation,low,1,sunny,Art workshop,art|culture|social,indoor,2.0,25,85.0,24.96654231884777,60.03345768115223,0.2,1.0,1,1.0,0.66,0
+210,Shaki,Azerbaijan,1,110,social,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.0,40,110.0,39.737204425539986,70.26279557446001,0.2,0.75,1,1.0,0.61,0
+211,Mingachevir,Azerbaijan,1,215,music,medium,0,sunny,Concert,music|social,indoor,2.2,30,215.0,29.552624768488712,185.44737523151127,1.0,0.9,1,1.0,0.976,1
+212,Lankaran,Azerbaijan,8,90,music,low,0,sunny,Restaurant food tour,food|social,indoor,2.9,45,11.25,384.9353428708137,0.0,0.2,1.0,1,0.23380549920095142,0.522,0
+213,Shaki,Azerbaijan,9,80,culture,high,0,sunny,Concert,music|social,indoor,2.7,30,8.88888888888889,288.2002679701369,0.0,0.2,0.75,1,0.27758475230942375,0.48,0
+214,Qabala,Azerbaijan,3,25,relaxation,medium,1,mild,Escape room,social|adventure,indoor,1.7,18,8.333333333333334,50.63072120411971,0.0,0.2,0.9,1,0.49377135868184724,0.549,0
+215,Sumqayit,Azerbaijan,3,175,nature,medium,1,mild,Forest hiking,nature|adventure|sports,outdoor,6.0,15,58.333333333333336,46.01835277014348,128.98164722985652,1.0,0.75,1,1.0,0.946,1
+216,Sumqayit,Azerbaijan,3,155,shopping,high,0,sunny,Beach day,nature|relaxation|social,outdoor,3.4,10,51.666666666666664,28.827397563120975,126.17260243687903,0.2,1.0,1,1.0,0.66,0
+217,Sumqayit,Azerbaijan,4,85,adventure,medium,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.3,55,21.25,227.49158025081098,0.0,1.0,0.75,1,0.37364020200785864,0.813,1
+218,Qabala,Azerbaijan,11,35,sports,high,1,mild,Escape room,social|adventure,indoor,2.2,18,3.1818181818181817,203.62171582296455,0.0,0.55,0.75,1,0.17188736406891963,0.608,0
+219,Baku,Azerbaijan,3,75,relaxation,medium,0,sunny,Cooking class,food|social|culture,indoor,3.4,35,25.0,96.69772765893042,0.0,0.2,0.9,1,0.775612848572181,0.6,0
+220,Quba,Azerbaijan,2,105,nature,medium,1,sunny,Spa & wellness,relaxation,indoor,3.0,50,52.5,98.44519244293393,6.55480755706607,0.2,0.9,1,1.0,0.64,0
+221,Shaki,Azerbaijan,3,50,sports,high,0,mild,Mountain picnic,nature|relaxation|social,outdoor,4.7,20,16.666666666666668,64.4073851045296,0.0,0.55,1.0,1,0.7763084919354013,0.767,0
+222,Lankaran,Azerbaijan,4,160,history,high,0,sunny,Photography walk,art|nature|culture,outdoor,3.3,10,40.0,41.929020432463105,118.0709795675369,0.2,1.0,1,1.0,0.66,0
+223,Lankaran,Azerbaijan,2,80,culture,medium,0,sunny,Spa & wellness,relaxation,indoor,3.7,50,40.0,107.07710647524162,0.0,0.2,0.9,1,0.7471251571268188,0.594,0
+224,Ganja,Azerbaijan,5,70,relaxation,medium,1,mild,Kayaking,adventure|sports|nature,outdoor,3.5,40,14.0,205.55367362831635,0.0,0.2,0.75,1,0.3405436583272869,0.491,0
+225,Shaki,Azerbaijan,1,55,food,high,1,rainy,Forest hiking,nature|adventure|sports,outdoor,5.5,15,55.0,13.999934691027198,41.0000653089728,0.2,1.0,1,1.0,0.66,0
+226,Quba,Azerbaijan,2,70,adventure,low,1,mild,City walking tour,culture|history|social,outdoor,1.6,8,35.0,15.485965526479488,54.51403447352051,0.2,0.45,1,1.0,0.55,0
+227,Sumqayit,Azerbaijan,6,20,adventure,high,0,sunny,Bowling,sports|social,indoor,2.4,15,3.3333333333333335,85.03214769020153,0.0,0.55,0.75,1,0.23520516114524356,0.619,0
+228,Lankaran,Azerbaijan,3,50,culture,high,1,sunny,Restaurant food tour,food|social,indoor,2.9,45,16.666666666666668,136.8460925954808,0.0,0.2,0.75,1,0.3653739690456547,0.496,0
+229,Lankaran,Azerbaijan,10,40,culture,low,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.1,55,4.0,538.4233265498458,0.0,0.2,0.45,1,0.0742909863439895,0.363,0
+230,Ganja,Azerbaijan,6,155,nature,medium,1,sunny,Concert,music|social,indoor,3.7,30,25.833333333333332,183.0621318927735,0.0,0.2,0.9,1,0.8467070627735803,0.612,0
+231,Ganja,Azerbaijan,4,95,nature,high,1,sunny,Concert,music|social,indoor,2.7,30,23.75,126.78477602731638,0.0,0.2,0.75,1,0.7493013197383557,0.565,0
+232,Quba,Azerbaijan,9,25,art,low,1,cloudy,Museum visit,culture|history|art,indoor,1.5,12,2.7777777777777777,112.37165380876894,0.0,1.0,1.0,1,0.22247603512665506,0.856,1
+233,Sumqayit,Azerbaijan,7,60,relaxation,low,0,sunny,Beach day,nature|relaxation|social,outdoor,3.9,10,8.571428571428571,73.12577673294156,0.0,1.0,0.45,1,0.820504105127287,0.854,1
+234,Qabala,Azerbaijan,5,65,adventure,low,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.5,25,13.0,126.88171964763472,0.0,0.2,1.0,1,0.5122881387524739,0.572,0
+235,Baku,Azerbaijan,11,105,sports,medium,1,mild,Concert,music|social,indoor,2.5,30,9.545454545454545,350.37270792328394,0.0,0.2,0.9,1,0.29968087589456405,0.514,0
+236,Baku,Azerbaijan,8,85,art,high,0,windy,Cycling tour,sports|nature|adventure,outdoor,3.2,18,10.625,152.6115399932382,0.0,0.2,1.0,1,0.5569696761055298,0.58,0
+237,Shaki,Azerbaijan,2,110,relaxation,high,0,mild,Board game cafe,social|relaxation,indoor,2.3,12,55.0,25.07178552475643,84.92821447524358,1.0,0.75,1,1.0,0.946,1
+238,Mingachevir,Azerbaijan,5,20,nature,medium,0,mild,Cooking class,food|social|culture,indoor,2.7,35,4.0,181.1992879017062,0.0,0.2,0.9,1,0.11037570970394346,0.48,0
+239,Lankaran,Azerbaijan,1,15,nature,low,0,sunny,City walking tour,culture|history|social,outdoor,2.2,8,15.0,7.912270216950455,7.087729783049545,0.2,0.45,1,1.0,0.55,0
+240,Ganja,Azerbaijan,3,105,relaxation,medium,0,mild,Historical site visit,history|culture|nature,outdoor,2.5,10,35.0,28.257412967668014,76.74258703233198,0.2,0.75,1,1.0,0.61,0
+241,Qabala,Azerbaijan,6,115,social,medium,0,sunny,Board game cafe,social|relaxation,indoor,2.1,12,19.166666666666668,68.88117406307337,46.118825936926626,1.0,0.9,1,1.0,0.976,1
+242,Baku,Azerbaijan,2,25,relaxation,medium,0,mild,Bowling,sports|social,indoor,2.2,15,12.5,30.003972493639644,0.0,0.2,0.9,1,0.8332230008976177,0.61,0
+243,Shaki,Azerbaijan,5,130,food,low,0,mild,Art workshop,art|culture|social,indoor,2.0,25,26.0,125.69976870986305,4.300231290136949,0.2,1.0,1,1.0,0.66,1
+244,Sumqayit,Azerbaijan,4,60,adventure,high,0,sunny,Horse riding,nature|adventure|sports,outdoor,2.7,35,15.0,139.2948796992598,0.0,1.0,1.0,1,0.4307408867399943,0.894,1
+245,Qabala,Azerbaijan,2,45,shopping,low,0,sunny,City walking tour,culture|history|social,outdoor,2.6,8,22.5,15.090991185441933,29.909008814558067,0.2,0.45,1,1.0,0.55,0
+246,Mingachevir,Azerbaijan,6,50,relaxation,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,2.8,40,8.333333333333334,228.1493219493543,0.0,0.2,0.75,1,0.21915471662501476,0.469,0
+247,Quba,Azerbaijan,6,50,food,medium,0,sunny,Forest hiking,nature|adventure|sports,outdoor,4.9,15,8.333333333333334,92.91516602463409,0.0,0.2,0.75,1,0.5381252828708692,0.527,0
+248,Mingachevir,Azerbaijan,3,50,art,medium,0,mild,Beach day,nature|relaxation|social,outdoor,3.2,10,16.666666666666668,29.940048495073736,20.059951504926264,0.2,0.75,1,1.0,0.61,0
+249,Sumqayit,Azerbaijan,3,60,adventure,low,0,sunny,Museum visit,culture|history|art,indoor,1.6,12,20.0,35.16969018422155,24.83030981577845,0.2,1.0,1,1.0,0.66,0
+250,Qabala,Azerbaijan,5,55,history,medium,1,mild,City walking tour,culture|history|social,outdoor,2.3,8,11.0,38.914706844966275,16.085293155033725,1.0,0.75,1,1.0,0.946,0
+251,Shaki,Azerbaijan,2,90,music,high,1,sunny,Photography walk,art|nature|culture,outdoor,1.7,10,45.0,18.434658620361798,71.5653413796382,0.2,1.0,1,1.0,0.66,0
+252,Shaki,Azerbaijan,7,55,food,low,0,cloudy,Camping weekend,nature|adventure|relaxation,outdoor,29.2,55,7.857142857142857,361.59817998116586,0.0,0.2,0.45,1,0.1521025354797547,0.377,0
+253,Shaki,Azerbaijan,2,100,shopping,high,1,sunny,Escape room,social|adventure,indoor,2.4,18,50.0,38.33622570431502,61.66377429568498,0.2,0.75,1,1.0,0.61,0
+254,Quba,Azerbaijan,4,60,nature,low,0,mild,Concert,music|social,indoor,2.1,30,15.0,120.18882095741219,0.0,0.2,1.0,1,0.4992144820295762,0.57,0
+255,Qabala,Azerbaijan,1,65,food,medium,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.8,35,65.0,36.937181915719776,28.062818084280224,0.2,0.75,1,1.0,0.61,0
+256,Qabala,Azerbaijan,2,170,art,low,0,mild,Kayaking,adventure|sports|nature,outdoor,2.9,40,85.0,76.94527325347224,93.05472674652776,0.2,0.45,1,1.0,0.55,0
+257,Mingachevir,Azerbaijan,6,65,food,medium,0,cloudy,Board game cafe,social|relaxation,indoor,1.5,12,10.833333333333334,72.07592498470419,0.0,0.2,0.9,1,0.9018267890948909,0.622,0
+258,Baku,Azerbaijan,3,35,social,low,1,mild,Museum visit,culture|history|art,indoor,2.2,12,11.666666666666666,36.148491741606634,0.0,0.2,1.0,1,0.9682285017638861,0.654,0
+259,Mingachevir,Azerbaijan,2,175,food,low,1,mild,City walking tour,culture|history|social,outdoor,2.1,8,87.5,16.500944937920984,158.499055062079,0.2,0.45,1,1.0,0.55,0
+260,Qabala,Azerbaijan,8,110,culture,medium,0,cloudy,Forest hiking,nature|adventure|sports,outdoor,4.9,15,13.75,110.49121409386197,0.0,0.2,0.75,1,0.995554270102918,0.609,0
+261,Baku,Azerbaijan,3,540,social,medium,0,cloudy,Art workshop,art|culture|social,indoor,2.4,25,180.0,80.16959577253434,459.8304042274657,1.0,0.9,1,1.0,0.976,1
+262,Sumqayit,Azerbaijan,5,75,food,medium,0,sunny,Beach day,nature|relaxation|social,outdoor,4.3,10,15.0,53.33395869891999,21.666041301080007,0.2,0.75,1,1.0,0.61,0
+263,Quba,Azerbaijan,2,65,nature,high,1,sunny,Bowling,sports|social,indoor,2.2,15,32.5,31.546690320023966,33.45330967997603,0.55,0.75,1,1.0,0.757,1
+264,Quba,Azerbaijan,3,55,nature,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,3.4,18,18.333333333333332,58.08228845859649,0.0,1.0,0.75,1,0.9469323860957429,0.936,1
+265,Lankaran,Azerbaijan,4,110,nature,low,0,cloudy,Restaurant food tour,food|social,indoor,3.9,45,27.5,177.12090357527097,0.0,0.2,1.0,1,0.6210447088943026,0.592,0
+266,Qabala,Azerbaijan,3,95,art,medium,0,sunny,Museum visit,culture|history|art,indoor,2.0,12,31.666666666666668,37.79531947973226,57.20468052026774,1.0,0.9,1,1.0,0.976,1
+267,Ganja,Azerbaijan,4,45,relaxation,medium,0,cloudy,Cooking class,food|social|culture,indoor,2.3,35,11.25,129.8116473663816,0.0,0.2,0.9,1,0.3466561045403852,0.522,0
+268,Mingachevir,Azerbaijan,2,105,nature,medium,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.0,20,52.5,37.110856825406714,67.88914317459329,1.0,0.75,1,1.0,0.946,1
+269,Shaki,Azerbaijan,5,95,adventure,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,4.1,15,19.0,75.99993143840828,19.000068561591718,1.0,0.75,1,1.0,0.946,1
+270,Baku,Azerbaijan,8,120,nature,low,1,sunny,Art workshop,art|culture|social,indoor,2.1,25,15.0,187.42064722517506,0.0,0.2,1.0,1,0.6402709721508268,0.595,0
+271,Quba,Azerbaijan,2,110,food,high,1,sunny,Cooking class,food|social|culture,indoor,2.7,35,55.0,72.77260492551773,37.227395074482274,1.0,0.75,1,1.0,0.946,1
+272,Qabala,Azerbaijan,2,20,nature,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,4.5,10,10.0,18.836347784589556,1.163652215410444,1.0,0.75,1,1.0,0.946,1
+273,Baku,Azerbaijan,6,75,relaxation,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,2.6,35,12.5,203.72740849669287,0.0,0.2,0.75,1,0.3681389782230381,0.496,0
+274,Baku,Azerbaijan,3,110,culture,medium,0,cloudy,Museum visit,culture|history|art,indoor,2.0,12,36.666666666666664,36.677655341373466,73.32234465862653,1.0,0.9,1,1.0,0.976,1
+275,Ganja,Azerbaijan,4,110,art,high,0,sunny,Restaurant food tour,food|social,indoor,2.1,45,27.5,171.7812936788395,0.0,0.2,0.75,1,0.6403491186045837,0.545,0
+276,Mingachevir,Azerbaijan,3,80,nature,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,4.3,10,26.666666666666668,30.99131189122635,49.008688108773654,1.0,0.75,1,1.0,0.946,1
+277,Quba,Azerbaijan,4,40,nature,medium,1,sunny,Museum visit,culture|history|art,indoor,1.6,12,10.0,48.69323843937971,0.0,0.2,0.9,1,0.821469289823426,0.608,1
+278,Shaki,Azerbaijan,6,35,adventure,medium,1,sunny,Bowling,sports|social,indoor,1.7,15,5.833333333333333,94.05722542730436,0.0,0.55,0.9,1,0.37211388961341474,0.674,0
+279,Quba,Azerbaijan,7,100,adventure,high,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,5.0,20,14.285714285714286,138.71156746046515,0.0,0.55,1.0,1,0.7209204093847579,0.757,1
+280,Mingachevir,Azerbaijan,7,85,food,medium,0,mild,Cooking class,food|social|culture,indoor,3.0,35,12.142857142857142,234.734225827388,0.0,1.0,0.9,1,0.36211165926227057,0.861,1
+281,Mingachevir,Azerbaijan,1,45,social,medium,1,mild,Board game cafe,social|relaxation,indoor,1.8,12,45.0,11.737814138388046,33.262185861611954,1.0,0.9,1,1.0,0.976,1
+282,Ganja,Azerbaijan,4,105,relaxation,medium,0,cloudy,Camping weekend,nature|adventure|relaxation,outdoor,28.1,55,26.25,236.01637166635822,0.0,1.0,0.75,1,0.44488439195409724,0.826,1
+283,Mingachevir,Azerbaijan,8,65,music,low,0,mild,Concert,music|social,indoor,3.6,30,8.125,224.57099704043426,0.0,1.0,1.0,1,0.28944075974466404,0.868,1
+284,Mingachevir,Azerbaijan,2,65,music,high,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.1,20,32.5,38.680877965051316,26.319122034948684,0.2,1.0,1,1.0,0.66,0
+285,Quba,Azerbaijan,8,80,adventure,medium,1,cloudy,Spa & wellness,relaxation,indoor,2.7,50,10.0,429.81693652059363,0.0,0.2,0.9,1,0.18612575076172458,0.494,0
+286,Lankaran,Azerbaijan,6,40,art,high,0,mild,Museum visit,culture|history|art,indoor,1.5,12,6.666666666666667,69.73359636306722,0.0,1.0,0.75,1,0.5736116031036236,0.869,1
+287,Sumqayit,Azerbaijan,2,75,shopping,medium,0,cloudy,Bowling,sports|social,indoor,1.6,15,37.5,28.15872533431672,46.84127466568328,0.2,0.9,1,1.0,0.64,0
+288,Ganja,Azerbaijan,7,55,shopping,low,0,mild,Mountain picnic,nature|relaxation|social,outdoor,4.1,20,7.857142857142857,133.3828516582952,0.0,0.2,0.45,1,0.412346859556586,0.444,0
+289,Shaki,Azerbaijan,6,20,relaxation,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.8,55,3.3333333333333335,323.6140614321944,0.0,1.0,0.75,1,0.06180201166626539,0.777,1
+290,Lankaran,Azerbaijan,11,60,adventure,medium,1,sunny,Historical site visit,history|culture|nature,outdoor,2.8,10,5.454545454545454,114.9566511693024,0.0,0.55,0.75,1,0.5219358722587961,0.671,0
+291,Qabala,Azerbaijan,3,80,food,medium,1,mild,Restaurant food tour,food|social,indoor,3.0,45,26.666666666666668,130.79050393532484,0.0,1.0,0.9,1,0.6116652019290295,0.906,1
+292,Ganja,Azerbaijan,7,75,shopping,medium,1,cloudy,Historical site visit,history|culture|nature,outdoor,1.9,10,10.714285714285714,69.13583457528202,5.8641654247179815,0.2,0.75,1,1.0,0.61,0
+293,Ganja,Azerbaijan,1,20,culture,high,0,sunny,Beach day,nature|relaxation|social,outdoor,3.3,10,20.0,9.977805587772382,10.022194412227618,0.2,1.0,1,1.0,0.66,0
+294,Qabala,Azerbaijan,6,120,culture,high,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.9,20,20.0,123.66838395218095,0.0,0.2,1.0,1,0.9703369298203217,0.655,0
+295,Lankaran,Azerbaijan,10,135,culture,medium,1,sunny,Board game cafe,social|relaxation,indoor,2.3,12,13.5,121.62270807950891,13.37729192049109,0.2,0.9,1,1.0,0.64,0
+296,Qabala,Azerbaijan,3,20,culture,low,0,sunny,Photography walk,art|nature|culture,outdoor,2.1,10,6.666666666666667,29.934389694644647,0.0,1.0,0.45,1,0.6681278691169729,0.826,1
+297,Quba,Azerbaijan,1,35,nature,high,1,cloudy,Camping weekend,nature|adventure|relaxation,outdoor,29.7,55,35.0,55.11441971193554,0.0,1.0,1.0,1,0.6350425203228698,0.93,1
+298,Lankaran,Azerbaijan,2,105,shopping,medium,1,sunny,Historical site visit,history|culture|nature,outdoor,2.3,10,52.5,19.793990878125054,85.20600912187494,0.2,0.75,1,1.0,0.61,0
+299,Qabala,Azerbaijan,6,50,shopping,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,4.2,15,8.333333333333334,90.00722140121648,0.0,0.2,0.75,1,0.5555109825812735,0.53,0
+300,Qabala,Azerbaijan,10,90,history,high,0,mild,Escape room,social|adventure,indoor,1.5,18,9.0,169.92120146295764,0.0,0.2,0.75,1,0.5296572718715137,0.525,0
+301,Mingachevir,Azerbaijan,4,35,food,low,0,windy,Historical site visit,history|culture|nature,outdoor,2.3,10,8.75,42.689685572254476,0.0,0.2,0.45,1,0.8198701754493064,0.518,0
+302,Qabala,Azerbaijan,8,60,sports,medium,1,cloudy,City walking tour,culture|history|social,outdoor,3.0,8,7.5,63.33424529086706,0.0,0.2,0.75,1,0.9473547797790232,0.601,0
+303,Lankaran,Azerbaijan,1,50,art,high,0,mild,Concert,music|social,indoor,2.9,30,50.0,30.876038516955795,19.123961483044205,0.2,0.75,1,1.0,0.61,0
+304,Baku,Azerbaijan,5,110,sports,medium,0,rainy,Museum visit,culture|history|art,indoor,1.8,12,22.0,62.99320545014669,47.00679454985331,0.2,0.9,1,1.0,0.64,0
+305,Quba,Azerbaijan,7,60,relaxation,medium,0,sunny,Concert,music|social,indoor,3.6,30,8.571428571428571,223.70777591948575,0.0,0.2,0.9,1,0.2682070381925145,0.508,0
+306,Shaki,Azerbaijan,3,210,shopping,low,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.0,20,70.0,63.02197933831168,146.97802066168833,0.2,0.45,1,1.0,0.55,0
+307,Ganja,Azerbaijan,3,50,relaxation,medium,0,sunny,Beach day,nature|relaxation|social,outdoor,3.4,10,16.666666666666668,28.163585226226715,21.836414773773285,1.0,0.75,1,1.0,0.946,1
+308,Baku,Azerbaijan,8,60,food,low,0,mild,Horse riding,nature|adventure|sports,outdoor,2.9,35,7.5,286.8230769696151,0.0,0.2,0.45,1,0.20918818887908439,0.408,0
+309,Qabala,Azerbaijan,2,245,food,medium,1,sunny,Board game cafe,social|relaxation,indoor,1.7,12,122.5,24.62244826399314,220.37755173600686,0.2,0.9,1,1.0,0.64,0
+310,Sumqayit,Azerbaijan,2,25,social,medium,0,sunny,Bowling,sports|social,indoor,2.4,15,12.5,31.62316652356552,0.0,1.0,0.9,1,0.7905596671152476,0.938,1
+311,Quba,Azerbaijan,4,20,nature,medium,1,cloudy,Kayaking,adventure|sports|nature,outdoor,2.5,40,5.0,151.17546099879218,0.0,1.0,0.75,1,0.13229660334992985,0.79,1
+312,Ganja,Azerbaijan,8,185,art,medium,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.1,20,23.125,148.24001204305233,36.75998795694767,0.2,0.75,1,1.0,0.61,0
+313,Mingachevir,Azerbaijan,5,35,history,medium,1,sunny,Shopping & cafe day,shopping|food|social,indoor,4.0,25,7.0,115.12479885463665,0.0,0.2,0.9,1,0.30401790359862485,0.515,0
+314,Qabala,Azerbaijan,8,160,culture,medium,0,sunny,Board game cafe,social|relaxation,indoor,2.5,12,20.0,94.00603162273603,65.99396837726397,0.2,0.9,1,1.0,0.64,0
+315,Mingachevir,Azerbaijan,9,45,culture,medium,0,cloudy,Concert,music|social,indoor,2.9,30,5.0,283.4049249307594,0.0,0.2,0.9,1,0.15878340861929008,0.489,1
+316,Lankaran,Azerbaijan,2,25,sports,medium,0,sunny,Board game cafe,social|relaxation,indoor,2.5,12,12.5,24.345816822731138,0.6541831772688624,0.2,0.9,1,1.0,0.64,0
+317,Sumqayit,Azerbaijan,11,40,art,medium,1,cloudy,Forest hiking,nature|adventure|sports,outdoor,5.0,15,3.6363636363636362,167.2582341741878,0.0,0.2,0.75,1,0.23915115568147627,0.473,0
+318,Ganja,Azerbaijan,4,50,nature,medium,1,mild,Photography walk,art|nature|culture,outdoor,3.1,10,12.5,41.2081441388927,8.791855861107301,1.0,0.75,1,1.0,0.946,1
+319,Mingachevir,Azerbaijan,4,85,adventure,low,0,mild,Cooking class,food|social|culture,indoor,3.3,35,21.25,141.65061310409266,0.0,0.2,1.0,1,0.6000679992647637,0.588,0
+320,Baku,Azerbaijan,2,170,adventure,high,1,cloudy,Escape room,social|adventure,indoor,2.4,18,85.0,36.72827076527968,133.2717292347203,1.0,0.75,1,1.0,0.946,1
+321,Mingachevir,Azerbaijan,8,110,art,low,1,sunny,Bowling,sports|social,indoor,2.4,15,13.75,126.55332076297783,0.0,0.2,1.0,1,0.8691988431186203,0.636,0
+322,Sumqayit,Azerbaijan,4,40,history,medium,0,sunny,Museum visit,culture|history|art,indoor,1.7,12,10.0,46.82810423821113,0.0,1.0,0.9,1,0.8541878995682365,0.95,1
+323,Ganja,Azerbaijan,2,400,sports,low,1,mild,Photography walk,art|nature|culture,outdoor,2.5,10,200.0,19.890207490593728,380.10979250940625,0.55,0.45,1,1.0,0.697,0
+324,Sumqayit,Azerbaijan,3,325,food,medium,1,cloudy,Board game cafe,social|relaxation,indoor,1.6,12,108.33333333333333,37.40409680933799,287.595903190662,0.2,0.9,1,1.0,0.64,0
+325,Qabala,Azerbaijan,9,20,sports,low,0,mild,Forest hiking,nature|adventure|sports,outdoor,5.2,15,2.2222222222222223,141.41141665122623,0.0,1.0,0.45,1,0.14143129652203065,0.711,0
+326,Qabala,Azerbaijan,6,45,nature,medium,0,cloudy,Photography walk,art|nature|culture,outdoor,2.6,10,7.5,58.74206881627044,0.0,1.0,0.75,1,0.76606086416105,0.904,1
+327,Sumqayit,Azerbaijan,6,40,adventure,medium,1,sunny,Escape room,social|adventure,indoor,2.1,18,6.666666666666667,108.95916817074706,0.0,1.0,0.9,1,0.3671099979151552,0.862,1
+328,Shaki,Azerbaijan,8,130,adventure,medium,0,sunny,Concert,music|social,indoor,3.6,30,16.25,249.30813690946917,0.0,0.2,0.9,1,0.5214430688526089,0.554,0
+329,Baku,Azerbaijan,2,150,nature,low,0,sunny,Concert,music|social,indoor,3.9,30,75.0,58.79542453479144,91.20457546520856,0.2,1.0,1,1.0,0.66,0
+330,Quba,Azerbaijan,6,480,art,medium,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.6,25,80.0,146.37660442212578,333.62339557787425,0.2,0.9,1,1.0,0.64,0
+331,Qabala,Azerbaijan,5,90,relaxation,high,0,sunny,Concert,music|social,indoor,2.7,30,18.0,159.06996813181104,0.0,0.2,0.75,1,0.5657887598583209,0.532,0
+332,Baku,Azerbaijan,6,15,history,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.9,55,2.5,315.8776586914043,0.0,0.2,0.75,1,0.04748673920827748,0.439,0
+333,Baku,Azerbaijan,3,60,nature,medium,1,cloudy,Beach day,nature|relaxation|social,outdoor,4.8,10,20.0,32.24407958093962,27.75592041906038,1.0,0.75,1,1.0,0.946,1
+334,Mingachevir,Azerbaijan,10,90,social,high,0,mild,Board game cafe,social|relaxation,indoor,2.8,12,9.0,113.04078509405375,0.0,1.0,0.75,1,0.7961728143087202,0.909,1
+335,Sumqayit,Azerbaijan,5,40,shopping,medium,0,cloudy,Cycling tour,sports|nature|adventure,outdoor,2.6,18,8.0,89.90088374072849,0.0,0.2,0.75,1,0.4449344470890723,0.51,0
+336,Lankaran,Azerbaijan,2,165,food,high,0,rainy,Kayaking,adventure|sports|nature,outdoor,3.0,40,82.5,82.8566182544826,82.1433817455174,0.2,1.0,1,1.0,0.66,0
+337,Quba,Azerbaijan,3,40,relaxation,low,0,rainy,Horse riding,nature|adventure|sports,outdoor,2.4,35,13.333333333333334,107.38028180193082,0.0,0.2,0.45,1,0.3725078694967697,0.437,0
+338,Baku,Azerbaijan,8,55,history,high,1,sunny,Restaurant food tour,food|social,indoor,4.0,45,6.875,334.08265845187424,0.0,0.2,0.75,1,0.16462991600602023,0.46,0
+339,Qabala,Azerbaijan,6,25,adventure,high,0,sunny,Restaurant food tour,food|social,indoor,2.9,45,4.166666666666667,280.7947787805733,0.0,0.2,0.75,1,0.08903299451852063,0.446,0
+340,Lankaran,Azerbaijan,6,75,relaxation,low,0,sunny,Horse riding,nature|adventure|sports,outdoor,2.9,35,12.5,212.502957513842,0.0,0.2,0.45,1,0.3529362644052361,0.434,0
+341,Sumqayit,Azerbaijan,3,95,history,low,0,sunny,Board game cafe,social|relaxation,indoor,2.5,12,31.666666666666668,38.684179782786046,56.315820217213954,0.2,1.0,1,1.0,0.66,0
+342,Qabala,Azerbaijan,5,105,art,high,0,sunny,Photography walk,art|nature|culture,outdoor,2.5,10,21.0,52.90991489358596,52.09008510641404,1.0,1.0,1,1.0,0.996,1
+343,Lankaran,Azerbaijan,7,40,sports,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,4.0,10,5.714285714285714,67.63898256162551,0.0,0.55,0.75,1,0.591374951028517,0.683,0
+344,Lankaran,Azerbaijan,3,45,art,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.4,55,15.0,171.5578484039074,0.0,0.2,0.75,1,0.2623021938002755,0.457,0
+345,Shaki,Azerbaijan,11,45,sports,high,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.6,55,4.090909090909091,641.443873827533,0.0,0.55,1.0,1,0.07015422835279785,0.62,0
+346,Shaki,Azerbaijan,5,150,relaxation,medium,1,sunny,Bowling,sports|social,indoor,1.7,15,30.0,77.36898274941113,72.63101725058887,0.2,0.9,1,1.0,0.64,0
+347,Quba,Azerbaijan,5,25,art,high,1,mild,Spa & wellness,relaxation,indoor,2.8,50,5.0,263.15398555558744,0.0,0.2,0.75,1,0.09500141123539668,0.447,1
+348,Qabala,Azerbaijan,6,165,nature,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,4.2,10,27.5,62.18468348683602,102.81531651316398,1.0,0.75,1,1.0,0.946,1
+349,Sumqayit,Azerbaijan,3,45,relaxation,low,1,sunny,Art workshop,art|culture|social,indoor,3.2,25,15.0,80.71345029971978,0.0,0.2,1.0,1,0.5575278944574648,0.58,0
+350,Quba,Azerbaijan,5,70,adventure,high,1,sunny,Historical site visit,history|culture|nature,outdoor,2.0,10,14.0,51.36538195841468,18.63461804158532,0.55,1.0,1,1.0,0.807,1
+351,Ganja,Azerbaijan,4,55,food,low,1,cloudy,Art workshop,art|culture|social,indoor,2.1,25,13.75,100.35613062918362,0.0,0.2,1.0,1,0.548048232381789,0.579,0
+352,Mingachevir,Azerbaijan,10,65,adventure,medium,0,sunny,Art workshop,art|culture|social,indoor,1.9,25,6.5,247.63074236905183,0.0,0.2,0.9,1,0.2624876030259945,0.507,0
+353,Qabala,Azerbaijan,2,100,food,low,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.6,55,50.0,117.65375116418653,0.0,0.2,0.45,1,0.8499516505891035,0.503,0
+354,Quba,Azerbaijan,4,105,food,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.0,55,26.25,227.19500094452508,0.0,0.2,0.75,1,0.46215805613451055,0.513,0
+355,Baku,Azerbaijan,2,35,social,high,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.8,35,17.5,72.5078564876019,0.0,0.2,1.0,1,0.48270631205302067,0.567,0
+356,Mingachevir,Azerbaijan,12,55,food,high,1,sunny,Concert,music|social,indoor,2.1,30,4.583333333333333,350.67395339331324,0.0,0.2,0.75,1,0.15684084736773254,0.458,0
+357,Quba,Azerbaijan,7,100,social,low,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.4,20,14.285714285714286,138.95453458552188,0.0,1.0,0.45,1,0.7196598534785731,0.836,1
+358,Qabala,Azerbaijan,4,85,food,medium,0,rainy,Shopping & cafe day,shopping|food|social,indoor,3.2,25,21.25,93.72895251368988,0.0,1.0,0.9,1,0.9068702649545247,0.959,1
+359,Lankaran,Azerbaijan,8,110,nature,medium,0,sunny,Beach day,nature|relaxation|social,outdoor,4.2,10,13.75,80.85040365632587,29.149596343674133,1.0,0.75,1,1.0,0.946,1
+360,Baku,Azerbaijan,5,130,nature,high,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.7,55,26.0,269.57407321587743,0.0,1.0,1.0,1,0.482242221772918,0.883,1
+361,Baku,Azerbaijan,1,110,art,low,0,windy,Art workshop,art|culture|social,indoor,3.1,25,110.0,23.682863864948793,86.31713613505121,1.0,1.0,1,1.0,0.996,1
+362,Sumqayit,Azerbaijan,3,65,food,medium,0,sunny,Art workshop,art|culture|social,indoor,2.1,25,21.666666666666668,80.58691807567155,0.0,0.2,0.9,1,0.8065825266945269,0.605,0
+363,Shaki,Azerbaijan,2,40,culture,medium,0,mild,Concert,music|social,indoor,3.5,30,20.0,64.59182082816316,0.0,0.2,0.9,1,0.6192734542414278,0.571,0
+364,Lankaran,Azerbaijan,7,25,relaxation,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,2.6,35,3.5714285714285716,230.8022017203905,0.0,0.2,0.75,1,0.10831785751457736,0.449,0
+365,Sumqayit,Azerbaijan,5,25,nature,high,0,cloudy,Kayaking,adventure|sports|nature,outdoor,2.2,40,5.0,199.78775183121687,0.0,1.0,1.0,1,0.1251327960340647,0.839,0
+366,Sumqayit,Azerbaijan,5,70,culture,medium,1,sunny,Kayaking,adventure|sports|nature,outdoor,3.3,40,14.0,186.09721126798428,0.0,0.2,0.75,1,0.37614749583323087,0.498,0
+367,Mingachevir,Azerbaijan,7,20,shopping,medium,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.5,55,2.857142857142857,379.72684164874516,0.0,0.2,0.75,1,0.05266943972978448,0.419,0
+368,Quba,Azerbaijan,2,35,nature,low,0,sunny,Cycling tour,sports|nature|adventure,outdoor,3.1,18,17.5,38.57237834264391,0.0,1.0,0.45,1,0.9073850642314569,0.869,1
+369,Sumqayit,Azerbaijan,6,130,relaxation,medium,0,sunny,Restaurant food tour,food|social,indoor,3.1,45,21.666666666666668,266.85235555312903,0.0,0.2,0.9,1,0.4871607737189999,0.548,0
+370,Mingachevir,Azerbaijan,9,175,music,high,0,mild,Bowling,sports|social,indoor,2.1,15,19.444444444444443,145.308147756343,29.691852243656996,0.2,0.75,1,1.0,0.61,0
+371,Quba,Azerbaijan,3,15,nature,low,0,sunny,Cooking class,food|social|culture,indoor,4.0,35,5.0,106.84736827447303,0.0,0.2,1.0,1,0.14038717323825428,0.505,0
+372,Qabala,Azerbaijan,3,25,shopping,high,1,mild,Board game cafe,social|relaxation,indoor,2.9,12,8.333333333333334,33.932069745330324,0.0,0.2,0.75,1,0.7367661385713278,0.563,1
+373,Lankaran,Azerbaijan,2,45,food,medium,1,sunny,City walking tour,culture|history|social,outdoor,2.9,8,22.5,14.944703463371514,30.055296536628486,0.2,0.75,1,1.0,0.61,0
+374,Ganja,Azerbaijan,5,30,sports,low,0,cloudy,Art workshop,art|culture|social,indoor,3.3,25,6.0,129.6786969491444,0.0,0.2,1.0,1,0.23134100438844618,0.522,0
+375,Ganja,Azerbaijan,8,25,relaxation,low,1,sunny,Escape room,social|adventure,indoor,2.0,18,3.125,151.76241940418316,0.0,0.2,1.0,1,0.16473116400061097,0.51,0
+376,Lankaran,Azerbaijan,4,100,adventure,medium,0,sunny,Escape room,social|adventure,indoor,2.3,18,25.0,69.16845519223136,30.831544807768637,1.0,0.9,1,1.0,0.976,1
+377,Mingachevir,Azerbaijan,5,30,nature,medium,1,sunny,Cooking class,food|social|culture,indoor,3.0,35,6.0,170.7822186534655,0.0,0.2,0.9,1,0.17566231564699986,0.492,0
+378,Qabala,Azerbaijan,5,45,adventure,medium,1,sunny,Photography walk,art|nature|culture,outdoor,2.3,10,9.0,46.805179758979506,0.0,0.55,0.75,1,0.9614320515747365,0.75,1
+379,Baku,Azerbaijan,7,35,art,high,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.4,18,5.0,116.81751266072851,0.0,0.2,1.0,1,0.2996126111814246,0.534,0
+380,Ganja,Azerbaijan,2,85,adventure,low,0,mild,Kayaking,adventure|sports|nature,outdoor,3.1,40,42.5,81.85108401866484,3.148915981335165,1.0,0.45,1,1.0,0.886,1
+381,Shaki,Azerbaijan,6,90,history,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.6,40,15.0,237.74623928987492,0.0,0.2,0.75,1,0.37855488384935687,0.498,1
+382,Baku,Azerbaijan,2,110,history,medium,0,sunny,Concert,music|social,indoor,2.5,30,55.0,64.0126122653655,45.987387734634495,0.2,0.9,1,1.0,0.64,0
+383,Ganja,Azerbaijan,9,60,nature,low,1,mild,Forest hiking,nature|adventure|sports,outdoor,4.1,15,6.666666666666667,144.4344536699558,0.0,1.0,0.45,1,0.4154133482382588,0.781,1
+384,Mingachevir,Azerbaijan,4,35,food,medium,0,windy,Shopping & cafe day,shopping|food|social,indoor,3.6,25,8.75,100.00435212215497,0.0,1.0,0.9,1,0.3499847682353626,0.859,1
+385,Sumqayit,Azerbaijan,8,70,nature,high,1,sunny,Concert,music|social,indoor,3.0,30,8.75,248.82755906062837,0.0,0.2,0.75,1,0.2813193211566411,0.481,0
+386,Qabala,Azerbaijan,4,75,food,medium,0,sunny,Cooking class,food|social|culture,indoor,3.2,35,18.75,145.86400066323455,0.0,1.0,0.9,1,0.5141775877459802,0.889,1
+387,Shaki,Azerbaijan,3,105,nature,high,1,sunny,Board game cafe,social|relaxation,indoor,2.9,12,35.0,34.98791794245156,70.01208205754844,0.2,0.75,1,1.0,0.61,0
+388,Ganja,Azerbaijan,2,100,nature,medium,1,rainy,Escape room,social|adventure,indoor,1.9,18,50.0,35.726052820127855,64.27394717987215,0.55,0.9,1,1.0,0.787,1
+389,Quba,Azerbaijan,2,45,nature,high,1,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.5,55,22.5,113.54728709061965,0.0,1.0,1.0,1,0.39631065746279315,0.887,1
+390,Lankaran,Azerbaijan,2,95,art,medium,1,sunny,Concert,music|social,indoor,3.0,30,47.5,62.16934214857557,32.83065785142443,0.2,0.9,1,1.0,0.64,0
+391,Baku,Azerbaijan,4,125,relaxation,low,0,sunny,Spa & wellness,relaxation,indoor,3.7,50,31.25,208.07767139107352,0.0,1.0,1.0,1,0.6007372110824307,0.924,1
+392,Mingachevir,Azerbaijan,8,45,relaxation,high,1,sunny,Board game cafe,social|relaxation,indoor,2.4,12,5.625,103.6537713383514,0.0,1.0,0.75,1,0.4341376046329171,0.844,1
+393,Baku,Azerbaijan,4,50,nature,high,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.1,20,12.5,76.55563587048881,0.0,1.0,1.0,1,0.6531197792489938,0.934,1
+394,Baku,Azerbaijan,2,35,social,medium,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.4,20,17.5,42.069685922765515,0.0,1.0,0.75,1,0.831952966424695,0.916,1
+395,Mingachevir,Azerbaijan,2,65,sports,high,0,sunny,Bowling,sports|social,indoor,2.0,15,32.5,30.743830707244445,34.25616929275556,1.0,0.75,1,1.0,0.946,1
+396,Qabala,Azerbaijan,8,35,relaxation,medium,0,mild,City walking tour,culture|history|social,outdoor,1.7,8,4.375,65.23894238435709,0.0,0.2,0.75,1,0.536489383806937,0.527,0
+397,Sumqayit,Azerbaijan,6,30,nature,low,0,cloudy,Cooking class,food|social|culture,indoor,2.3,35,5.0,204.77374830765712,0.0,0.2,1.0,1,0.14650315408070405,0.506,0
+398,Baku,Azerbaijan,4,25,adventure,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,2.0,40,6.25,169.51618124617042,0.0,1.0,0.75,1,0.14747854639136274,0.793,0
+399,Mingachevir,Azerbaijan,8,70,history,low,1,mild,Photography walk,art|nature|culture,outdoor,2.4,10,8.75,76.52210665841372,0.0,0.2,0.45,1,0.9147683337113589,0.535,1
+400,Quba,Azerbaijan,5,95,nature,low,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.3,20,19.0,93.42244612028999,1.5775538797100097,1.0,0.45,1,1.0,0.886,1
+401,Ganja,Azerbaijan,1,60,relaxation,medium,1,mild,Historical site visit,history|culture|nature,outdoor,1.8,10,60.0,10.24149327012244,49.75850672987756,0.2,0.75,1,1.0,0.61,0
+402,Baku,Azerbaijan,2,45,food,low,0,mild,Escape room,social|adventure,indoor,2.0,18,22.5,33.885966184162044,11.114033815837956,0.2,1.0,1,1.0,0.66,0
+403,Lankaran,Azerbaijan,4,70,relaxation,low,1,mild,City walking tour,culture|history|social,outdoor,2.5,8,17.5,30.551852599682192,39.44814740031781,0.2,0.45,1,1.0,0.55,0
+404,Quba,Azerbaijan,4,110,sports,medium,1,mild,Horse riding,nature|adventure|sports,outdoor,2.3,35,27.5,139.3385968898547,0.0,1.0,0.75,1,0.7894438616096696,0.908,1
+405,Shaki,Azerbaijan,8,45,culture,low,0,cloudy,Kayaking,adventure|sports|nature,outdoor,3.6,40,5.625,344.04450127822986,0.0,0.2,0.45,1,0.13079703303732898,0.394,0
+406,Lankaran,Azerbaijan,3,100,relaxation,medium,0,sunny,Escape room,social|adventure,indoor,2.0,18,33.333333333333336,52.85784122462526,47.14215877537474,0.2,0.9,1,1.0,0.64,1
+407,Lankaran,Azerbaijan,3,125,nature,low,0,sunny,Horse riding,nature|adventure|sports,outdoor,2.9,35,41.666666666666664,99.42168820049778,25.578311799502217,1.0,0.45,1,1.0,0.886,1
+408,Mingachevir,Azerbaijan,2,45,history,medium,1,rainy,Mountain picnic,nature|relaxation|social,outdoor,4.7,20,22.5,41.72713070094915,3.2728692990508534,0.2,0.75,1,1.0,0.61,0
+409,Lankaran,Azerbaijan,5,50,sports,low,1,sunny,Museum visit,culture|history|art,indoor,2.4,12,10.0,60.35160146368057,0.0,0.2,1.0,1,0.8284784295258488,0.629,0
+410,Lankaran,Azerbaijan,6,50,history,medium,1,sunny,Shopping & cafe day,shopping|food|social,indoor,3.6,25,8.333333333333334,153.16090187550432,0.0,0.2,0.9,1,0.3264540714224974,0.519,0
+411,Qabala,Azerbaijan,9,60,adventure,medium,0,rainy,Shopping & cafe day,shopping|food|social,indoor,3.6,25,6.666666666666667,236.51958864321958,0.0,0.2,0.9,1,0.253678777069529,0.506,0
+412,Ganja,Azerbaijan,7,55,sports,low,1,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.7,55,7.857142857142857,375.3199690114518,0.0,0.55,0.45,1,0.14654162991876896,0.543,0
+413,Ganja,Azerbaijan,4,85,sports,medium,1,sunny,Kayaking,adventure|sports|nature,outdoor,2.6,40,21.25,152.99482767617894,0.0,1.0,0.75,1,0.5555743373227405,0.866,1
+414,Ganja,Azerbaijan,3,40,shopping,medium,0,mild,Historical site visit,history|culture|nature,outdoor,2.0,10,13.333333333333334,31.48699186266729,8.513008137332712,0.2,0.75,1,1.0,0.61,0
+415,Quba,Azerbaijan,5,40,history,medium,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.2,20,8.0,99.49471836828373,0.0,0.2,0.75,1,0.40203139077130084,0.502,0
+416,Shaki,Azerbaijan,6,210,relaxation,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.4,40,35.0,232.77619911318655,0.0,0.2,0.75,1,0.9021540896364937,0.592,0
+417,Mingachevir,Azerbaijan,5,85,food,medium,1,mild,Cycling tour,sports|nature|adventure,outdoor,2.3,18,17.0,94.55860352225437,0.0,0.2,0.75,1,0.898913444507408,0.592,0
+418,Lankaran,Azerbaijan,4,125,art,high,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.7,35,31.25,142.81350845906002,0.0,0.2,1.0,1,0.8752673423455137,0.638,0
+419,Quba,Azerbaijan,7,75,nature,high,1,sunny,City walking tour,culture|history|social,outdoor,3.1,8,10.714285714285714,59.20630507977958,15.793694920220418,0.2,1.0,1,1.0,0.66,0
+420,Sumqayit,Azerbaijan,3,45,adventure,low,0,mild,Photography walk,art|nature|culture,outdoor,3.1,10,15.0,31.52166997758173,13.47833002241827,0.55,0.45,1,1.0,0.697,1
+421,Qabala,Azerbaijan,2,135,social,high,0,mild,Bowling,sports|social,indoor,2.1,15,67.5,30.020710159788194,104.9792898402118,1.0,0.75,1,1.0,0.946,1
+422,Sumqayit,Azerbaijan,2,105,adventure,medium,0,cloudy,Board game cafe,social|relaxation,indoor,2.9,12,52.5,24.858265753978678,80.14173424602131,0.2,0.9,1,1.0,0.64,1
+423,Shaki,Azerbaijan,6,60,relaxation,medium,0,cloudy,Escape room,social|adventure,indoor,2.1,18,10.0,106.30052815405337,0.0,0.2,0.9,1,0.5644374589846488,0.562,0
+424,Sumqayit,Azerbaijan,6,80,sports,high,1,sunny,Historical site visit,history|culture|nature,outdoor,3.0,10,13.333333333333334,55.33434356508004,24.66565643491996,0.55,1.0,1,1.0,0.807,1
+425,Lankaran,Azerbaijan,2,55,relaxation,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.3,40,27.5,84.21360341386567,0.0,0.2,0.75,1,0.6531011353320658,0.548,0
+426,Sumqayit,Azerbaijan,8,50,food,high,0,sunny,Forest hiking,nature|adventure|sports,outdoor,4.3,15,6.25,127.46659571758616,0.0,0.2,1.0,1,0.39225963256114216,0.551,0
+427,Shaki,Azerbaijan,2,85,adventure,high,1,sunny,Restaurant food tour,food|social,indoor,2.9,45,42.5,96.37041441035578,0.0,0.2,0.75,1,0.8820134324426654,0.589,0
+428,Sumqayit,Azerbaijan,3,25,sports,high,0,mild,Photography walk,art|nature|culture,outdoor,3.4,10,8.333333333333334,32.134615299919496,0.0,0.55,1.0,1,0.7779772611767545,0.767,0
+429,Baku,Azerbaijan,5,85,adventure,medium,0,mild,Beach day,nature|relaxation|social,outdoor,3.9,10,17.0,51.536927330885064,33.463072669114936,0.55,0.75,1,1.0,0.757,1
+430,Ganja,Azerbaijan,3,100,relaxation,medium,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.1,55,33.333333333333336,174.65811428584595,0.0,1.0,0.75,1,0.5725471181736207,0.849,1
+431,Mingachevir,Azerbaijan,4,190,food,medium,1,sunny,Restaurant food tour,food|social,indoor,2.1,45,47.5,169.36587170218434,20.634128297815664,1.0,0.9,1,1.0,0.976,1
+432,Quba,Azerbaijan,2,65,nature,high,1,mild,Escape room,social|adventure,indoor,2.0,18,32.5,33.171175959697244,31.828824040302756,0.55,0.75,1,1.0,0.757,1
+433,Quba,Azerbaijan,3,80,culture,high,1,rainy,Cooking class,food|social|culture,indoor,3.3,35,26.666666666666668,100.98648540146263,0.0,1.0,0.75,1,0.7921852085649603,0.909,1
+434,Qabala,Azerbaijan,4,55,nature,high,0,mild,Photography walk,art|nature|culture,outdoor,3.0,10,13.75,39.30296172630185,15.697038273698148,1.0,1.0,1,1.0,0.996,1
+435,Shaki,Azerbaijan,3,95,relaxation,high,0,sunny,Concert,music|social,indoor,3.0,30,31.666666666666668,95.11699162298493,0.0,0.2,0.75,1,0.9987700239359057,0.61,0
+436,Qabala,Azerbaijan,4,100,nature,high,0,rainy,Spa & wellness,relaxation,indoor,2.8,50,25.0,198.19986659368408,0.0,0.2,0.75,1,0.5045412074116231,0.521,0
+437,Baku,Azerbaijan,2,70,art,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,3.5,10,35.0,21.227525866138862,48.77247413386114,0.2,0.75,1,1.0,0.61,0
+438,Sumqayit,Azerbaijan,4,85,relaxation,high,0,mild,Restaurant food tour,food|social,indoor,2.6,45,21.25,183.51855384707952,0.0,0.2,0.75,1,0.4631684274867812,0.513,1
+439,Ganja,Azerbaijan,1,60,food,low,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.3,55,60.0,54.04921707576768,5.950782924232321,0.2,0.45,1,1.0,0.53,0
+440,Ganja,Azerbaijan,6,20,history,medium,1,cloudy,Restaurant food tour,food|social,indoor,2.5,45,3.3333333333333335,274.5727640139952,0.0,0.2,0.9,1,0.07284043656631793,0.473,0
+441,Mingachevir,Azerbaijan,9,40,history,high,0,sunny,City walking tour,culture|history|social,outdoor,2.1,8,4.444444444444445,75.26031962222365,0.0,1.0,1.0,1,0.5314885746005839,0.912,1
+442,Baku,Azerbaijan,3,100,nature,high,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.7,35,33.333333333333336,105.08058836859028,0.0,1.0,1.0,1,0.95165055270942,0.987,1
+443,Ganja,Azerbaijan,9,85,nature,medium,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.7,35,9.444444444444445,300.5257853130309,0.0,1.0,0.75,1,0.2828376270989961,0.817,1
+444,Sumqayit,Azerbaijan,3,75,shopping,medium,0,cloudy,City walking tour,culture|history|social,outdoor,2.6,8,25.0,23.04817312238653,51.95182687761347,0.2,0.75,1,1.0,0.61,0
+445,Mingachevir,Azerbaijan,2,50,nature,high,1,sunny,Bowling,sports|social,indoor,1.6,15,25.0,30.139358154971685,19.860641845028315,0.55,0.75,1,1.0,0.757,1
+446,Qabala,Azerbaijan,2,30,culture,medium,1,mild,Art workshop,art|culture|social,indoor,2.5,25,15.0,52.3816676581753,0.0,1.0,0.9,1,0.5727194520756699,0.899,1
+447,Qabala,Azerbaijan,2,20,sports,medium,0,mild,Escape room,social|adventure,indoor,2.0,18,10.0,36.97892451256111,0.0,0.55,0.9,1,0.540848612111646,0.704,1
+448,Baku,Azerbaijan,1,180,adventure,medium,1,sunny,Board game cafe,social|relaxation,indoor,1.8,12,180.0,11.915813736721628,168.08418626327838,0.2,0.9,1,1.0,0.64,0
+449,Mingachevir,Azerbaijan,5,45,nature,medium,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.8,20,9.0,103.64368942896662,0.0,1.0,0.75,1,0.43417983524063236,0.844,1
+450,Shaki,Azerbaijan,7,20,relaxation,low,0,sunny,Concert,music|social,indoor,2.6,30,2.857142857142857,201.9191018637526,0.0,0.2,1.0,1,0.09904956893823373,0.498,0
+451,Shaki,Azerbaijan,3,35,social,low,0,sunny,Cycling tour,sports|nature|adventure,outdoor,3.9,18,11.666666666666666,50.656166008713726,0.0,0.2,0.45,1,0.690932669361108,0.494,0
+452,Sumqayit,Azerbaijan,7,25,nature,low,0,mild,Escape room,social|adventure,indoor,1.9,18,3.5714285714285716,129.70092584621065,0.0,0.55,1.0,1,0.19275112985425463,0.662,0
+453,Shaki,Azerbaijan,3,90,adventure,high,1,sunny,Restaurant food tour,food|social,indoor,3.4,45,30.0,140.09924965840554,0.0,0.2,0.75,1,0.6424017274856281,0.546,0
+454,Quba,Azerbaijan,3,25,nature,medium,1,mild,Cycling tour,sports|nature|adventure,outdoor,2.9,18,8.333333333333334,50.97731230263904,0.0,1.0,0.75,1,0.49041424254738075,0.854,1
+455,Baku,Azerbaijan,3,185,music,medium,0,mild,Mountain picnic,nature|relaxation|social,outdoor,3.1,20,61.666666666666664,58.61055751254485,126.38944248745514,0.2,0.75,1,1.0,0.61,0
+456,Quba,Azerbaijan,3,265,nature,high,1,sunny,Forest hiking,nature|adventure|sports,outdoor,5.0,15,88.33333333333333,44.9744305204173,220.0255694795827,1.0,1.0,1,1.0,0.996,1
+457,Mingachevir,Azerbaijan,5,50,relaxation,medium,1,sunny,Museum visit,culture|history|art,indoor,1.7,12,10.0,57.28999559249707,0.0,0.2,0.9,1,0.8727527290392775,0.617,0
+458,Qabala,Azerbaijan,2,70,adventure,low,1,sunny,Art workshop,art|culture|social,indoor,1.8,25,35.0,48.36556012330531,21.634439876694692,0.2,1.0,1,1.0,0.66,0
+459,Quba,Azerbaijan,3,15,nature,low,1,mild,Restaurant food tour,food|social,indoor,3.5,45,5.0,140.64678678262968,0.0,0.2,1.0,1,0.10665014354848061,0.499,0
+460,Shaki,Azerbaijan,7,95,culture,high,1,sunny,Shopping & cafe day,shopping|food|social,indoor,4.0,25,13.571428571428571,162.11338774774333,0.0,0.2,0.75,1,0.5860095906935511,0.535,0
+461,Mingachevir,Azerbaijan,3,170,culture,medium,1,cloudy,Board game cafe,social|relaxation,indoor,2.9,12,56.666666666666664,37.101755924866225,132.8982440751338,0.2,0.9,1,1.0,0.64,0
+462,Sumqayit,Azerbaijan,11,25,social,low,0,mild,Museum visit,culture|history|art,indoor,2.0,12,2.272727272727273,125.8420561496693,0.0,0.2,1.0,1,0.19866172537952206,0.516,0
+463,Baku,Azerbaijan,6,55,food,low,1,sunny,Escape room,social|adventure,indoor,1.7,18,9.166666666666666,105.83811962729449,0.0,0.2,1.0,1,0.5196615377680623,0.574,0
+464,Baku,Azerbaijan,11,60,social,low,1,mild,Forest hiking,nature|adventure|sports,outdoor,5.7,15,5.454545454545454,166.92483355594914,0.0,0.2,0.45,1,0.3594432219690635,0.435,0
+465,Lankaran,Azerbaijan,5,25,relaxation,medium,1,sunny,City walking tour,culture|history|social,outdoor,2.7,8,5.0,39.19608826248199,0.0,0.2,0.75,1,0.6378187494778577,0.545,0
+466,Lankaran,Azerbaijan,8,35,relaxation,medium,0,mild,City walking tour,culture|history|social,outdoor,2.6,8,4.375,66.75155205347,0.0,0.2,0.75,1,0.5243323776496456,0.524,0
+467,Lankaran,Azerbaijan,3,30,shopping,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.6,18,10.0,55.69579303325111,0.0,0.2,0.75,1,0.5386403239126089,0.527,0
+468,Sumqayit,Azerbaijan,3,30,adventure,medium,0,mild,Historical site visit,history|culture|nature,outdoor,2.8,10,10.0,30.223514553429567,0.0,0.55,0.75,1,0.9926046140982567,0.756,1
+469,Ganja,Azerbaijan,2,55,shopping,low,0,sunny,Cooking class,food|social|culture,indoor,3.0,35,27.5,73.0249785541368,0.0,0.2,1.0,1,0.7531669449135949,0.616,0
+470,Baku,Azerbaijan,3,205,nature,medium,0,mild,Escape room,social|adventure,indoor,1.7,18,68.33333333333333,51.609803491591194,153.3901965084088,0.55,0.9,1,1.0,0.787,1
+471,Lankaran,Azerbaijan,4,40,food,medium,1,cloudy,Spa & wellness,relaxation,indoor,2.9,50,10.0,210.5989146196229,0.0,0.2,0.9,1,0.1899345021423626,0.494,0
+472,Quba,Azerbaijan,2,40,music,high,0,sunny,Spa & wellness,relaxation,indoor,3.9,50,20.0,94.27259591180886,0.0,0.2,0.75,1,0.42430145911564404,0.506,0
+473,Quba,Azerbaijan,2,20,history,high,0,sunny,Bowling,sports|social,indoor,2.1,15,10.0,28.602510166456415,0.0,0.2,0.75,1,0.6992393284228247,0.556,0
+474,Qabala,Azerbaijan,5,30,food,medium,0,sunny,Escape room,social|adventure,indoor,1.6,18,6.0,85.91700621856373,0.0,0.2,0.9,1,0.3491741777370965,0.523,0
+475,Shaki,Azerbaijan,10,205,sports,medium,0,cloudy,Board game cafe,social|relaxation,indoor,2.5,12,20.5,120.1549543426413,84.8450456573587,0.2,0.9,1,1.0,0.64,0
+476,Mingachevir,Azerbaijan,3,30,nature,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.7,55,10.0,167.05734267374172,0.0,1.0,0.75,1,0.17957905662721546,0.778,1
+477,Baku,Azerbaijan,5,30,art,high,0,sunny,Spa & wellness,relaxation,indoor,3.4,50,6.0,245.98247173199553,0.0,0.2,0.75,1,0.12195990953650471,0.452,0
+478,Sumqayit,Azerbaijan,3,40,shopping,high,0,sunny,Photography walk,art|nature|culture,outdoor,2.2,10,13.333333333333334,30.804165334729593,9.195834665270407,0.2,1.0,1,1.0,0.66,0
+479,Lankaran,Azerbaijan,3,55,culture,high,1,sunny,Spa & wellness,relaxation,indoor,2.6,50,18.333333333333332,150.97426368250538,0.0,0.2,0.75,1,0.36430050167797773,0.496,0
+480,Sumqayit,Azerbaijan,6,35,sports,low,0,windy,Shopping & cafe day,shopping|food|social,indoor,5.0,25,5.833333333333333,138.52378992324995,0.0,0.2,1.0,1,0.25266418150551606,0.525,0
+481,Sumqayit,Azerbaijan,2,20,adventure,medium,1,cloudy,Cooking class,food|social|culture,indoor,2.4,35,10.0,71.41180951065937,0.0,0.2,0.9,1,0.28006572214102315,0.51,0
+482,Mingachevir,Azerbaijan,1,40,adventure,low,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.7,35,40.0,35.07208831874288,4.927911681257122,1.0,0.45,1,1.0,0.886,1
+483,Shaki,Azerbaijan,4,85,nature,low,1,sunny,Art workshop,art|culture|social,indoor,2.7,25,21.25,104.2061167352573,0.0,0.2,1.0,1,0.8156910809367195,0.627,0
+484,Mingachevir,Azerbaijan,11,115,social,low,0,mild,Cooking class,food|social|culture,indoor,2.6,35,10.454545454545455,369.7061778188304,0.0,1.0,1.0,1,0.3110578261863783,0.872,1
+485,Shaki,Azerbaijan,1,40,shopping,low,0,mild,City walking tour,culture|history|social,outdoor,2.5,8,40.0,7.713026316833352,32.28697368316665,0.2,0.45,1,1.0,0.55,0
+486,Ganja,Azerbaijan,5,40,food,high,1,sunny,Art workshop,art|culture|social,indoor,1.7,25,8.0,116.53242595876851,0.0,0.2,0.75,1,0.3432521006140625,0.492,0
+487,Baku,Azerbaijan,2,20,adventure,high,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.4,25,10.0,46.252488877322904,0.0,0.2,0.75,1,0.4324091629543807,0.508,0
+488,Ganja,Azerbaijan,4,40,nature,medium,1,mild,Bowling,sports|social,indoor,1.7,15,10.0,57.53800349340922,0.0,0.55,0.9,1,0.695192699979273,0.732,1
+489,Ganja,Azerbaijan,3,105,culture,low,0,sunny,Museum visit,culture|history|art,indoor,1.6,12,35.0,38.48433542179196,66.51566457820803,1.0,1.0,1,1.0,0.996,1
+490,Baku,Azerbaijan,3,80,history,low,0,sunny,Museum visit,culture|history|art,indoor,2.3,12,26.666666666666668,33.36413781287408,46.63586218712592,1.0,1.0,1,1.0,0.996,1
+491,Qabala,Azerbaijan,2,55,art,high,1,sunny,Restaurant food tour,food|social,indoor,3.7,45,27.5,94.44395459550763,0.0,0.2,0.75,1,0.5823559616447505,0.535,0
+492,Ganja,Azerbaijan,2,70,culture,low,0,rainy,Historical site visit,history|culture|nature,outdoor,1.5,10,35.0,18.92682034997678,51.07317965002322,1.0,0.45,1,1.0,0.886,1
+493,Mingachevir,Azerbaijan,3,80,shopping,low,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.0,40,26.666666666666668,124.13054522929468,0.0,0.2,0.45,1,0.6444827890848583,0.486,0
+494,Lankaran,Azerbaijan,2,175,sports,low,0,sunny,Escape room,social|adventure,indoor,2.0,18,87.5,35.94768610839617,139.05231389160383,0.55,1.0,1,1.0,0.807,1
+495,Mingachevir,Azerbaijan,3,35,history,high,1,sunny,Forest hiking,nature|adventure|sports,outdoor,6.0,15,11.666666666666666,45.211099554818894,0.0,0.2,1.0,1,0.7741461796911655,0.619,0
+496,Mingachevir,Azerbaijan,4,80,food,medium,1,mild,Restaurant food tour,food|social,indoor,2.1,45,20.0,189.54816827986537,0.0,1.0,0.9,1,0.42205630751272183,0.872,1
+497,Sumqayit,Azerbaijan,2,255,culture,medium,1,sunny,Concert,music|social,indoor,2.7,30,127.5,55.54727490675768,199.45272509324232,0.2,0.9,1,1.0,0.64,0
+498,Mingachevir,Azerbaijan,4,30,nature,medium,0,rainy,Forest hiking,nature|adventure|sports,outdoor,4.2,15,7.5,62.649500951004995,0.0,1.0,0.75,1,0.4788545725761085,0.852,1
+499,Baku,Azerbaijan,11,45,nature,medium,0,sunny,Shopping & cafe day,shopping|food|social,indoor,4.5,25,4.090909090909091,271.8907521414721,0.0,0.2,0.9,1,0.16550765204616186,0.49,0
+500,Mingachevir,Azerbaijan,4,45,history,medium,1,sunny,Photography walk,art|nature|culture,outdoor,3.3,10,11.25,42.60235924233559,2.397640757664412,0.2,0.75,1,1.0,0.61,0
+501,Sumqayit,Azerbaijan,4,145,history,low,0,sunny,Concert,music|social,indoor,3.0,30,36.25,126.29438042619368,18.705619573806317,0.2,1.0,1,1.0,0.66,0
+502,Mingachevir,Azerbaijan,4,145,food,medium,1,mild,Art workshop,art|culture|social,indoor,3.0,25,36.25,95.78161177625934,49.21838822374066,0.2,0.9,1,1.0,0.64,0
+503,Baku,Azerbaijan,2,30,sports,high,1,sunny,Photography walk,art|nature|culture,outdoor,2.2,10,15.0,19.994390583120722,10.005609416879278,0.55,1.0,1,1.0,0.807,1
+504,Qabala,Azerbaijan,3,95,history,low,0,sunny,Forest hiking,nature|adventure|sports,outdoor,5.1,15,31.666666666666668,48.141970939923674,46.858029060076326,0.2,0.45,1,1.0,0.53,0
+505,Sumqayit,Azerbaijan,5,120,relaxation,medium,1,sunny,Concert,music|social,indoor,2.6,30,24.0,158.51337455625065,0.0,0.2,0.9,1,0.7570339117183853,0.596,0
+506,Qabala,Azerbaijan,3,65,food,medium,0,sunny,Horse riding,nature|adventure|sports,outdoor,2.5,35,21.666666666666668,109.35299748539556,0.0,0.2,0.75,1,0.594405288329485,0.537,0
+507,Qabala,Azerbaijan,3,55,social,low,1,sunny,Bowling,sports|social,indoor,1.8,15,18.333333333333332,44.931266634357414,10.068733365642586,1.0,1.0,1,1.0,0.996,1
+508,Sumqayit,Azerbaijan,3,165,food,high,0,mild,Kayaking,adventure|sports|nature,outdoor,2.8,40,55.0,124.05158119389101,40.94841880610899,0.2,1.0,1,1.0,0.66,0
+509,Shaki,Azerbaijan,8,85,culture,medium,1,cloudy,Spa & wellness,relaxation,indoor,2.5,50,10.625,384.85301760654005,0.0,0.2,0.9,1,0.22086354039427322,0.5,0
+510,Sumqayit,Azerbaijan,9,85,culture,medium,0,mild,Escape room,social|adventure,indoor,2.3,18,9.444444444444445,163.11997662580046,0.0,0.2,0.9,1,0.5210888436735814,0.554,0
+511,Ganja,Azerbaijan,5,110,food,low,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.2,18,22.0,96.25883109386884,13.741168906131165,0.2,0.45,1,1.0,0.55,0
+512,Quba,Azerbaijan,4,75,relaxation,low,0,sunny,Beach day,nature|relaxation|social,outdoor,4.6,10,18.75,43.092486102260004,31.907513897739996,1.0,0.45,1,1.0,0.886,1
+513,Baku,Azerbaijan,10,65,history,low,1,cloudy,Photography walk,art|nature|culture,outdoor,3.3,10,6.5,104.42723297101037,0.0,0.2,0.45,1,0.6224429983512481,0.482,0
+514,Sumqayit,Azerbaijan,10,85,nature,high,1,mild,Board game cafe,social|relaxation,indoor,2.9,12,8.5,129.39993030031783,0.0,0.2,0.75,1,0.6568782518099333,0.548,0
+515,Ganja,Azerbaijan,3,40,food,high,0,sunny,Cooking class,food|social|culture,indoor,2.2,35,13.333333333333334,98.12127289803735,0.0,1.0,0.75,1,0.40765879628942414,0.839,1
+516,Sumqayit,Azerbaijan,3,80,food,high,0,sunny,Cycling tour,sports|nature|adventure,outdoor,3.9,18,26.666666666666668,57.305958544274404,22.694041455725596,0.2,1.0,1,1.0,0.66,0
+517,Lankaran,Azerbaijan,4,55,relaxation,high,0,mild,Mountain picnic,nature|relaxation|social,outdoor,4.4,20,13.75,83.61392679358264,0.0,1.0,1.0,1,0.6577851574388831,0.934,1
+518,Sumqayit,Azerbaijan,3,145,art,low,1,cloudy,Concert,music|social,indoor,2.0,30,48.333333333333336,94.21783823134736,50.78216176865264,0.2,1.0,1,1.0,0.66,0
+519,Quba,Azerbaijan,3,15,culture,medium,0,cloudy,Photography walk,art|nature|culture,outdoor,3.1,10,5.0,27.93488854617608,0.0,1.0,0.75,1,0.5369629442124015,0.863,1
+520,Mingachevir,Azerbaijan,4,35,social,high,1,cloudy,Beach day,nature|relaxation|social,outdoor,4.0,10,8.75,37.90741678456494,0.0,1.0,1.0,1,0.9233021653496375,0.982,1
+521,Lankaran,Azerbaijan,4,100,art,low,0,mild,Bowling,sports|social,indoor,2.1,15,25.0,64.29145612904298,35.708543870957016,0.2,1.0,1,1.0,0.66,0
+522,Shaki,Azerbaijan,8,175,food,medium,1,sunny,Board game cafe,social|relaxation,indoor,2.7,12,21.875,103.28292526529657,71.71707473470343,0.2,0.9,1,1.0,0.64,0
+523,Sumqayit,Azerbaijan,3,55,art,medium,0,sunny,Historical site visit,history|culture|nature,outdoor,2.5,10,18.333333333333332,29.027166258358665,25.972833741641335,0.2,0.75,1,1.0,0.61,0
+524,Mingachevir,Azerbaijan,3,85,adventure,medium,0,sunny,Art workshop,art|culture|social,indoor,1.8,25,28.333333333333332,72.39547378252881,12.60452621747119,0.2,0.9,1,1.0,0.64,1
+525,Sumqayit,Azerbaijan,7,65,culture,high,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.1,35,9.285714285714286,239.32453005601684,0.0,0.2,1.0,1,0.2715977337750792,0.529,0
+526,Qabala,Azerbaijan,12,30,adventure,medium,0,sunny,Beach day,nature|relaxation|social,outdoor,3.5,10,2.5,126.87687037432921,0.0,0.55,0.75,1,0.23644971626026054,0.62,0
+527,Mingachevir,Azerbaijan,2,50,music,medium,0,sunny,Photography walk,art|nature|culture,outdoor,3.0,10,25.0,19.238742696174537,30.761257303825463,0.2,0.75,1,1.0,0.61,0
+528,Baku,Azerbaijan,1,160,food,medium,1,cloudy,Mountain picnic,nature|relaxation|social,outdoor,3.0,20,160.0,21.230808482345655,138.76919151765435,0.2,0.75,1,1.0,0.61,0
+529,Sumqayit,Azerbaijan,6,30,food,medium,0,mild,Photography walk,art|nature|culture,outdoor,1.8,10,5.0,59.68182768077939,0.0,0.2,0.75,1,0.5026655711762249,0.52,1
+530,Shaki,Azerbaijan,4,135,food,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,4.0,10,33.75,37.97587957999553,97.02412042000446,0.2,0.75,1,1.0,0.61,0
+531,Mingachevir,Azerbaijan,7,155,nature,low,0,sunny,Beach day,nature|relaxation|social,outdoor,3.3,10,22.142857142857142,65.13022040197936,89.86977959802064,1.0,0.45,1,1.0,0.886,1
+532,Mingachevir,Azerbaijan,1,40,adventure,medium,1,cloudy,Museum visit,culture|history|art,indoor,1.8,12,40.0,12.957712963841214,27.042287036158786,0.2,0.9,1,1.0,0.64,0
+533,Shaki,Azerbaijan,6,150,relaxation,low,1,sunny,Board game cafe,social|relaxation,indoor,1.8,12,25.0,76.53939160066811,73.46060839933189,1.0,1.0,1,1.0,0.996,1
+534,Mingachevir,Azerbaijan,6,120,food,medium,1,cloudy,Cooking class,food|social|culture,indoor,2.1,35,20.0,215.96517129951275,0.0,1.0,0.9,1,0.5556451499930848,0.896,1
+535,Mingachevir,Azerbaijan,4,30,social,high,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.6,20,7.5,83.39617294321938,0.0,1.0,1.0,1,0.35972873743769535,0.881,1
+536,Ganja,Azerbaijan,5,75,culture,low,1,sunny,Forest hiking,nature|adventure|sports,outdoor,5.7,15,15.0,73.54572091944341,1.4542790805565886,0.2,0.45,1,1.0,0.55,0
+537,Quba,Azerbaijan,5,20,social,high,1,mild,Art workshop,art|culture|social,indoor,2.8,25,4.0,120.94420847374346,0.0,1.0,0.75,1,0.1653655040815115,0.796,1
+538,Mingachevir,Azerbaijan,4,55,relaxation,low,0,sunny,Restaurant food tour,food|social,indoor,2.9,45,13.75,184.5633586593057,0.0,0.2,1.0,1,0.2980006454126527,0.534,1
+539,Lankaran,Azerbaijan,11,115,social,high,0,mild,City walking tour,culture|history|social,outdoor,2.1,8,10.454545454545455,90.13167801749086,24.868321982509144,1.0,1.0,1,1.0,0.996,1
+540,Mingachevir,Azerbaijan,3,50,adventure,medium,1,rainy,Shopping & cafe day,shopping|food|social,indoor,3.2,25,16.666666666666668,69.97634540022216,0.0,0.2,0.9,1,0.7145271693460182,0.589,0
+541,Quba,Azerbaijan,3,100,nature,high,0,cloudy,Concert,music|social,indoor,2.1,30,33.333333333333336,87.55579050051382,12.444209499486178,0.2,0.75,1,1.0,0.61,0
+542,Lankaran,Azerbaijan,5,55,relaxation,low,1,cloudy,Restaurant food tour,food|social,indoor,2.4,45,11.0,207.9749960221579,0.0,0.2,1.0,1,0.2644548674213713,0.528,0
+543,Quba,Azerbaijan,8,25,nature,low,0,mild,Concert,music|social,indoor,3.7,30,3.125,243.8274143759196,0.0,0.2,1.0,1,0.1025315388098911,0.498,0
+544,Mingachevir,Azerbaijan,3,160,relaxation,high,1,cloudy,City walking tour,culture|history|social,outdoor,1.8,8,53.333333333333336,22.605171824240028,137.39482817575998,0.2,1.0,1,1.0,0.66,0
+545,Baku,Azerbaijan,6,65,culture,high,1,mild,City walking tour,culture|history|social,outdoor,2.1,8,10.833333333333334,46.20900981961187,18.79099018038813,1.0,1.0,1,1.0,0.996,1
+546,Baku,Azerbaijan,2,60,nature,medium,0,sunny,Concert,music|social,indoor,2.1,30,30.0,63.97932593131372,0.0,0.2,0.9,1,0.9378029406626478,0.629,0
+547,Sumqayit,Azerbaijan,11,285,sports,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,2.3,35,25.90909090909091,392.9039231077352,0.0,1.0,0.75,1,0.7253681707877789,0.897,1
+548,Mingachevir,Azerbaijan,3,80,culture,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.9,55,26.666666666666668,153.87039803270167,0.0,0.2,0.75,1,0.519918067560973,0.524,0
+549,Baku,Azerbaijan,2,105,adventure,medium,1,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.7,55,52.5,108.88238539545698,0.0,1.0,0.75,1,0.9643433106157961,0.94,1
+550,Quba,Azerbaijan,6,55,shopping,medium,0,mild,Restaurant food tour,food|social,indoor,3.2,45,9.166666666666666,283.6293971264979,0.0,0.2,0.9,1,0.1939150192371285,0.495,0
+551,Mingachevir,Azerbaijan,2,30,nature,medium,1,sunny,Kayaking,adventure|sports|nature,outdoor,3.1,40,15.0,85.59310472962606,0.0,1.0,0.75,1,0.350495522913497,0.829,1
+552,Quba,Azerbaijan,3,30,relaxation,low,0,sunny,Bowling,sports|social,indoor,2.3,15,10.0,44.0861104596628,0.0,0.2,1.0,1,0.6804864318309259,0.602,0
+553,Quba,Azerbaijan,8,75,nature,high,1,rainy,Museum visit,culture|history|art,indoor,2.5,12,9.375,96.86997292693277,0.0,0.2,0.75,1,0.7742337252078217,0.569,0
+554,Ganja,Azerbaijan,7,200,history,low,0,sunny,Shopping & cafe day,shopping|food|social,indoor,4.0,25,28.571428571428573,174.65575467782753,25.34424532217247,0.2,1.0,1,1.0,0.66,0
+555,Lankaran,Azerbaijan,3,60,social,low,1,sunny,Shopping & cafe day,shopping|food|social,indoor,3.3,25,20.0,77.20548248722972,0.0,1.0,1.0,1,0.7771468821521113,0.956,1
+556,Sumqayit,Azerbaijan,3,80,social,medium,0,cloudy,Photography walk,art|nature|culture,outdoor,3.3,10,26.666666666666668,29.392906489701957,50.60709351029804,0.2,0.75,1,1.0,0.61,0
+557,Lankaran,Azerbaijan,10,50,social,medium,0,sunny,Concert,music|social,indoor,4.0,30,5.0,299.23642892100213,0.0,1.0,0.9,1,0.16709195528195503,0.826,1
+558,Baku,Azerbaijan,6,330,nature,medium,1,mild,Shopping & cafe day,shopping|food|social,indoor,4.9,25,55.0,149.89590854005866,180.10409145994134,0.2,0.9,1,1.0,0.64,0
+559,Quba,Azerbaijan,6,45,art,high,1,sunny,Concert,music|social,indoor,2.9,30,7.5,186.6268205411098,0.0,0.2,0.75,1,0.24112289899986528,0.473,0
+560,Mingachevir,Azerbaijan,6,55,food,low,0,mild,Cooking class,food|social|culture,indoor,3.0,35,9.166666666666666,208.06953573923843,0.0,1.0,1.0,1,0.264334708128192,0.864,1
+561,Quba,Azerbaijan,4,90,nature,high,1,sunny,Escape room,social|adventure,indoor,2.2,18,22.5,67.35125660461227,22.648743395387726,0.55,0.75,1,1.0,0.757,1
+562,Baku,Azerbaijan,8,40,nature,high,1,sunny,Board game cafe,social|relaxation,indoor,2.6,12,5.0,94.48170517260158,0.0,0.2,0.75,1,0.4233623845688113,0.506,0
+563,Qabala,Azerbaijan,3,20,social,medium,1,mild,Cycling tour,sports|nature|adventure,outdoor,2.2,18,6.666666666666667,55.7102627583988,0.0,0.2,0.75,1,0.3590002812719606,0.495,0
+564,Lankaran,Azerbaijan,4,35,adventure,low,0,sunny,Kayaking,adventure|sports|nature,outdoor,2.9,40,8.75,171.28336514445755,0.0,1.0,0.45,1,0.20433974992540332,0.743,1
+565,Sumqayit,Azerbaijan,8,85,music,medium,1,mild,Photography walk,art|nature|culture,outdoor,3.1,10,10.625,74.1655719835323,10.834428016467697,0.2,0.75,1,1.0,0.61,0
+566,Mingachevir,Azerbaijan,2,345,nature,low,0,mild,Historical site visit,history|culture|nature,outdoor,2.1,10,172.5,18.817501289048842,326.18249871095117,1.0,0.45,1,1.0,0.886,1
+567,Sumqayit,Azerbaijan,2,55,sports,low,0,sunny,Escape room,social|adventure,indoor,2.0,18,27.5,36.16841142801198,18.83158857198802,0.55,1.0,1,1.0,0.807,1
+568,Sumqayit,Azerbaijan,1,65,food,high,0,mild,Board game cafe,social|relaxation,indoor,2.2,12,65.0,11.824880121599158,53.17511987840084,0.2,0.75,1,1.0,0.61,0
+569,Shaki,Azerbaijan,7,65,adventure,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.3,55,9.285714285714286,414.19605619871516,0.0,1.0,0.75,1,0.1569305140095673,0.794,1
+570,Sumqayit,Azerbaijan,3,60,nature,low,0,mild,Escape room,social|adventure,indoor,2.1,18,20.0,50.960444789912295,9.039555210087705,0.55,1.0,1,1.0,0.807,1
+571,Qabala,Azerbaijan,10,80,shopping,medium,1,mild,Forest hiking,nature|adventure|sports,outdoor,4.2,15,8.0,141.77232906286483,0.0,0.2,0.75,1,0.5642850091326801,0.532,0
+572,Baku,Azerbaijan,3,160,nature,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,2.8,35,53.333333333333336,104.60149664474277,55.39850335525723,1.0,0.75,1,1.0,0.946,1
+573,Sumqayit,Azerbaijan,1,70,nature,high,0,sunny,Restaurant food tour,food|social,indoor,2.5,45,70.0,46.952987323642894,23.047012676357106,0.2,0.75,1,1.0,0.61,0
+574,Sumqayit,Azerbaijan,6,20,food,low,0,cloudy,Beach day,nature|relaxation|social,outdoor,3.8,10,3.3333333333333335,63.00882686750008,0.0,0.2,0.45,1,0.317415844641221,0.427,0
+575,Qabala,Azerbaijan,3,75,sports,medium,1,sunny,Bowling,sports|social,indoor,2.0,15,25.0,47.340257284787505,27.659742715212495,1.0,0.9,1,1.0,0.976,1
+576,Sumqayit,Azerbaijan,5,75,nature,high,1,sunny,Board game cafe,social|relaxation,indoor,2.1,12,15.0,62.49158552469189,12.508414475308108,0.2,0.75,1,1.0,0.61,0
+577,Qabala,Azerbaijan,7,25,culture,low,1,rainy,Historical site visit,history|culture|nature,outdoor,2.2,10,3.5714285714285716,65.14329497631034,0.0,1.0,0.45,1,0.3837693504617991,0.775,1
+578,Quba,Azerbaijan,5,125,culture,medium,1,cloudy,Kayaking,adventure|sports|nature,outdoor,3.2,40,25.0,204.25737474633027,0.0,0.2,0.75,1,0.6119730078546198,0.54,1
+579,Ganja,Azerbaijan,3,55,nature,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.0,55,18.333333333333332,164.30008289553453,0.0,1.0,0.75,1,0.33475333080002256,0.806,1
+580,Lankaran,Azerbaijan,5,30,food,low,1,sunny,Cooking class,food|social|culture,indoor,3.3,35,6.0,178.6626407931741,0.0,1.0,1.0,1,0.16791423135141617,0.846,1
+581,Baku,Azerbaijan,6,25,social,high,0,cloudy,City walking tour,culture|history|social,outdoor,2.6,8,4.166666666666667,44.29786613856672,0.0,1.0,1.0,1,0.5643612701749179,0.918,1
+582,Mingachevir,Azerbaijan,6,25,art,medium,0,cloudy,Forest hiking,nature|adventure|sports,outdoor,4.2,15,4.166666666666667,87.3843295570768,0.0,0.2,0.75,1,0.28609248507961327,0.481,0
+583,Baku,Azerbaijan,3,30,shopping,medium,0,mild,Escape room,social|adventure,indoor,2.3,18,10.0,54.6838989631615,0.0,0.2,0.9,1,0.5486075530241522,0.559,0
+584,Lankaran,Azerbaijan,1,65,relaxation,low,1,mild,Museum visit,culture|history|art,indoor,2.4,12,65.0,12.436200201299911,52.56379979870009,0.2,1.0,1,1.0,0.66,0
+585,Qabala,Azerbaijan,5,80,sports,low,0,sunny,Beach day,nature|relaxation|social,outdoor,4.9,10,16.0,52.564203744263416,27.435796255736584,0.55,0.45,1,1.0,0.697,1
+586,Quba,Azerbaijan,3,105,culture,medium,0,rainy,Mountain picnic,nature|relaxation|social,outdoor,4.7,20,35.0,63.13861200417005,41.86138799582995,0.2,0.75,1,1.0,0.61,0
+587,Sumqayit,Azerbaijan,3,95,food,high,1,sunny,Beach day,nature|relaxation|social,outdoor,4.8,10,31.666666666666668,29.575431761633155,65.42456823836685,0.2,1.0,1,1.0,0.66,0
+588,Sumqayit,Azerbaijan,3,20,nature,high,1,sunny,City walking tour,culture|history|social,outdoor,3.3,8,6.666666666666667,23.254968661097216,0.0,0.2,1.0,1,0.8600312600488519,0.635,0
+589,Ganja,Azerbaijan,5,25,art,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,3.5,10,5.0,47.36009708216432,0.0,0.2,0.75,1,0.5278705395520595,0.525,0
+590,Baku,Azerbaijan,7,65,nature,medium,0,sunny,Spa & wellness,relaxation,indoor,3.2,50,9.285714285714286,352.5631066627881,0.0,0.2,0.9,1,0.18436415714412738,0.493,0
+591,Baku,Azerbaijan,4,80,nature,low,0,cloudy,Concert,music|social,indoor,2.2,30,20.0,127.48206315936804,0.0,0.2,1.0,1,0.6275392633078922,0.593,0
+592,Baku,Azerbaijan,4,60,relaxation,low,1,mild,Forest hiking,nature|adventure|sports,outdoor,4.9,15,15.0,55.234594565172245,4.7654054348277555,0.2,0.45,1,1.0,0.55,0
+593,Ganja,Azerbaijan,1,115,art,high,0,mild,Art workshop,art|culture|social,indoor,2.3,25,115.0,26.341680838879483,88.65831916112052,1.0,0.75,1,1.0,0.946,1
+594,Qabala,Azerbaijan,2,80,relaxation,medium,1,mild,Cooking class,food|social|culture,indoor,2.3,35,40.0,74.83880748427968,5.161192515720316,0.2,0.9,1,1.0,0.64,0
+595,Lankaran,Azerbaijan,11,70,nature,low,1,mild,Mountain picnic,nature|relaxation|social,outdoor,3.8,20,6.363636363636363,216.76613378136432,0.0,1.0,0.45,1,0.32292867330744446,0.764,1
+596,Qabala,Azerbaijan,7,40,relaxation,high,1,sunny,Board game cafe,social|relaxation,indoor,2.3,12,5.714285714285714,81.59859974149416,0.0,1.0,0.75,1,0.4902044903554807,0.854,1
+597,Lankaran,Azerbaijan,2,50,nature,low,0,sunny,Cycling tour,sports|nature|adventure,outdoor,2.9,18,25.0,35.51473270547572,14.485267294524277,1.0,0.45,1,1.0,0.886,1
+598,Lankaran,Azerbaijan,7,50,art,low,0,sunny,Historical site visit,history|culture|nature,outdoor,1.7,10,7.142857142857143,65.13197781604798,0.0,0.2,0.45,1,0.767672066418969,0.508,0
+599,Lankaran,Azerbaijan,1,95,sports,low,0,cloudy,Museum visit,culture|history|art,indoor,1.5,12,95.0,12.200066591493602,82.7999334085064,0.2,1.0,1,1.0,0.66,0
+600,Ganja,Azerbaijan,3,35,food,medium,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.8,55,11.666666666666666,176.75955909089663,0.0,0.2,0.75,1,0.19800909314331136,0.446,0
+601,Shaki,Azerbaijan,8,40,sports,medium,0,sunny,Cycling tour,sports|nature|adventure,outdoor,3.8,18,5.0,135.23227760235608,0.0,1.0,0.75,1,0.29578737198835064,0.819,1
+602,Quba,Azerbaijan,7,55,art,high,1,rainy,Horse riding,nature|adventure|sports,outdoor,1.8,35,7.857142857142857,255.03646726812548,0.0,0.2,1.0,1,0.21565543386459038,0.519,0
+603,Ganja,Azerbaijan,2,20,social,medium,0,sunny,Art workshop,art|culture|social,indoor,2.6,25,10.0,50.31098857015983,0.0,1.0,0.9,1,0.3975274700100464,0.868,1
+604,Mingachevir,Azerbaijan,3,15,sports,low,0,sunny,Cycling tour,sports|nature|adventure,outdoor,2.8,18,5.0,54.62540834863106,0.0,1.0,0.45,1,0.27459748958335994,0.755,1
+605,Shaki,Azerbaijan,9,50,nature,low,0,sunny,Board game cafe,social|relaxation,indoor,1.6,12,5.555555555555555,101.47336611963163,0.0,0.2,1.0,1,0.49274013381060694,0.569,0
+606,Mingachevir,Azerbaijan,4,40,food,medium,0,sunny,City walking tour,culture|history|social,outdoor,2.2,8,10.0,33.74025901497034,6.259740985029659,0.2,0.75,1,1.0,0.61,0
+607,Ganja,Azerbaijan,7,45,food,medium,1,mild,Beach day,nature|relaxation|social,outdoor,3.4,10,6.428571428571429,67.4366268465806,0.0,0.2,0.75,1,0.6672931625476423,0.55,0
+608,Quba,Azerbaijan,1,20,art,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,4.9,15,20.0,14.351470607383153,5.648529392616847,0.2,0.75,1,1.0,0.61,0
+609,Shaki,Azerbaijan,8,20,culture,low,1,mild,Spa & wellness,relaxation,indoor,3.4,50,2.5,402.886189379437,0.0,0.2,1.0,1,0.04964181083200164,0.489,0
+610,Lankaran,Azerbaijan,8,15,adventure,medium,1,sunny,Cooking class,food|social|culture,indoor,3.2,35,1.875,296.8518572984751,0.0,0.2,0.9,1,0.0505302548433038,0.469,0
+611,Baku,Azerbaijan,4,85,culture,medium,1,cloudy,Historical site visit,history|culture|nature,outdoor,1.9,10,21.25,38.03297986274481,46.96702013725519,1.0,0.75,1,1.0,0.946,1
+612,Baku,Azerbaijan,9,40,relaxation,medium,1,windy,Kayaking,adventure|sports|nature,outdoor,3.9,40,4.444444444444445,332.01314619541006,0.0,0.2,0.75,1,0.12047715717996767,0.452,0
+613,Mingachevir,Azerbaijan,2,75,history,low,0,mild,Mountain picnic,nature|relaxation|social,outdoor,4.7,20,37.5,40.02130768237898,34.97869231762102,0.2,0.45,1,1.0,0.55,1
+614,Qabala,Azerbaijan,2,135,culture,medium,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.0,25,67.5,52.379280878744005,82.620719121256,0.2,0.9,1,1.0,0.64,0
+615,Sumqayit,Azerbaijan,2,25,adventure,low,1,cloudy,Cooking class,food|social|culture,indoor,3.7,35,12.5,74.65382982333355,0.0,0.2,1.0,1,0.3348790016421379,0.54,0
+616,Mingachevir,Azerbaijan,2,75,culture,medium,0,sunny,Cooking class,food|social|culture,indoor,2.9,35,37.5,72.51779598137351,2.48220401862649,1.0,0.9,1,1.0,0.976,1
+617,Qabala,Azerbaijan,4,60,social,medium,1,mild,Escape room,social|adventure,indoor,1.9,18,15.0,70.32968502680221,0.0,1.0,0.9,1,0.8531248217183736,0.95,1
+618,Sumqayit,Azerbaijan,3,40,culture,medium,0,rainy,Cycling tour,sports|nature|adventure,outdoor,3.8,18,13.333333333333334,51.28788106050893,0.0,0.2,0.75,1,0.779911339148685,0.57,0
+619,Quba,Azerbaijan,6,45,nature,medium,1,mild,Bowling,sports|social,indoor,1.9,15,7.5,90.94414440965797,0.0,0.55,0.9,1,0.4948092072569012,0.696,1
+620,Baku,Azerbaijan,4,100,social,high,0,sunny,Museum visit,culture|history|art,indoor,2.2,12,25.0,44.58938410426575,55.41061589573425,0.2,0.75,1,1.0,0.61,0
+621,Mingachevir,Azerbaijan,4,20,culture,high,0,cloudy,Restaurant food tour,food|social,indoor,2.3,45,5.0,180.23036793321805,0.0,0.2,0.75,1,0.11096909044435138,0.45,0
+622,Quba,Azerbaijan,2,90,relaxation,low,0,sunny,Restaurant food tour,food|social,indoor,2.4,45,45.0,96.22614010672298,0.0,0.2,1.0,1,0.9352967904582096,0.648,0
+623,Qabala,Azerbaijan,4,70,relaxation,low,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.0,55,17.5,219.50737251501945,0.0,1.0,0.45,1,0.31889589492129866,0.763,1
+624,Qabala,Azerbaijan,4,45,adventure,high,0,sunny,City walking tour,culture|history|social,outdoor,1.9,8,11.25,32.14884074579129,12.85115925420871,0.2,1.0,1,1.0,0.66,0
+625,Shaki,Azerbaijan,6,25,art,medium,1,mild,Historical site visit,history|culture|nature,outdoor,2.1,10,4.166666666666667,61.222816451305015,0.0,0.2,0.75,1,0.4083444939173017,0.504,0
+626,Ganja,Azerbaijan,3,35,food,medium,0,sunny,Beach day,nature|relaxation|social,outdoor,4.3,10,11.666666666666666,32.27583921823956,2.724160781760439,0.2,0.75,1,1.0,0.61,0
+627,Qabala,Azerbaijan,4,120,music,medium,1,rainy,Board game cafe,social|relaxation,indoor,1.8,12,30.0,44.5143386531051,75.4856613468949,0.2,0.9,1,1.0,0.64,0
+628,Sumqayit,Azerbaijan,6,40,history,medium,1,mild,Bowling,sports|social,indoor,1.5,15,6.666666666666667,86.94845926731921,0.0,0.2,0.9,1,0.46004265443073306,0.543,0
+629,Qabala,Azerbaijan,4,40,adventure,low,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.9,35,10.0,129.16869220203668,0.0,1.0,0.45,1,0.3096725632046718,0.762,1
+630,Baku,Azerbaijan,3,40,nature,medium,1,sunny,Photography walk,art|nature|culture,outdoor,2.8,10,13.333333333333334,29.05665278573243,10.943347214267568,1.0,0.75,1,1.0,0.946,0
+631,Lankaran,Azerbaijan,3,195,culture,high,0,sunny,Forest hiking,nature|adventure|sports,outdoor,4.1,15,65.0,43.149802949018856,151.85019705098114,0.2,1.0,1,1.0,0.66,0
+632,Baku,Azerbaijan,5,40,nature,medium,1,rainy,Cycling tour,sports|nature|adventure,outdoor,3.0,18,8.0,90.56340406087568,0.0,1.0,0.75,1,0.4416795107780231,0.846,1
+633,Shaki,Azerbaijan,6,45,culture,medium,0,mild,Beach day,nature|relaxation|social,outdoor,4.7,10,7.5,56.09290932763708,0.0,0.2,0.75,1,0.8022404353669068,0.574,0
+634,Lankaran,Azerbaijan,4,35,sports,high,1,cloudy,Horse riding,nature|adventure|sports,outdoor,1.5,35,8.75,142.9772084339324,0.0,1.0,1.0,1,0.2447942604514689,0.86,1
+635,Quba,Azerbaijan,5,15,culture,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.0,55,3.0,291.30799910516305,0.0,0.2,0.75,1,0.05149189190161907,0.419,0
+636,Qabala,Azerbaijan,2,65,adventure,high,1,windy,Art workshop,art|culture|social,indoor,2.3,25,32.5,50.30144618642809,14.698553813571912,0.2,0.75,1,1.0,0.61,0
+637,Ganja,Azerbaijan,4,50,culture,medium,0,rainy,Art workshop,art|culture|social,indoor,2.5,25,12.5,94.58971773161056,0.0,1.0,0.9,1,0.5285986806924438,0.891,1
+638,Baku,Azerbaijan,5,165,relaxation,medium,1,sunny,Spa & wellness,relaxation,indoor,3.9,50,33.0,257.8973910106192,0.0,1.0,0.9,1,0.6397893338642032,0.911,1
+639,Shaki,Azerbaijan,1,150,history,medium,1,rainy,Shopping & cafe day,shopping|food|social,indoor,4.8,25,150.0,24.957498783577904,125.0425012164221,0.2,0.9,1,1.0,0.64,0
+640,Sumqayit,Azerbaijan,3,85,food,medium,1,mild,City walking tour,culture|history|social,outdoor,1.7,8,28.333333333333332,25.368683326837907,59.63131667316209,0.2,0.75,1,1.0,0.61,0
+641,Shaki,Azerbaijan,3,20,relaxation,low,0,mild,Museum visit,culture|history|art,indoor,1.6,12,6.666666666666667,34.20433559201879,0.0,0.2,1.0,1,0.5847211955395146,0.585,0
+642,Quba,Azerbaijan,6,35,social,low,0,rainy,Spa & wellness,relaxation,indoor,3.1,50,5.833333333333333,309.72576097964225,0.0,0.2,1.0,1,0.11300319317740086,0.5,0
+643,Shaki,Azerbaijan,7,135,history,low,1,sunny,City walking tour,culture|history|social,outdoor,2.3,8,19.285714285714285,60.236225854426024,74.76377414557398,1.0,0.45,1,1.0,0.886,1
+644,Qabala,Azerbaijan,4,80,nature,high,0,mild,Mountain picnic,nature|relaxation|social,outdoor,3.2,20,20.0,79.46733683884564,0.5326631611543604,1.0,1.0,1,1.0,0.996,0
+645,Quba,Azerbaijan,9,60,adventure,medium,1,windy,Cycling tour,sports|nature|adventure,outdoor,3.9,18,6.666666666666667,152.65547380079232,0.0,1.0,0.75,1,0.393041916585952,0.837,1
+646,Baku,Azerbaijan,11,35,shopping,low,0,mild,Cycling tour,sports|nature|adventure,outdoor,2.7,18,3.1818181818181817,206.91637585833166,0.0,0.2,0.45,1,0.16915045923655295,0.4,0
+647,Mingachevir,Azerbaijan,4,40,history,high,1,mild,Cycling tour,sports|nature|adventure,outdoor,3.2,18,10.0,70.58819541178505,0.0,0.2,1.0,1,0.5666669868333509,0.582,0
+648,Ganja,Azerbaijan,3,60,relaxation,low,0,mild,Cooking class,food|social|culture,indoor,3.7,35,20.0,96.88837138986456,0.0,0.2,1.0,1,0.6192693626624068,0.591,0
+649,Baku,Azerbaijan,2,105,relaxation,medium,1,sunny,Spa & wellness,relaxation,indoor,3.9,50,52.5,95.42558507068114,9.574414929318863,1.0,0.9,1,1.0,0.976,1
+650,Qabala,Azerbaijan,3,150,nature,medium,1,sunny,Bowling,sports|social,indoor,2.4,15,50.0,45.185835303272285,104.81416469672772,0.55,0.9,1,1.0,0.787,1
+651,Quba,Azerbaijan,6,85,art,medium,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.1,55,14.166666666666666,309.53852718330546,0.0,0.2,0.75,1,0.27460232745006213,0.459,0
+652,Sumqayit,Azerbaijan,5,60,culture,medium,0,sunny,Board game cafe,social|relaxation,indoor,2.9,12,12.0,61.88383517367954,0.0,0.2,0.9,1,0.9695585257702196,0.635,0
+653,Lankaran,Azerbaijan,2,45,social,medium,1,sunny,Concert,music|social,indoor,4.0,30,22.5,55.70303961157086,0.0,1.0,0.9,1,0.8078553758249921,0.941,1
+654,Shaki,Azerbaijan,4,75,food,medium,0,sunny,Escape room,social|adventure,indoor,2.3,18,18.75,68.22622288449735,6.773777115502654,0.2,0.9,1,1.0,0.64,0
+655,Quba,Azerbaijan,2,165,social,medium,0,windy,Museum visit,culture|history|art,indoor,1.8,12,82.5,25.059760053901215,139.94023994609879,0.2,0.9,1,1.0,0.64,0
+656,Qabala,Azerbaijan,4,95,music,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,3.4,18,23.75,77.48422688923858,17.515773110761415,0.2,0.75,1,1.0,0.61,0
+657,Shaki,Azerbaijan,8,95,art,high,0,sunny,Concert,music|social,indoor,2.7,30,11.875,231.63810140027846,0.0,0.2,0.75,1,0.4101225119085085,0.504,0
+658,Sumqayit,Azerbaijan,4,70,relaxation,low,1,sunny,Cooking class,food|social|culture,indoor,2.6,35,17.5,148.24144848381863,0.0,0.2,1.0,1,0.47220261752664194,0.565,0
+659,Baku,Azerbaijan,8,100,culture,low,1,sunny,Cooking class,food|social|culture,indoor,2.4,35,12.5,269.46142212377595,0.0,1.0,1.0,1,0.3711106369581373,0.883,1
+660,Baku,Azerbaijan,3,85,nature,medium,0,rainy,Museum visit,culture|history|art,indoor,2.5,12,28.333333333333332,33.64874251825331,51.35125748174669,0.2,0.9,1,1.0,0.64,0
+661,Shaki,Azerbaijan,5,60,culture,medium,1,rainy,Concert,music|social,indoor,3.6,30,12.0,148.5699613804327,0.0,0.2,0.9,1,0.40385014199715785,0.533,0
+662,Ganja,Azerbaijan,7,210,culture,medium,0,sunny,City walking tour,culture|history|social,outdoor,1.7,8,30.0,56.05386644216223,153.94613355783775,1.0,0.75,1,1.0,0.946,1
+663,Qabala,Azerbaijan,1,80,culture,high,1,sunny,Horse riding,nature|adventure|sports,outdoor,3.0,35,80.0,35.98005172205112,44.01994827794888,0.2,1.0,1,1.0,0.66,0
+664,Shaki,Azerbaijan,2,95,art,low,1,mild,Shopping & cafe day,shopping|food|social,indoor,4.0,25,47.5,52.748995130202516,42.251004869797484,0.2,1.0,1,1.0,0.66,0
+665,Ganja,Azerbaijan,6,25,nature,high,1,sunny,Spa & wellness,relaxation,indoor,3.6,50,4.166666666666667,281.09897871505945,0.0,0.2,0.75,1,0.08893664471595843,0.446,0
+666,Qabala,Azerbaijan,5,35,social,low,0,sunny,Historical site visit,history|culture|nature,outdoor,1.8,10,7.0,46.79607274209227,0.0,0.2,0.45,1,0.7479260106482845,0.505,0
+667,Qabala,Azerbaijan,3,185,art,medium,0,mild,Bowling,sports|social,indoor,2.0,15,61.666666666666664,43.04102603364126,141.95897396635874,0.2,0.9,1,1.0,0.64,0
+668,Qabala,Azerbaijan,6,80,nature,low,1,sunny,Cooking class,food|social|culture,indoor,3.2,35,13.333333333333334,205.0928272944519,0.0,0.2,1.0,1,0.39006727370891403,0.55,0
+669,Shaki,Azerbaijan,6,55,culture,medium,0,mild,Beach day,nature|relaxation|social,outdoor,4.4,10,9.166666666666666,57.34428703812463,0.0,0.2,0.75,1,0.9591190830122963,0.603,0
+670,Qabala,Azerbaijan,2,85,food,medium,1,mild,Photography walk,art|nature|culture,outdoor,3.1,10,42.5,19.467743258479235,65.53225674152077,0.2,0.75,1,1.0,0.61,0
+671,Sumqayit,Azerbaijan,1,75,nature,low,0,sunny,City walking tour,culture|history|social,outdoor,2.2,8,75.0,8.110186086440114,66.88981391355989,0.2,0.45,1,1.0,0.55,0
+672,Qabala,Azerbaijan,3,95,sports,high,1,cloudy,Museum visit,culture|history|art,indoor,2.0,12,31.666666666666668,35.28769710067681,59.71230289932319,0.2,0.75,1,1.0,0.61,0
+673,Quba,Azerbaijan,5,110,shopping,medium,0,mild,Historical site visit,history|culture|nature,outdoor,2.3,10,22.0,46.58092766191904,63.41907233808096,0.2,0.75,1,1.0,0.61,0
+674,Shaki,Azerbaijan,3,135,relaxation,low,1,sunny,Art workshop,art|culture|social,indoor,2.9,25,45.0,74.80625806095983,60.193741939040166,0.2,1.0,1,1.0,0.66,0
+675,Mingachevir,Azerbaijan,2,65,adventure,high,1,cloudy,Escape room,social|adventure,indoor,2.1,18,32.5,34.385007551606726,30.614992448393274,1.0,0.75,1,1.0,0.946,1
+676,Lankaran,Azerbaijan,8,75,culture,low,1,sunny,Escape room,social|adventure,indoor,2.1,18,9.375,134.97998344260884,0.0,0.2,1.0,1,0.5556379404349883,0.58,0
+677,Sumqayit,Azerbaijan,6,65,relaxation,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.8,40,10.833333333333334,252.09007369049846,0.0,0.2,0.75,1,0.2578443452708226,0.476,0
+678,Lankaran,Azerbaijan,3,70,relaxation,high,1,cloudy,Shopping & cafe day,shopping|food|social,indoor,4.8,25,23.333333333333332,75.28125989162393,0.0,0.2,0.75,1,0.9298462871207667,0.597,0
+679,Shaki,Azerbaijan,4,155,food,medium,0,rainy,Cycling tour,sports|nature|adventure,outdoor,3.7,18,38.75,75.59027153590763,79.40972846409237,0.2,0.75,1,1.0,0.61,0
+680,Quba,Azerbaijan,3,50,social,medium,0,sunny,Shopping & cafe day,shopping|food|social,indoor,4.7,25,16.666666666666668,79.63659787195634,0.0,1.0,0.9,1,0.627852034568233,0.909,1
+681,Mingachevir,Azerbaijan,1,25,food,low,0,mild,Concert,music|social,indoor,2.7,30,25.0,28.18095961684343,0.0,0.2,1.0,1,0.8871238006053489,0.64,0
+682,Ganja,Azerbaijan,4,140,history,low,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.1,35,35.0,133.31717284147916,6.682827158520837,0.2,0.45,1,1.0,0.55,0
+683,Shaki,Azerbaijan,5,90,nature,high,0,cloudy,Kayaking,adventure|sports|nature,outdoor,2.2,40,18.0,202.00823838728618,0.0,1.0,1.0,1,0.44552638406486067,0.896,1
+684,Sumqayit,Azerbaijan,6,110,culture,medium,1,sunny,Photography walk,art|nature|culture,outdoor,2.5,10,18.333333333333332,60.48121522359602,49.51878477640398,1.0,0.75,1,1.0,0.946,1
+685,Shaki,Azerbaijan,3,65,art,medium,0,sunny,Forest hiking,nature|adventure|sports,outdoor,4.3,15,21.666666666666668,41.860346112164756,23.139653887835244,0.2,0.75,1,1.0,0.61,1
+686,Qabala,Azerbaijan,1,125,sports,low,0,sunny,City walking tour,culture|history|social,outdoor,3.0,8,125.0,7.616495381742936,117.38350461825706,0.2,0.45,1,1.0,0.55,0
+687,Shaki,Azerbaijan,3,100,social,high,1,mild,Restaurant food tour,food|social,indoor,2.4,45,33.333333333333336,126.499631132115,0.0,1.0,0.75,1,0.790516139098943,0.908,1
+688,Shaki,Azerbaijan,3,50,nature,low,0,sunny,Cycling tour,sports|nature|adventure,outdoor,2.4,18,16.666666666666668,50.14640142593432,0.0,1.0,0.45,1,0.9970805198025913,0.885,1
+689,Sumqayit,Azerbaijan,5,50,food,medium,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.4,20,10.0,102.95945037899925,0.0,0.2,0.75,1,0.48562807800495555,0.517,0
+690,Lankaran,Azerbaijan,3,45,nature,low,1,sunny,Escape room,social|adventure,indoor,1.6,18,15.0,51.781533388056836,0.0,0.55,1.0,1,0.869035678467935,0.783,1
+691,Shaki,Azerbaijan,3,100,social,medium,0,mild,Kayaking,adventure|sports|nature,outdoor,3.2,40,33.333333333333336,117.87155601476559,0.0,0.2,0.75,1,0.8483810970262677,0.583,0
+692,Ganja,Azerbaijan,1,100,adventure,low,1,mild,Escape room,social|adventure,indoor,2.2,18,100.0,17.569764323612524,82.43023567638747,1.0,1.0,1,1.0,0.996,1
+693,Shaki,Azerbaijan,1,30,culture,high,1,rainy,Art workshop,art|culture|social,indoor,3.3,25,30.0,25.51925269302996,4.480747306970041,1.0,0.75,1,1.0,0.946,1
+694,Sumqayit,Azerbaijan,2,15,sports,low,1,mild,Cooking class,food|social|culture,indoor,2.6,35,7.5,73.85339304967736,0.0,0.2,1.0,1,0.203105089429138,0.517,0
+695,Qabala,Azerbaijan,6,45,history,high,0,cloudy,Concert,music|social,indoor,3.1,30,7.5,193.51729027359602,0.0,0.2,0.75,1,0.23253736106152945,0.472,0
+696,Qabala,Azerbaijan,2,40,relaxation,high,1,mild,Shopping & cafe day,shopping|food|social,indoor,3.5,25,20.0,51.736380505588976,0.0,0.2,0.75,1,0.7731503365543494,0.569,0
+697,Quba,Azerbaijan,5,125,art,medium,0,cloudy,Historical site visit,history|culture|nature,outdoor,1.7,10,25.0,47.21009598386606,77.78990401613393,0.2,0.75,1,1.0,0.61,0
+698,Lankaran,Azerbaijan,3,50,history,medium,1,mild,Forest hiking,nature|adventure|sports,outdoor,5.6,15,16.666666666666668,43.0051963311312,6.994803668868798,0.2,0.75,1,1.0,0.61,0
+699,Shaki,Azerbaijan,3,90,relaxation,high,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.1,55,30.0,176.27702670562732,0.0,1.0,1.0,1,0.510560007063739,0.888,1
+700,Quba,Azerbaijan,3,180,food,medium,1,sunny,Cooking class,food|social|culture,indoor,3.8,35,60.0,103.40067935077909,76.59932064922091,1.0,0.9,1,1.0,0.976,1
+701,Shaki,Azerbaijan,7,30,shopping,low,0,sunny,Restaurant food tour,food|social,indoor,3.6,45,4.285714285714286,296.9375759552407,0.0,0.2,1.0,1,0.10103133597521552,0.498,0
+702,Shaki,Azerbaijan,2,75,art,medium,0,sunny,Forest hiking,nature|adventure|sports,outdoor,5.5,15,37.5,31.605102707887617,43.39489729211238,0.2,0.75,1,1.0,0.59,1
+703,Qabala,Azerbaijan,7,110,nature,high,0,cloudy,City walking tour,culture|history|social,outdoor,1.9,8,15.714285714285714,54.16145812603327,55.83854187396673,0.2,1.0,1,1.0,0.66,0
+704,Mingachevir,Azerbaijan,7,45,culture,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,5.6,15,6.428571428571429,109.09073551759903,0.0,0.2,0.75,1,0.41250065632512295,0.484,0
+705,Sumqayit,Azerbaijan,2,60,relaxation,low,1,sunny,Museum visit,culture|history|art,indoor,2.0,12,30.0,25.494439910273186,34.50556008972681,0.2,1.0,1,1.0,0.66,0
+706,Quba,Azerbaijan,3,75,shopping,high,1,mild,Restaurant food tour,food|social,indoor,2.9,45,25.0,135.3040945956066,0.0,0.2,0.75,1,0.5543069500162435,0.53,0
+707,Sumqayit,Azerbaijan,2,85,art,medium,0,rainy,Art workshop,art|culture|social,indoor,3.4,25,42.5,51.1227973680851,33.8772026319149,1.0,0.9,1,1.0,0.976,1
+708,Ganja,Azerbaijan,7,95,nature,medium,1,windy,City walking tour,culture|history|social,outdoor,1.7,8,13.571428571428571,55.80576206124529,39.19423793875471,0.2,0.75,1,1.0,0.61,0
+709,Shaki,Azerbaijan,2,55,adventure,medium,0,cloudy,Bowling,sports|social,indoor,1.6,15,27.5,32.012674633742506,22.987325366257494,0.55,0.9,1,1.0,0.787,1
+710,Sumqayit,Azerbaijan,4,65,sports,high,0,mild,Photography walk,art|nature|culture,outdoor,2.6,10,16.25,39.33638566698543,25.66361433301457,0.55,1.0,1,1.0,0.807,1
+711,Qabala,Azerbaijan,6,300,shopping,low,0,cloudy,Cooking class,food|social|culture,indoor,2.6,35,50.0,204.48312283877576,95.51687716122424,0.2,1.0,1,1.0,0.66,0
+712,Sumqayit,Azerbaijan,3,95,nature,high,0,mild,Board game cafe,social|relaxation,indoor,1.6,12,31.666666666666668,34.41176069857622,60.58823930142378,0.2,0.75,1,1.0,0.61,0
+713,Baku,Azerbaijan,2,40,nature,high,0,cloudy,Horse riding,nature|adventure|sports,outdoor,2.6,35,20.0,66.6774815122722,0.0,1.0,1.0,1,0.5999026821767087,0.924,1
+714,Quba,Azerbaijan,4,100,relaxation,low,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.2,20,25.0,81.43121734214716,18.568782657852836,1.0,0.45,1,1.0,0.886,1
+715,Sumqayit,Azerbaijan,7,330,sports,high,1,mild,Cycling tour,sports|nature|adventure,outdoor,2.8,18,47.142857142857146,131.8567315795177,198.1432684204823,1.0,1.0,1,1.0,0.996,1
+716,Sumqayit,Azerbaijan,11,40,relaxation,low,0,mild,Historical site visit,history|culture|nature,outdoor,2.4,10,3.6363636363636362,106.92803084091743,0.0,0.2,0.45,1,0.374083387540449,0.437,0
+717,Mingachevir,Azerbaijan,3,160,culture,high,1,sunny,Museum visit,culture|history|art,indoor,1.6,12,53.333333333333336,38.19723051222,121.80276948778,1.0,0.75,1,1.0,0.946,1
+718,Lankaran,Azerbaijan,1,40,nature,medium,1,sunny,Historical site visit,history|culture|nature,outdoor,1.8,10,40.0,9.450883473167194,30.549116526832805,1.0,0.75,1,1.0,0.946,1
+719,Ganja,Azerbaijan,11,75,art,low,0,rainy,Forest hiking,nature|adventure|sports,outdoor,6.0,15,6.818181818181818,176.16476305773128,0.0,0.2,0.45,1,0.4257378075967531,0.427,0
+720,Qabala,Azerbaijan,3,55,nature,medium,0,cloudy,Shopping & cafe day,shopping|food|social,indoor,3.2,25,18.333333333333332,77.42477278340033,0.0,0.2,0.9,1,0.710366953918809,0.588,0
+721,Sumqayit,Azerbaijan,4,20,nature,medium,1,sunny,Kayaking,adventure|sports|nature,outdoor,3.6,40,5.0,167.84001312966814,0.0,1.0,0.75,1,0.11916109649341247,0.787,1
+722,Shaki,Azerbaijan,12,80,relaxation,medium,1,sunny,Cooking class,food|social|culture,indoor,2.7,35,6.666666666666667,432.5360085180612,0.0,0.2,0.9,1,0.1849556994667173,0.493,0
+723,Sumqayit,Azerbaijan,1,135,culture,high,1,rainy,Board game cafe,social|relaxation,indoor,2.4,12,135.0,11.772905123169322,123.22709487683068,0.2,0.75,1,1.0,0.61,0
+724,Shaki,Azerbaijan,7,15,art,high,0,mild,Restaurant food tour,food|social,indoor,3.9,45,2.142857142857143,317.5659414420016,0.0,0.2,0.75,1,0.047234284419443995,0.439,0
+725,Lankaran,Azerbaijan,3,30,shopping,high,0,sunny,Escape room,social|adventure,indoor,1.9,18,10.0,56.83388360240751,0.0,0.2,0.75,1,0.5278541267718186,0.525,0
+726,Shaki,Azerbaijan,4,65,food,low,0,mild,Mountain picnic,nature|relaxation|social,outdoor,4.2,20,16.25,85.7054816481448,0.0,0.2,0.45,1,0.7584112328643218,0.507,0
+727,Qabala,Azerbaijan,6,70,nature,medium,1,cloudy,Cycling tour,sports|nature|adventure,outdoor,2.8,18,11.666666666666666,102.80040007087734,0.0,1.0,0.75,1,0.6809312021328459,0.889,1
+728,Mingachevir,Azerbaijan,4,80,nature,low,0,rainy,Concert,music|social,indoor,3.5,30,20.0,119.90065616843428,0.0,0.2,1.0,1,0.6672190341278653,0.6,0
+729,Lankaran,Azerbaijan,3,75,social,low,0,mild,Horse riding,nature|adventure|sports,outdoor,1.7,35,25.0,111.40861916695064,0.0,0.2,0.45,1,0.673197464978982,0.491,0
+730,Sumqayit,Azerbaijan,2,105,culture,low,0,sunny,City walking tour,culture|history|social,outdoor,2.1,8,52.5,15.797356927325847,89.20264307267415,1.0,0.45,1,1.0,0.886,1
+731,Qabala,Azerbaijan,6,15,nature,high,0,cloudy,Restaurant food tour,food|social,indoor,2.4,45,2.5,268.51962954921026,0.0,0.2,0.75,1,0.05586183782981506,0.44,0
+732,Shaki,Azerbaijan,10,30,sports,high,1,cloudy,Kayaking,adventure|sports|nature,outdoor,2.2,40,3.0,413.70323191886473,0.0,1.0,1.0,1,0.07251574966154382,0.829,1
+733,Lankaran,Azerbaijan,6,255,art,high,0,cloudy,Cooking class,food|social|culture,indoor,3.0,35,42.5,201.39304228763282,53.606957712367176,0.2,0.75,1,1.0,0.61,0
+734,Sumqayit,Azerbaijan,3,100,sports,low,1,sunny,Historical site visit,history|culture|nature,outdoor,2.7,10,33.333333333333336,30.439437727929423,69.56056227207057,0.55,0.45,1,1.0,0.697,1
+735,Qabala,Azerbaijan,10,65,relaxation,medium,0,sunny,Art workshop,art|culture|social,indoor,3.2,25,6.5,234.23571592616872,0.0,0.2,0.9,1,0.27749824463357264,0.51,0
+736,Lankaran,Azerbaijan,2,35,culture,medium,0,sunny,Photography walk,art|nature|culture,outdoor,2.8,10,17.5,20.24108519139355,14.758914808606448,1.0,0.75,1,1.0,0.946,1
+737,Ganja,Azerbaijan,12,95,relaxation,medium,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.9,55,7.916666666666667,662.0706737683088,0.0,1.0,0.75,1,0.14348921310664364,0.772,1
+738,Baku,Azerbaijan,6,105,social,medium,0,cloudy,Museum visit,culture|history|art,indoor,1.9,12,17.5,71.21991463347027,33.78008536652973,0.2,0.9,1,1.0,0.64,0
+739,Sumqayit,Azerbaijan,1,55,food,high,0,cloudy,Photography walk,art|nature|culture,outdoor,2.8,10,55.0,9.768482592558662,45.23151740744134,0.2,1.0,1,1.0,0.66,0
+740,Baku,Azerbaijan,1,35,art,high,1,sunny,Board game cafe,social|relaxation,indoor,3.0,12,35.0,12.241825997670166,22.758174002329834,0.2,0.75,1,1.0,0.61,0
+741,Qabala,Azerbaijan,5,55,shopping,medium,1,sunny,Restaurant food tour,food|social,indoor,2.8,45,11.0,209.73412024589868,0.0,0.2,0.9,1,0.2622367783339989,0.507,0
+742,Qabala,Azerbaijan,2,130,relaxation,high,1,mild,Beach day,nature|relaxation|social,outdoor,4.7,10,65.0,20.929906905912485,109.07009309408751,1.0,1.0,1,1.0,0.996,1
+743,Ganja,Azerbaijan,2,55,sports,low,1,rainy,City walking tour,culture|history|social,outdoor,2.6,8,27.5,16.99182526525387,38.008174734746135,0.2,0.45,1,1.0,0.55,0
+744,Mingachevir,Azerbaijan,5,95,relaxation,low,0,cloudy,Concert,music|social,indoor,3.5,30,19.0,156.04754650717055,0.0,0.2,1.0,1,0.6087888090930968,0.59,0
+745,Shaki,Azerbaijan,5,95,nature,medium,1,sunny,Escape room,social|adventure,indoor,1.8,18,19.0,91.80667524040791,3.1933247595920875,0.55,0.9,1,1.0,0.787,1
+746,Lankaran,Azerbaijan,9,45,art,medium,0,mild,Kayaking,adventure|sports|nature,outdoor,3.4,40,5.0,335.31036481846223,0.0,0.2,0.75,1,0.1342040232617417,0.454,0
+747,Mingachevir,Azerbaijan,7,30,relaxation,low,1,windy,Horse riding,nature|adventure|sports,outdoor,3.0,35,4.285714285714286,240.68470637197208,0.0,0.2,0.45,1,0.12464439661419852,0.392,1
+748,Quba,Azerbaijan,9,20,nature,high,0,sunny,Bowling,sports|social,indoor,1.6,15,2.2222222222222223,136.8624857856215,0.0,0.55,0.75,1,0.146132082032527,0.603,0
+749,Shaki,Azerbaijan,3,40,food,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,2.2,35,13.333333333333334,110.13474293714623,0.0,0.2,0.75,1,0.363191477396265,0.495,0
+750,Quba,Azerbaijan,2,415,food,medium,1,cloudy,Escape room,social|adventure,indoor,1.7,18,207.5,35.033575762988605,379.9664242370114,0.2,0.9,1,1.0,0.64,0
+751,Sumqayit,Azerbaijan,8,45,art,medium,1,sunny,Board game cafe,social|relaxation,indoor,2.0,12,5.625,99.1881100750967,0.0,0.2,0.9,1,0.45368340989590256,0.542,0
+752,Mingachevir,Azerbaijan,2,20,sports,medium,1,mild,Shopping & cafe day,shopping|food|social,indoor,3.7,25,10.0,50.8810821882101,0.0,0.2,0.9,1,0.393073400562111,0.531,0
+753,Lankaran,Azerbaijan,4,40,culture,medium,0,sunny,Forest hiking,nature|adventure|sports,outdoor,4.6,15,10.0,60.89737208629238,0.0,0.2,0.75,1,0.6568427935333477,0.548,0
+754,Mingachevir,Azerbaijan,5,50,nature,medium,0,sunny,Historical site visit,history|culture|nature,outdoor,1.9,10,10.0,47.22937873182834,2.7706212681716593,1.0,0.75,1,1.0,0.946,1
+755,Ganja,Azerbaijan,5,110,adventure,high,0,sunny,Horse riding,nature|adventure|sports,outdoor,2.2,35,22.0,183.29770538071114,0.0,1.0,1.0,1,0.6001166232361116,0.924,1
+756,Ganja,Azerbaijan,4,85,culture,low,0,cloudy,Board game cafe,social|relaxation,indoor,3.0,12,21.25,48.84602898007874,36.15397101992126,0.2,1.0,1,1.0,0.66,0
+757,Sumqayit,Azerbaijan,1,70,food,low,0,cloudy,Photography walk,art|nature|culture,outdoor,2.9,10,70.0,10.393611085103087,59.60638891489691,0.2,0.45,1,1.0,0.55,0
+758,Sumqayit,Azerbaijan,2,120,nature,medium,1,mild,Museum visit,culture|history|art,indoor,2.3,12,60.0,23.535210175533372,96.46478982446664,0.2,0.9,1,1.0,0.64,0
+759,Qabala,Azerbaijan,1,35,adventure,low,0,rainy,Art workshop,art|culture|social,indoor,3.1,25,35.0,25.945155459996023,9.054844540003977,0.2,1.0,1,1.0,0.66,1
+760,Baku,Azerbaijan,3,95,shopping,low,0,mild,Concert,music|social,indoor,2.5,30,31.666666666666668,97.04224218223746,0.0,0.2,1.0,1,0.978955121642776,0.656,0
+761,Mingachevir,Azerbaijan,2,50,sports,high,1,mild,Museum visit,culture|history|art,indoor,2.0,12,25.0,23.367793951447446,26.632206048552554,0.2,0.75,1,1.0,0.61,0
+762,Mingachevir,Azerbaijan,11,30,culture,low,0,sunny,Historical site visit,history|culture|nature,outdoor,2.8,10,2.727272727272727,110.73481090996398,0.0,1.0,0.45,1,0.27091751684474663,0.755,1
+763,Qabala,Azerbaijan,6,25,culture,medium,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.7,35,4.166666666666667,193.94955248458405,0.0,0.2,0.75,1,0.1288994982444577,0.453,0
+764,Lankaran,Azerbaijan,7,45,nature,medium,1,sunny,Art workshop,art|culture|social,indoor,2.3,25,6.428571428571429,169.64543928128208,0.0,0.2,0.9,1,0.2652591203786349,0.508,0
+765,Qabala,Azerbaijan,7,40,culture,medium,1,mild,Cooking class,food|social|culture,indoor,2.9,35,5.714285714285714,236.1196058692349,0.0,1.0,0.9,1,0.1694056698627235,0.826,1
+766,Baku,Azerbaijan,8,90,culture,high,0,sunny,Cooking class,food|social|culture,indoor,2.8,35,11.25,262.6962536421581,0.0,1.0,0.75,1,0.34260100306796526,0.828,1
+767,Mingachevir,Azerbaijan,3,20,social,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.6,55,6.666666666666667,155.0390713127221,0.0,0.2,0.75,1,0.12899974071477074,0.433,0
+768,Ganja,Azerbaijan,6,30,nature,low,0,mild,Concert,music|social,indoor,2.8,30,5.0,183.20412703186298,0.0,0.2,1.0,1,0.16375176960277965,0.509,0
+769,Quba,Azerbaijan,4,40,relaxation,medium,0,sunny,Restaurant food tour,food|social,indoor,3.0,45,10.0,190.94644604854514,0.0,0.2,0.9,1,0.20948282006689262,0.498,0
+770,Quba,Azerbaijan,8,85,relaxation,low,0,mild,Forest hiking,nature|adventure|sports,outdoor,5.3,15,10.625,111.51239042751178,0.0,0.2,0.45,1,0.762247133920548,0.487,1
+771,Quba,Azerbaijan,8,15,nature,medium,0,sunny,Cycling tour,sports|nature|adventure,outdoor,2.9,18,1.875,144.0659334711203,0.0,1.0,0.75,1,0.10411899356489385,0.785,0
+772,Quba,Azerbaijan,7,65,nature,low,0,mild,Spa & wellness,relaxation,indoor,3.0,50,9.285714285714286,358.7507921916683,0.0,0.2,1.0,1,0.1811842688984857,0.513,0
+773,Mingachevir,Azerbaijan,3,50,food,medium,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.0,55,16.666666666666668,152.84867823408766,0.0,0.2,0.75,1,0.3271209183989477,0.469,0
+774,Baku,Azerbaijan,2,55,music,medium,0,mild,Photography walk,art|nature|culture,outdoor,2.2,10,27.5,19.994905268933636,35.005094731066364,0.2,0.75,1,1.0,0.61,0
+775,Sumqayit,Azerbaijan,5,15,sports,low,1,cloudy,Concert,music|social,indoor,3.2,30,3.0,153.72541483091103,0.0,0.2,1.0,1,0.09757657844995327,0.498,0
+776,Qabala,Azerbaijan,1,65,relaxation,medium,0,rainy,Art workshop,art|culture|social,indoor,2.1,25,65.0,25.46912581731825,39.53087418268175,0.2,0.9,1,1.0,0.64,0
+777,Shaki,Azerbaijan,4,100,food,medium,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.4,20,25.0,73.6551591475829,26.344840852417093,0.2,0.75,1,1.0,0.61,0
+778,Mingachevir,Azerbaijan,3,50,nature,low,0,sunny,Shopping & cafe day,shopping|food|social,indoor,4.3,25,16.666666666666668,75.69032829360184,0.0,0.2,1.0,1,0.660586380416407,0.599,0
+779,Ganja,Azerbaijan,6,15,adventure,high,0,sunny,Art workshop,art|culture|social,indoor,2.0,25,2.5,154.6822015660896,0.0,0.2,0.75,1,0.09697301853821297,0.447,0
+780,Sumqayit,Azerbaijan,10,35,food,medium,1,mild,Bowling,sports|social,indoor,2.3,15,3.5,155.20955640932306,0.0,0.2,0.9,1,0.22550157870239,0.501,0
+781,Quba,Azerbaijan,2,70,nature,medium,1,mild,Concert,music|social,indoor,3.6,30,35.0,55.36155748952731,14.638442510472693,0.2,0.9,1,1.0,0.64,0
+782,Mingachevir,Azerbaijan,6,65,food,medium,0,rainy,Spa & wellness,relaxation,indoor,2.1,50,10.833333333333334,287.2291483734096,0.0,0.2,0.9,1,0.22630015222374766,0.501,0
+783,Sumqayit,Azerbaijan,2,140,food,medium,1,cloudy,Mountain picnic,nature|relaxation|social,outdoor,4.5,20,70.0,40.25973316143245,99.74026683856755,0.2,0.75,1,1.0,0.61,0
+784,Baku,Azerbaijan,4,120,art,low,0,windy,Museum visit,culture|history|art,indoor,1.8,12,30.0,45.856757167681394,74.1432428323186,1.0,1.0,1,1.0,0.996,1
+785,Mingachevir,Azerbaijan,6,105,sports,medium,1,mild,Shopping & cafe day,shopping|food|social,indoor,3.3,25,17.5,143.68873653845682,0.0,0.2,0.9,1,0.7307462124694639,0.592,0
+786,Qabala,Azerbaijan,8,80,relaxation,medium,1,cloudy,Camping weekend,nature|adventure|relaxation,outdoor,29.4,55,10.0,471.45294112655273,0.0,1.0,0.75,1,0.1696881979542588,0.797,0
+787,Ganja,Azerbaijan,4,45,nature,medium,0,rainy,Escape room,social|adventure,indoor,1.9,18,11.25,72.24531018286416,0.0,0.55,0.9,1,0.6228778018406728,0.719,1
+788,Quba,Azerbaijan,7,275,relaxation,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.3,18,39.285714285714285,132.13526695921092,142.86473304078908,0.2,0.75,1,1.0,0.61,0
+789,Mingachevir,Azerbaijan,4,50,sports,medium,0,sunny,Museum visit,culture|history|art,indoor,2.0,12,12.5,47.464204567113526,2.5357954328864736,0.2,0.9,1,1.0,0.64,0
+790,Quba,Azerbaijan,4,70,food,medium,1,mild,Mountain picnic,nature|relaxation|social,outdoor,4.8,20,17.5,77.28031082878042,0.0,0.2,0.75,1,0.905793458246947,0.593,0
+791,Mingachevir,Azerbaijan,3,150,history,medium,0,mild,Concert,music|social,indoor,3.0,30,50.0,86.41237684525419,63.58762315474581,0.2,0.9,1,1.0,0.64,0
+792,Lankaran,Azerbaijan,4,105,art,medium,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.1,35,26.25,130.3592160757692,0.0,0.2,0.75,1,0.8054666417982326,0.575,0
+793,Quba,Azerbaijan,2,40,adventure,low,1,sunny,Museum visit,culture|history|art,indoor,2.2,12,20.0,25.337825865813073,14.662174134186927,0.2,1.0,1,1.0,0.66,0
+794,Lankaran,Azerbaijan,6,90,history,low,1,cloudy,Photography walk,art|nature|culture,outdoor,3.3,10,15.0,58.66191607455358,31.33808392544642,0.2,0.45,1,1.0,0.55,0
+795,Baku,Azerbaijan,8,135,shopping,medium,1,sunny,Board game cafe,social|relaxation,indoor,2.3,12,16.875,96.76940372800833,38.23059627199167,0.2,0.9,1,1.0,0.64,0
+796,Quba,Azerbaijan,3,105,sports,high,0,sunny,Museum visit,culture|history|art,indoor,1.7,12,35.0,38.174638711932815,66.82536128806719,0.2,0.75,1,1.0,0.61,0
+797,Lankaran,Azerbaijan,7,115,food,medium,1,mild,Shopping & cafe day,shopping|food|social,indoor,4.0,25,16.428571428571427,188.6985259036776,0.0,1.0,0.9,1,0.6094377232109514,0.906,1
+798,Mingachevir,Azerbaijan,4,15,history,high,0,mild,City walking tour,culture|history|social,outdoor,2.6,8,3.75,31.05324361023726,0.0,1.0,1.0,1,0.48304132696318336,0.903,1
+799,Ganja,Azerbaijan,2,30,food,low,1,rainy,Beach day,nature|relaxation|social,outdoor,3.8,10,15.0,20.98624876619988,9.013751233800122,0.2,0.45,1,1.0,0.55,0
+800,Shaki,Azerbaijan,10,20,history,high,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.1,20,2.0,209.32108212394246,0.0,0.2,1.0,1,0.09554699315073133,0.497,0
+801,Quba,Azerbaijan,5,25,culture,high,0,sunny,Bowling,sports|social,indoor,2.4,15,5.0,71.15166910882246,0.0,0.2,0.75,1,0.35136210173459054,0.493,0
+802,Qabala,Azerbaijan,4,140,relaxation,high,1,sunny,City walking tour,culture|history|social,outdoor,3.4,8,35.0,33.6250947195327,106.3749052804673,0.2,1.0,1,1.0,0.66,0
+803,Ganja,Azerbaijan,8,65,social,low,0,sunny,Art workshop,art|culture|social,indoor,2.4,25,8.125,194.2340706088591,0.0,1.0,1.0,1,0.3346477772733005,0.876,1
+804,Qabala,Azerbaijan,1,135,history,medium,1,mild,Mountain picnic,nature|relaxation|social,outdoor,3.8,20,135.0,20.033139375382003,114.966860624618,0.2,0.75,1,1.0,0.61,0
+805,Sumqayit,Azerbaijan,5,250,food,medium,1,sunny,City walking tour,culture|history|social,outdoor,2.7,8,50.0,38.07095354499929,211.9290464550007,0.2,0.75,1,1.0,0.61,0
+806,Baku,Azerbaijan,12,40,nature,medium,1,sunny,Escape room,social|adventure,indoor,1.6,18,3.3333333333333335,227.4575192409807,0.0,0.55,0.9,1,0.17585701336002812,0.639,0
+807,Ganja,Azerbaijan,2,120,social,high,1,cloudy,Spa & wellness,relaxation,indoor,3.4,50,60.0,105.69593513502917,14.304064864970826,0.2,0.75,1,1.0,0.61,0
+808,Quba,Azerbaijan,8,40,nature,medium,0,rainy,Horse riding,nature|adventure|sports,outdoor,1.9,35,5.0,294.23149737410563,0.0,1.0,0.75,1,0.13594737598450013,0.79,1
+809,Qabala,Azerbaijan,3,70,social,high,0,sunny,Spa & wellness,relaxation,indoor,3.3,50,23.333333333333332,147.57703500024692,0.0,0.2,0.75,1,0.4743285430547028,0.515,0
+810,Mingachevir,Azerbaijan,7,35,food,high,0,cloudy,Concert,music|social,indoor,3.0,30,5.0,206.95968575942834,0.0,0.2,0.75,1,0.16911506157138395,0.46,0
+811,Baku,Azerbaijan,3,45,sports,medium,0,cloudy,Forest hiking,nature|adventure|sports,outdoor,5.8,15,15.0,43.993576434248155,1.0064235657518452,1.0,0.75,1,1.0,0.926,1
+812,Quba,Azerbaijan,7,100,food,high,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.6,20,14.285714285714286,134.21379360236244,0.0,0.2,1.0,1,0.7450799006268443,0.614,0
+813,Quba,Azerbaijan,8,160,sports,medium,0,sunny,Concert,music|social,indoor,2.9,30,20.0,228.2117221244522,0.0,0.2,0.9,1,0.7011033373331548,0.586,0
+814,Baku,Azerbaijan,3,85,music,high,0,mild,Mountain picnic,nature|relaxation|social,outdoor,4.2,20,28.333333333333332,62.0986496023905,22.901350397609498,0.2,1.0,1,1.0,0.66,0
+815,Baku,Azerbaijan,2,75,culture,low,0,sunny,Spa & wellness,relaxation,indoor,2.1,50,37.5,105.86700810501178,0.0,0.2,1.0,1,0.7084360023247835,0.608,0
+816,Qabala,Azerbaijan,4,70,history,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,4.5,10,17.5,37.70066647400658,32.29933352599342,0.2,0.75,1,1.0,0.61,0
+817,Shaki,Azerbaijan,3,80,relaxation,low,0,sunny,Bowling,sports|social,indoor,1.5,15,26.666666666666668,47.11786829668785,32.88213170331215,0.2,1.0,1,1.0,0.66,0
+818,Quba,Azerbaijan,11,150,nature,low,0,mild,Museum visit,culture|history|art,indoor,2.0,12,13.636363636363637,125.97090137211747,24.029098627882533,0.2,1.0,1,1.0,0.66,0
+819,Lankaran,Azerbaijan,7,80,adventure,medium,0,mild,Art workshop,art|culture|social,indoor,2.2,25,11.428571428571429,165.16720810639495,0.0,0.2,0.9,1,0.48435764530491304,0.547,0
+820,Mingachevir,Azerbaijan,10,55,nature,medium,0,sunny,Bowling,sports|social,indoor,2.0,15,5.5,161.66815730477424,0.0,0.55,0.9,1,0.3402030487445643,0.668,0
+821,Lankaran,Azerbaijan,9,45,relaxation,low,1,mild,City walking tour,culture|history|social,outdoor,3.4,8,5.0,76.17013055786815,0.0,0.2,0.45,1,0.5907827605180812,0.476,0
+822,Sumqayit,Azerbaijan,5,150,relaxation,medium,0,sunny,Board game cafe,social|relaxation,indoor,1.9,12,30.0,60.48838860445673,89.51161139554327,1.0,0.9,1,1.0,0.976,1
+823,Lankaran,Azerbaijan,3,95,shopping,medium,0,mild,City walking tour,culture|history|social,outdoor,3.3,8,31.666666666666668,22.94822210991641,72.05177789008359,0.2,0.75,1,1.0,0.61,0
+824,Mingachevir,Azerbaijan,7,115,relaxation,high,0,sunny,Photography walk,art|nature|culture,outdoor,2.3,10,16.428571428571427,66.59141175250822,48.40858824749178,0.2,1.0,1,1.0,0.66,0
+825,Qabala,Azerbaijan,8,35,sports,high,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,4.7,20,4.375,166.70038352019785,0.0,0.55,1.0,1,0.20995752535721857,0.665,0
+826,Ganja,Azerbaijan,2,130,adventure,medium,1,sunny,Bowling,sports|social,indoor,2.1,15,65.0,31.955848784600317,98.04415121539968,0.55,0.9,1,1.0,0.787,1
+827,Baku,Azerbaijan,2,225,social,medium,1,mild,Restaurant food tour,food|social,indoor,3.4,45,112.5,86.59597718039322,138.40402281960678,1.0,0.9,1,1.0,0.976,1
+828,Ganja,Azerbaijan,2,95,food,low,1,sunny,Museum visit,culture|history|art,indoor,1.7,12,47.5,23.677781393677435,71.32221860632256,0.2,1.0,1,1.0,0.66,1
+829,Sumqayit,Azerbaijan,3,40,shopping,low,1,cloudy,Kayaking,adventure|sports|nature,outdoor,2.9,40,13.333333333333334,112.50284396614148,0.0,0.2,0.45,1,0.35554656744533747,0.434,0
+830,Lankaran,Azerbaijan,2,50,culture,medium,1,sunny,Beach day,nature|relaxation|social,outdoor,5.0,10,25.0,20.770415416569573,29.229584583430427,0.2,0.75,1,1.0,0.61,0
+831,Quba,Azerbaijan,2,80,nature,high,0,sunny,Board game cafe,social|relaxation,indoor,2.1,12,40.0,22.27717018659653,57.72282981340347,0.2,0.75,1,1.0,0.61,0
+832,Mingachevir,Azerbaijan,3,130,adventure,low,1,windy,Museum visit,culture|history|art,indoor,2.5,12,43.333333333333336,37.36901114679412,92.63098885320588,0.2,1.0,1,1.0,0.66,0
+833,Qabala,Azerbaijan,6,45,culture,medium,0,cloudy,Bowling,sports|social,indoor,2.4,15,7.5,85.31145265463915,0.0,0.2,0.9,1,0.5274790031084173,0.555,0
+834,Lankaran,Azerbaijan,3,95,relaxation,high,1,sunny,Board game cafe,social|relaxation,indoor,2.1,12,31.666666666666668,35.67180962641531,59.32819037358469,1.0,0.75,1,1.0,0.946,1
+835,Quba,Azerbaijan,4,65,adventure,low,1,sunny,Shopping & cafe day,shopping|food|social,indoor,4.7,25,16.25,92.75281254787686,0.0,0.2,1.0,1,0.7007873746841747,0.606,1
+836,Ganja,Azerbaijan,4,100,nature,medium,1,mild,Cycling tour,sports|nature|adventure,outdoor,3.3,18,25.0,71.74014294326976,28.25985705673024,1.0,0.75,1,1.0,0.946,1
+837,Shaki,Azerbaijan,8,95,relaxation,medium,0,sunny,Cycling tour,sports|nature|adventure,outdoor,2.2,18,11.875,132.89669523344415,0.0,0.2,0.75,1,0.7148409509591233,0.559,0
+838,Quba,Azerbaijan,4,60,adventure,low,1,mild,Art workshop,art|culture|social,indoor,2.9,25,15.0,103.3051147843027,0.0,0.2,1.0,1,0.5808037687705764,0.585,0
+839,Mingachevir,Azerbaijan,8,180,relaxation,low,0,sunny,Photography walk,art|nature|culture,outdoor,1.6,10,22.5,81.81855084103104,98.18144915896896,0.2,0.45,1,1.0,0.55,0
+840,Lankaran,Azerbaijan,4,120,culture,low,0,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.6,20,30.0,77.74718052477077,42.25281947522923,0.2,0.45,1,1.0,0.55,0
+841,Shaki,Azerbaijan,5,90,music,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,5.6,15,18.0,70.82425642137073,19.175743578629266,0.2,0.75,1,1.0,0.59,0
+842,Lankaran,Azerbaijan,7,75,sports,medium,0,sunny,Historical site visit,history|culture|nature,outdoor,2.1,10,10.714285714285714,74.0337662266116,0.9662337733883959,0.55,0.75,1,1.0,0.757,1
+843,Shaki,Azerbaijan,9,50,social,high,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.2,25,5.555555555555555,216.5904143010649,0.0,1.0,0.75,1,0.2308504748991293,0.808,1
+844,Shaki,Azerbaijan,3,80,social,high,0,sunny,Beach day,nature|relaxation|social,outdoor,4.7,10,26.666666666666668,30.582610434853386,49.417389565146614,1.0,1.0,1,1.0,0.996,1
+845,Sumqayit,Azerbaijan,1,115,history,low,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.7,55,115.0,55.96129783181713,59.03870216818287,0.2,0.45,1,1.0,0.55,0
+846,Baku,Azerbaijan,3,60,music,medium,0,sunny,Cycling tour,sports|nature|adventure,outdoor,3.9,18,20.0,52.218043267775315,7.781956732224685,0.2,0.75,1,1.0,0.61,0
+847,Qabala,Azerbaijan,4,100,sports,low,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.3,35,25.0,131.44468288684712,0.0,1.0,0.45,1,0.7607763037937718,0.843,1
+848,Ganja,Azerbaijan,2,65,nature,medium,0,mild,Board game cafe,social|relaxation,indoor,2.6,12,32.5,25.790425932231784,39.209574067768216,0.2,0.9,1,1.0,0.64,0
+849,Sumqayit,Azerbaijan,3,55,food,medium,0,sunny,Kayaking,adventure|sports|nature,outdoor,3.5,40,18.333333333333332,129.36290674740528,0.0,0.2,0.75,1,0.42516051457774756,0.507,0
+850,Lankaran,Azerbaijan,10,40,adventure,medium,1,mild,Museum visit,culture|history|art,indoor,1.9,12,4.0,113.66433961460366,0.0,0.2,0.9,1,0.3519133629388612,0.523,0
+851,Baku,Azerbaijan,2,90,adventure,high,0,sunny,Restaurant food tour,food|social,indoor,3.3,45,45.0,91.35176783106918,0.0,0.2,0.75,1,0.9852026089569617,0.607,0
+852,Sumqayit,Azerbaijan,4,45,food,high,1,mild,Camping weekend,nature|adventure|relaxation,outdoor,29.8,55,11.25,221.52054504982274,0.0,0.2,1.0,1,0.20314142866468182,0.517,0
+853,Quba,Azerbaijan,4,30,social,medium,0,mild,Bowling,sports|social,indoor,2.4,15,7.5,56.26651601107157,0.0,1.0,0.9,1,0.5331767830461885,0.892,1
+854,Shaki,Azerbaijan,2,105,food,low,0,windy,Forest hiking,nature|adventure|sports,outdoor,4.6,15,52.5,30.541512512286598,74.4584874877134,0.2,0.45,1,1.0,0.55,0
+855,Mingachevir,Azerbaijan,3,25,nature,medium,1,sunny,Forest hiking,nature|adventure|sports,outdoor,5.9,15,8.333333333333334,41.45640937748596,0.0,1.0,0.75,1,0.6030430607812585,0.875,1
+856,Sumqayit,Azerbaijan,5,35,adventure,low,0,mild,City walking tour,culture|history|social,outdoor,2.7,8,7.0,37.394063007686974,0.0,0.2,0.45,1,0.9359774569777337,0.538,0
+857,Shaki,Azerbaijan,3,100,food,high,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.3,55,33.333333333333336,170.19709216620282,0.0,0.2,1.0,1,0.5875541040521823,0.586,0
+858,Qabala,Azerbaijan,11,40,history,medium,1,sunny,Shopping & cafe day,shopping|food|social,indoor,4.6,25,3.6363636363636362,290.9760568165138,0.0,0.2,0.9,1,0.13746835542975122,0.485,0
+859,Quba,Azerbaijan,4,25,food,medium,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.6,25,6.25,100.87274917604357,0.0,1.0,0.9,1,0.2478370045845572,0.841,1
+860,Qabala,Azerbaijan,10,285,sports,medium,1,mild,Historical site visit,history|culture|nature,outdoor,2.8,10,28.5,104.12163008439705,180.87836991560295,0.55,0.75,1,1.0,0.757,1
+861,Lankaran,Azerbaijan,8,105,adventure,medium,1,rainy,Kayaking,adventure|sports|nature,outdoor,2.8,40,13.125,308.7743962613149,0.0,1.0,0.75,1,0.34005410186646046,0.827,1
+862,Baku,Azerbaijan,3,55,sports,medium,1,rainy,Shopping & cafe day,shopping|food|social,indoor,4.8,25,18.333333333333332,78.18014916583714,0.0,0.2,0.9,1,0.7035033903981561,0.587,1
+863,Quba,Azerbaijan,5,90,nature,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,3.0,35,18.0,168.9147590679675,0.0,1.0,0.75,1,0.532813121225162,0.862,1
+864,Mingachevir,Azerbaijan,6,95,nature,medium,1,mild,Restaurant food tour,food|social,indoor,3.7,45,15.833333333333334,263.8154148836363,0.0,0.2,0.9,1,0.36010026192708483,0.525,0
+865,Ganja,Azerbaijan,1,75,nature,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.5,55,75.0,52.15024087088574,22.84975912911426,1.0,0.75,1,1.0,0.946,1
+866,Lankaran,Azerbaijan,8,95,nature,medium,0,mild,Mountain picnic,nature|relaxation|social,outdoor,3.1,20,11.875,165.97491418287046,0.0,1.0,0.75,1,0.5723756536805882,0.869,1
+867,Quba,Azerbaijan,2,60,culture,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,4.6,15,30.0,27.66927723159989,32.33072276840011,0.2,0.75,1,1.0,0.61,0
+868,Mingachevir,Azerbaijan,5,110,adventure,low,0,mild,Restaurant food tour,food|social,indoor,2.6,45,22.0,231.60551872235277,0.0,0.2,1.0,1,0.4749455047824975,0.565,1
+869,Shaki,Azerbaijan,7,40,nature,high,0,cloudy,Kayaking,adventure|sports|nature,outdoor,3.5,40,5.714285714285714,270.35245658062394,0.0,1.0,1.0,1,0.14795500845789905,0.843,1
+870,Sumqayit,Azerbaijan,6,45,food,low,0,cloudy,Restaurant food tour,food|social,indoor,4.0,45,7.5,291.21656920214735,0.0,1.0,1.0,1,0.15452417464874174,0.844,1
+871,Ganja,Azerbaijan,4,75,relaxation,medium,1,cloudy,Mountain picnic,nature|relaxation|social,outdoor,4.9,20,18.75,84.16993821120933,0.0,1.0,0.75,1,0.8910544737694945,0.926,1
+872,Qabala,Azerbaijan,12,55,relaxation,medium,0,rainy,Historical site visit,history|culture|nature,outdoor,2.7,10,4.583333333333333,129.52544706368087,0.0,0.2,0.75,1,0.42462698447942343,0.506,0
+873,Qabala,Azerbaijan,3,65,nature,medium,0,sunny,Board game cafe,social|relaxation,indoor,2.0,12,21.666666666666668,35.80155768112667,29.198442318873333,0.2,0.9,1,1.0,0.64,0
+874,Baku,Azerbaijan,3,35,history,low,0,sunny,Museum visit,culture|history|art,indoor,1.7,12,11.666666666666666,37.44260236011867,0.0,1.0,1.0,1,0.9347640867313121,0.984,1
+875,Shaki,Azerbaijan,6,55,sports,medium,1,mild,Cycling tour,sports|nature|adventure,outdoor,2.5,18,9.166666666666666,114.81950006508433,0.0,1.0,0.75,1,0.4790127109839686,0.852,1
+876,Sumqayit,Azerbaijan,3,65,social,high,0,sunny,Shopping & cafe day,shopping|food|social,indoor,3.3,25,21.666666666666668,80.89831834229739,0.0,1.0,0.75,1,0.8034777648278381,0.911,1
+877,Qabala,Azerbaijan,10,70,relaxation,high,0,sunny,Cooking class,food|social|culture,indoor,3.6,35,7.0,323.9541459546878,0.0,0.2,0.75,1,0.216079963396397,0.469,0
+878,Baku,Azerbaijan,5,45,food,low,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.3,18,9.0,85.01110105119815,0.0,0.2,0.45,1,0.5293426322392724,0.465,0
+879,Baku,Azerbaijan,4,45,relaxation,medium,1,mild,Spa & wellness,relaxation,indoor,3.4,50,11.25,191.69437362263977,0.0,1.0,0.9,1,0.23474867388953632,0.838,1
+880,Shaki,Azerbaijan,3,145,food,medium,1,cloudy,Camping weekend,nature|adventure|relaxation,outdoor,28.8,55,48.333333333333336,167.1775881018466,0.0,0.2,0.75,1,0.8673411409169527,0.586,0
+881,Baku,Azerbaijan,3,110,food,medium,1,mild,Concert,music|social,indoor,3.8,30,36.666666666666664,90.35821874918761,19.641781250812386,0.2,0.9,1,1.0,0.64,0
+882,Qabala,Azerbaijan,1,50,food,low,0,sunny,Horse riding,nature|adventure|sports,outdoor,1.6,35,50.0,36.268829140658276,13.731170859341724,0.2,0.45,1,1.0,0.55,0
+883,Shaki,Azerbaijan,4,65,art,medium,1,mild,Concert,music|social,indoor,3.6,30,16.25,124.17149086551265,0.0,0.2,0.9,1,0.5234695947268607,0.554,0
+884,Sumqayit,Azerbaijan,6,90,nature,medium,1,sunny,Spa & wellness,relaxation,indoor,3.0,50,15.0,300.1151906973209,0.0,0.2,0.9,1,0.29988485351535865,0.514,0
+885,Lankaran,Azerbaijan,2,35,social,high,0,sunny,Board game cafe,social|relaxation,indoor,1.9,12,17.5,24.763270461356996,10.236729538643004,1.0,0.75,1,1.0,0.946,1
+886,Mingachevir,Azerbaijan,4,60,history,medium,0,mild,Art workshop,art|culture|social,indoor,2.0,25,15.0,99.74991051924505,0.0,0.2,0.9,1,0.6015042989780329,0.568,0
+887,Baku,Azerbaijan,5,35,nature,medium,1,mild,Art workshop,art|culture|social,indoor,3.0,25,7.0,125.27371779149155,0.0,0.2,0.9,1,0.27938821180556644,0.51,0
+888,Shaki,Azerbaijan,2,85,culture,high,1,sunny,Shopping & cafe day,shopping|food|social,indoor,4.1,25,42.5,52.4719380158073,32.5280619841927,0.2,0.75,1,1.0,0.61,0
+889,Baku,Azerbaijan,2,130,music,low,1,mild,Photography walk,art|nature|culture,outdoor,2.3,10,65.0,21.582083749243672,108.41791625075632,0.2,0.45,1,1.0,0.55,0
+890,Ganja,Azerbaijan,7,60,culture,low,0,mild,Cycling tour,sports|nature|adventure,outdoor,3.4,18,8.571428571428571,117.51225767587378,0.0,0.2,0.45,1,0.510585033311963,0.462,0
+891,Qabala,Azerbaijan,7,50,social,low,1,mild,Restaurant food tour,food|social,indoor,3.4,45,7.142857142857143,318.0539854759294,0.0,1.0,1.0,1,0.15720601622136895,0.844,1
+892,Baku,Azerbaijan,7,85,adventure,high,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.0,18,12.142857142857142,124.1800505715659,0.0,1.0,1.0,1,0.6844899773254147,0.939,1
+893,Quba,Azerbaijan,6,80,adventure,medium,0,mild,Historical site visit,history|culture|nature,outdoor,1.5,10,13.333333333333334,57.272268833749195,22.727731166250805,0.55,0.75,1,1.0,0.757,1
+894,Mingachevir,Azerbaijan,2,145,sports,low,0,sunny,Board game cafe,social|relaxation,indoor,3.0,12,72.5,22.33398824250903,122.66601175749096,0.2,1.0,1,1.0,0.66,0
+895,Lankaran,Azerbaijan,2,115,food,high,0,mild,Cooking class,food|social|culture,indoor,3.2,35,57.5,71.01531373875787,43.98468626124213,1.0,0.75,1,1.0,0.946,1
+896,Sumqayit,Azerbaijan,4,215,food,high,1,sunny,Historical site visit,history|culture|nature,outdoor,1.7,10,53.75,39.330234471659026,175.66976552834097,0.2,1.0,1,1.0,0.66,0
+897,Ganja,Azerbaijan,4,45,food,high,1,windy,Concert,music|social,indoor,3.1,30,11.25,117.71239457574036,0.0,0.2,0.75,1,0.38228769504001037,0.499,0
+898,Quba,Azerbaijan,3,55,history,high,1,sunny,Historical site visit,history|culture|nature,outdoor,2.3,10,18.333333333333332,29.087795981780385,25.912204018219615,1.0,1.0,1,1.0,0.996,1
+899,Mingachevir,Azerbaijan,3,130,nature,high,1,mild,Museum visit,culture|history|art,indoor,1.9,12,43.333333333333336,33.22785625897593,96.77214374102407,0.2,0.75,1,1.0,0.61,0
+900,Sumqayit,Azerbaijan,2,85,nature,medium,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.5,55,42.5,114.64217058032877,0.0,1.0,0.75,1,0.7414374620588786,0.879,1
+901,Ganja,Azerbaijan,10,110,sports,low,1,mild,Cycling tour,sports|nature|adventure,outdoor,2.4,18,11.0,192.5633474891334,0.0,1.0,0.45,1,0.5712405887948507,0.809,1
+902,Lankaran,Azerbaijan,2,75,relaxation,medium,0,sunny,Spa & wellness,relaxation,indoor,3.0,50,37.5,99.34816297774556,0.0,1.0,0.9,1,0.754920853612566,0.932,1
+903,Lankaran,Azerbaijan,8,120,social,low,1,mild,Photography walk,art|nature|culture,outdoor,3.2,10,15.0,74.76579449245321,45.23420550754679,0.2,0.45,1,1.0,0.55,0
+904,Ganja,Azerbaijan,7,75,relaxation,high,1,sunny,Mountain picnic,nature|relaxation|social,outdoor,3.6,20,10.714285714285714,146.6147576796399,0.0,1.0,1.0,1,0.5115446847709458,0.908,1
+905,Baku,Azerbaijan,3,105,relaxation,medium,0,sunny,Beach day,nature|relaxation|social,outdoor,4.5,10,35.0,28.891706644836013,76.108293355164,1.0,0.75,1,1.0,0.946,1
+906,Shaki,Azerbaijan,3,80,culture,medium,0,sunny,City walking tour,culture|history|social,outdoor,2.4,8,26.666666666666668,23.61838716947236,56.381612830527644,1.0,0.75,1,1.0,0.946,1
+907,Quba,Azerbaijan,3,90,adventure,low,0,sunny,Cooking class,food|social|culture,indoor,2.3,35,30.0,107.21513684086064,0.0,0.2,1.0,1,0.8394337091933851,0.631,0
+908,Lankaran,Azerbaijan,5,90,social,medium,0,mild,Escape room,social|adventure,indoor,1.7,18,18.0,95.34710849578913,0.0,1.0,0.9,1,0.9439195526729027,0.966,1
+909,Quba,Azerbaijan,8,45,history,medium,0,sunny,Art workshop,art|culture|social,indoor,2.9,25,5.625,203.87778024147227,0.0,0.2,0.9,1,0.22072047256303323,0.5,0
+910,Sumqayit,Azerbaijan,4,95,sports,medium,0,rainy,Restaurant food tour,food|social,indoor,3.7,45,23.75,176.68244443570273,0.0,0.2,0.9,1,0.5376878291638751,0.557,0
+911,Sumqayit,Azerbaijan,1,140,food,low,0,cloudy,Museum visit,culture|history|art,indoor,2.1,12,140.0,12.551115188338816,127.44888481166119,0.2,1.0,1,1.0,0.66,0
+912,Baku,Azerbaijan,7,65,culture,medium,0,sunny,Bowling,sports|social,indoor,2.0,15,9.285714285714286,97.20775564124129,0.0,0.2,0.9,1,0.6686709262159237,0.58,0
+913,Ganja,Azerbaijan,11,20,culture,low,1,mild,Cycling tour,sports|nature|adventure,outdoor,2.5,18,1.8181818181818181,190.15998421560474,0.0,0.2,0.45,1,0.10517459854920821,0.389,0
+914,Quba,Azerbaijan,5,35,art,low,1,mild,Mountain picnic,nature|relaxation|social,outdoor,3.4,20,7.0,107.77043560956837,0.0,0.2,0.45,1,0.324764392034178,0.428,0
+915,Mingachevir,Azerbaijan,4,80,food,medium,0,sunny,City walking tour,culture|history|social,outdoor,2.5,8,20.0,32.473463563115935,47.526536436884065,0.2,0.75,1,1.0,0.61,0
+916,Mingachevir,Azerbaijan,3,25,history,medium,0,mild,Board game cafe,social|relaxation,indoor,2.7,12,8.333333333333334,37.58891137102607,0.0,0.2,0.9,1,0.6650897588715555,0.58,0
+917,Baku,Azerbaijan,3,55,relaxation,medium,0,sunny,Escape room,social|adventure,indoor,1.8,18,18.333333333333332,53.90419948848759,1.095800511512408,0.2,0.9,1,1.0,0.64,0
+918,Quba,Azerbaijan,5,160,adventure,low,1,mild,Museum visit,culture|history|art,indoor,2.4,12,32.0,63.28702542439436,96.71297457560564,0.2,1.0,1,1.0,0.66,0
+919,Shaki,Azerbaijan,3,35,food,medium,1,mild,Escape room,social|adventure,indoor,2.4,18,11.666666666666666,53.446260735039075,0.0,0.2,0.9,1,0.6548633995839899,0.578,0
+920,Lankaran,Azerbaijan,2,260,history,medium,0,rainy,Horse riding,nature|adventure|sports,outdoor,2.5,35,130.0,72.31168758114607,187.6883124188539,0.2,0.75,1,1.0,0.61,0
+921,Quba,Azerbaijan,3,120,food,high,1,sunny,Escape room,social|adventure,indoor,1.9,18,40.0,56.34873290848917,63.65126709151083,0.2,0.75,1,1.0,0.61,0
+922,Sumqayit,Azerbaijan,1,50,nature,medium,0,cloudy,Kayaking,adventure|sports|nature,outdoor,2.4,40,50.0,38.046821308047015,11.953178691952985,1.0,0.75,1,1.0,0.946,1
+923,Lankaran,Azerbaijan,1,55,sports,high,1,mild,Spa & wellness,relaxation,indoor,3.7,50,55.0,53.49004893261999,1.5099510673800083,0.2,0.75,1,1.0,0.61,0
+924,Lankaran,Azerbaijan,6,220,shopping,high,1,sunny,Horse riding,nature|adventure|sports,outdoor,1.9,35,36.666666666666664,200.9115964030251,19.0884035969749,0.2,1.0,1,1.0,0.66,0
+925,Baku,Azerbaijan,2,80,food,high,0,sunny,City walking tour,culture|history|social,outdoor,2.1,8,40.0,15.662895205377614,64.33710479462239,0.2,1.0,1,1.0,0.66,0
+926,Shaki,Azerbaijan,8,80,sports,medium,0,mild,Beach day,nature|relaxation|social,outdoor,4.1,10,10.0,86.19117878050311,0.0,0.55,0.75,1,0.928169229518606,0.744,1
+927,Shaki,Azerbaijan,7,90,history,high,0,cloudy,Restaurant food tour,food|social,indoor,2.6,45,12.857142857142858,321.1322827417296,0.0,0.2,0.75,1,0.2802583385002822,0.48,0
+928,Qabala,Azerbaijan,6,90,social,low,0,sunny,Concert,music|social,indoor,3.6,30,15.0,182.5177382197874,0.0,1.0,1.0,1,0.4931027574515647,0.905,1
+929,Baku,Azerbaijan,9,65,adventure,low,0,cloudy,Historical site visit,history|culture|nature,outdoor,2.2,10,7.222222222222222,97.11882732032811,0.0,0.55,0.45,1,0.6692832048477045,0.637,0
+930,Ganja,Azerbaijan,5,75,art,low,1,mild,Kayaking,adventure|sports|nature,outdoor,3.5,40,15.0,206.74134472869014,0.0,0.2,0.45,1,0.3627721397402327,0.435,0
+931,Quba,Azerbaijan,4,35,culture,medium,0,cloudy,Photography walk,art|nature|culture,outdoor,3.3,10,8.75,38.30747174072012,0.0,1.0,0.75,1,0.9136598791194999,0.93,1
+932,Sumqayit,Azerbaijan,1,40,culture,low,1,sunny,Spa & wellness,relaxation,indoor,3.3,50,40.0,50.75722560826823,0.0,0.2,1.0,1,0.7880651379314967,0.622,0
+933,Lankaran,Azerbaijan,8,115,culture,low,0,sunny,Historical site visit,history|culture|nature,outdoor,2.4,10,14.375,79.57697698689006,35.42302301310994,1.0,0.45,1,1.0,0.886,1
+934,Lankaran,Azerbaijan,10,50,culture,low,0,sunny,Beach day,nature|relaxation|social,outdoor,3.5,10,5.0,99.6516475360217,0.0,0.2,0.45,1,0.5017478510019234,0.46,0
+935,Baku,Azerbaijan,2,145,art,medium,0,mild,Kayaking,adventure|sports|nature,outdoor,2.8,40,72.5,82.34718074834822,62.65281925165178,0.2,0.75,1,1.0,0.61,0
+936,Qabala,Azerbaijan,7,75,music,medium,1,mild,Restaurant food tour,food|social,indoor,3.5,45,10.714285714285714,326.653141381822,0.0,0.2,0.9,1,0.2296013431333671,0.501,0
+937,Lankaran,Azerbaijan,6,50,music,high,0,sunny,Museum visit,culture|history|art,indoor,2.4,12,8.333333333333334,74.05086841400534,0.0,0.2,0.75,1,0.6752115278440601,0.552,0
+938,Sumqayit,Azerbaijan,4,120,shopping,high,0,cloudy,Escape room,social|adventure,indoor,1.7,18,30.0,73.34085160765675,46.659148392343255,0.2,0.75,1,1.0,0.61,0
+939,Sumqayit,Azerbaijan,8,65,adventure,low,1,sunny,Escape room,social|adventure,indoor,1.9,18,8.125,153.71474094409703,0.0,1.0,1.0,1,0.4228612012145224,0.892,1
+940,Shaki,Azerbaijan,2,65,art,medium,0,rainy,Restaurant food tour,food|social,indoor,2.1,45,32.5,93.90503686151304,0.0,0.2,0.9,1,0.6921886426162539,0.585,0
+941,Lankaran,Azerbaijan,9,45,art,medium,1,sunny,Cooking class,food|social|culture,indoor,3.8,35,5.0,320.9687715395911,0.0,0.2,0.9,1,0.14020055528813122,0.485,0
+942,Shaki,Azerbaijan,2,30,music,high,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.6,55,15.0,103.46360742478866,0.0,0.2,1.0,1,0.2899570268880104,0.512,0
+943,Quba,Azerbaijan,2,85,relaxation,medium,0,mild,Board game cafe,social|relaxation,indoor,1.8,12,42.5,24.025084134604924,60.974915865395076,1.0,0.9,1,1.0,0.976,1
+944,Shaki,Azerbaijan,3,25,nature,low,0,mild,Bowling,sports|social,indoor,2.2,15,8.333333333333334,43.572095622533375,0.0,0.55,1.0,1,0.5737617078732199,0.73,1
+945,Quba,Azerbaijan,6,30,relaxation,medium,1,sunny,Concert,music|social,indoor,3.3,30,5.0,177.062512480937,0.0,0.2,0.9,1,0.16943168590375604,0.49,0
+946,Baku,Azerbaijan,2,35,sports,medium,0,mild,Board game cafe,social|relaxation,indoor,2.1,12,17.5,22.777464871699294,12.222535128300706,0.2,0.9,1,1.0,0.64,0
+947,Quba,Azerbaijan,5,35,social,high,0,cloudy,Beach day,nature|relaxation|social,outdoor,3.7,10,7.0,48.149111988642304,0.0,1.0,1.0,1,0.726908525504188,0.947,1
+948,Mingachevir,Azerbaijan,6,85,sports,low,0,mild,Historical site visit,history|culture|nature,outdoor,1.7,10,14.166666666666666,64.40382167458723,20.596178325412765,0.55,0.45,1,1.0,0.697,1
+949,Ganja,Azerbaijan,2,85,food,medium,1,rainy,Shopping & cafe day,shopping|food|social,indoor,3.4,25,42.5,53.50255079676901,31.497449203230993,1.0,0.9,1,1.0,0.976,1
+950,Qabala,Azerbaijan,2,160,culture,high,0,cloudy,Board game cafe,social|relaxation,indoor,2.8,12,80.0,23.040687791012267,136.95931220898774,0.2,0.75,1,1.0,0.61,0
+951,Lankaran,Azerbaijan,5,40,relaxation,medium,1,sunny,Cooking class,food|social|culture,indoor,3.1,35,8.0,163.99858874098686,0.0,0.2,0.9,1,0.24390453788095995,0.504,0
+952,Qabala,Azerbaijan,3,60,shopping,low,0,mild,Escape room,social|adventure,indoor,1.7,18,20.0,54.43146273610999,5.568537263890008,0.2,1.0,1,1.0,0.66,0
+953,Ganja,Azerbaijan,1,60,art,high,1,rainy,Cycling tour,sports|nature|adventure,outdoor,2.8,18,60.0,16.76270419088802,43.237295809111984,0.2,1.0,1,1.0,0.66,0
+954,Qabala,Azerbaijan,3,50,shopping,low,0,mild,Board game cafe,social|relaxation,indoor,2.9,12,16.666666666666668,34.54676149638853,15.453238503611473,0.2,1.0,1,1.0,0.66,0
+955,Quba,Azerbaijan,7,50,relaxation,medium,1,sunny,Museum visit,culture|history|art,indoor,2.0,12,7.142857142857143,83.0188291972023,0.0,0.2,0.9,1,0.6022730082260059,0.568,0
+956,Lankaran,Azerbaijan,8,110,relaxation,medium,0,mild,Horse riding,nature|adventure|sports,outdoor,2.6,35,13.75,275.65204944957014,0.0,0.2,0.75,1,0.39905380794248085,0.502,0
+957,Lankaran,Azerbaijan,3,140,social,medium,0,sunny,Beach day,nature|relaxation|social,outdoor,4.7,10,46.666666666666664,30.545306849961108,109.45469315003889,1.0,0.75,1,1.0,0.946,1
+958,Lankaran,Azerbaijan,4,100,adventure,medium,1,sunny,Horse riding,nature|adventure|sports,outdoor,2.3,35,25.0,136.75349482995497,0.0,1.0,0.75,1,0.7312427380692844,0.898,1
+959,Sumqayit,Azerbaijan,1,80,nature,high,0,mild,Camping weekend,nature|adventure|relaxation,outdoor,28.8,55,80.0,54.549960181527574,25.450039818472426,1.0,1.0,1,1.0,0.976,1
+960,Lankaran,Azerbaijan,5,55,history,low,0,cloudy,Photography walk,art|nature|culture,outdoor,2.8,10,11.0,49.190350273356366,5.809649726643634,0.2,0.45,1,1.0,0.55,0
+961,Baku,Azerbaijan,5,50,adventure,low,0,cloudy,Art workshop,art|culture|social,indoor,3.1,25,10.0,117.24250451518805,0.0,0.2,1.0,1,0.4264664952932902,0.557,0
+962,Qabala,Azerbaijan,3,105,relaxation,medium,1,sunny,Historical site visit,history|culture|nature,outdoor,2.7,10,35.0,32.274994473104044,72.72500552689596,0.2,0.75,1,1.0,0.61,0
+963,Sumqayit,Azerbaijan,6,95,adventure,low,0,mild,Cycling tour,sports|nature|adventure,outdoor,2.6,18,15.833333333333334,106.60584626704414,0.0,1.0,0.45,1,0.8911331163023473,0.866,1
+964,Ganja,Azerbaijan,5,45,culture,medium,0,mild,Art workshop,art|culture|social,indoor,2.2,25,9.0,123.8475497503197,0.0,1.0,0.9,1,0.3633499418496476,0.861,1
+965,Shaki,Azerbaijan,10,50,sports,high,1,mild,Historical site visit,history|culture|nature,outdoor,2.3,10,5.0,100.6089713588173,0.0,0.55,1.0,1,0.496973573277847,0.716,1
+966,Qabala,Azerbaijan,2,225,nature,medium,0,sunny,Concert,music|social,indoor,2.2,30,112.5,59.78474819752651,165.2152518024735,0.2,0.9,1,1.0,0.64,0
+967,Quba,Azerbaijan,5,140,culture,high,0,sunny,Beach day,nature|relaxation|social,outdoor,3.1,10,28.0,47.71711772461409,92.2828822753859,0.2,1.0,1,1.0,0.66,0
+968,Qabala,Azerbaijan,3,25,culture,low,0,sunny,Camping weekend,nature|adventure|relaxation,outdoor,29.0,55,8.333333333333334,154.3488410544675,0.0,0.2,0.45,1,0.16197076589112747,0.379,0
+969,Qabala,Azerbaijan,4,165,relaxation,high,1,mild,Art workshop,art|culture|social,indoor,3.1,25,41.25,95.11893504944248,69.88106495055752,0.2,0.75,1,1.0,0.61,0
+970,Qabala,Azerbaijan,3,70,music,high,0,mild,Bowling,sports|social,indoor,1.6,15,23.333333333333332,41.79219722549244,28.207802774507563,0.2,0.75,1,1.0,0.61,0
+971,Lankaran,Azerbaijan,6,95,music,medium,1,sunny,Camping weekend,nature|adventure|relaxation,outdoor,28.9,55,15.833333333333334,304.4103628868426,0.0,0.2,0.75,1,0.3120787318114857,0.486,0
+972,Shaki,Azerbaijan,1,55,history,medium,1,sunny,Art workshop,art|culture|social,indoor,1.6,25,55.0,26.412514992002723,28.587485007997277,0.2,0.9,1,1.0,0.64,0
+973,Baku,Azerbaijan,6,65,shopping,high,0,mild,Historical site visit,history|culture|nature,outdoor,2.5,10,10.833333333333334,59.43164659029472,5.568353409705281,0.2,1.0,1,1.0,0.66,0
+974,Sumqayit,Azerbaijan,2,75,food,low,1,mild,Art workshop,art|culture|social,indoor,2.7,25,37.5,52.78664829061539,22.21335170938461,0.2,1.0,1,1.0,0.66,0
+975,Ganja,Azerbaijan,4,170,culture,medium,1,sunny,Restaurant food tour,food|social,indoor,2.1,45,42.5,183.996581963432,0.0,0.2,0.9,1,0.9239302066697428,0.626,0
+976,Lankaran,Azerbaijan,2,210,shopping,medium,0,mild,Cooking class,food|social|culture,indoor,3.7,35,105.0,67.4975666908053,142.5024333091947,0.2,0.9,1,1.0,0.64,0
+977,Shaki,Azerbaijan,6,150,culture,medium,0,windy,City walking tour,culture|history|social,outdoor,2.2,8,25.0,50.04172129125172,99.95827870874828,1.0,0.75,1,1.0,0.946,1
+978,Baku,Azerbaijan,8,20,relaxation,low,0,windy,Forest hiking,nature|adventure|sports,outdoor,4.0,15,2.5,121.87709373570252,0.0,0.2,0.45,1,0.16409974497235016,0.4,1
+979,Lankaran,Azerbaijan,8,75,culture,medium,1,rainy,Camping weekend,nature|adventure|relaxation,outdoor,28.7,55,9.375,439.7479414224665,0.0,0.2,0.75,1,0.17055224808419828,0.461,0
+980,Shaki,Azerbaijan,4,120,relaxation,high,1,cloudy,Museum visit,culture|history|art,indoor,2.3,12,30.0,49.22627015345462,70.77372984654538,0.2,0.75,1,1.0,0.61,0
+981,Lankaran,Azerbaijan,6,75,nature,low,0,mild,Bowling,sports|social,indoor,2.4,15,12.5,93.72594206920553,0.0,0.55,1.0,1,0.8002053470385111,0.771,1
+982,Sumqayit,Azerbaijan,7,35,nature,high,0,cloudy,Mountain picnic,nature|relaxation|social,outdoor,3.7,20,5.0,143.80055223321514,0.0,1.0,1.0,1,0.2433926675277098,0.86,1
+983,Ganja,Azerbaijan,8,15,history,medium,1,mild,Historical site visit,history|culture|nature,outdoor,2.5,10,1.875,82.28478628847549,0.0,1.0,0.75,1,0.18229372252864254,0.799,1
+984,Qabala,Azerbaijan,3,80,food,medium,0,sunny,Horse riding,nature|adventure|sports,outdoor,2.4,35,26.666666666666668,105.49751610069673,0.0,0.2,0.75,1,0.7583116926055443,0.566,0
+985,Quba,Azerbaijan,7,105,nature,high,0,mild,Board game cafe,social|relaxation,indoor,2.3,12,15.0,80.985548387158,24.014451612841995,0.2,0.75,1,1.0,0.61,0
+986,Baku,Azerbaijan,1,50,music,low,1,cloudy,Shopping & cafe day,shopping|food|social,indoor,4.0,25,50.0,23.232381909148312,26.767618090851688,0.2,1.0,1,1.0,0.66,0
+987,Baku,Azerbaijan,9,35,culture,medium,0,rainy,Kayaking,adventure|sports|nature,outdoor,3.8,40,3.888888888888889,381.8833747490841,0.0,0.2,0.75,1,0.09165101786113809,0.446,0
+988,Qabala,Azerbaijan,5,130,culture,medium,0,rainy,Concert,music|social,indoor,2.1,30,26.0,147.65284637878284,0.0,0.2,0.9,1,0.8804435755102417,0.618,0
+989,Quba,Azerbaijan,8,55,history,medium,0,cloudy,Beach day,nature|relaxation|social,outdoor,3.8,10,6.875,85.59464144968103,0.0,0.2,0.75,1,0.6425635888939746,0.546,0
+990,Sumqayit,Azerbaijan,3,65,relaxation,medium,1,sunny,Cycling tour,sports|nature|adventure,outdoor,2.1,18,21.666666666666668,50.90187442358339,14.098125576416606,0.2,0.75,1,1.0,0.61,0
+991,Mingachevir,Azerbaijan,2,70,social,high,1,mild,Escape room,social|adventure,indoor,2.0,18,35.0,35.596806992100504,34.403193007899496,1.0,0.75,1,1.0,0.946,1
+992,Ganja,Azerbaijan,7,25,culture,low,1,sunny,Shopping & cafe day,shopping|food|social,indoor,5.0,25,3.5714285714285716,185.59306772042527,0.0,0.2,1.0,1,0.1347033071173738,0.504,0
+993,Qabala,Azerbaijan,1,55,relaxation,low,0,sunny,Cooking class,food|social|culture,indoor,2.9,35,55.0,34.00812910430671,20.99187089569329,0.2,1.0,1,1.0,0.66,0
+994,Qabala,Azerbaijan,7,85,nature,low,1,sunny,Restaurant food tour,food|social,indoor,2.7,45,12.142857142857142,327.15147723156656,0.0,0.2,1.0,1,0.25981848139366565,0.527,0
+995,Sumqayit,Azerbaijan,4,180,culture,medium,0,mild,Forest hiking,nature|adventure|sports,outdoor,5.7,15,45.0,63.08885621241993,116.91114378758007,0.2,0.75,1,1.0,0.59,0
+996,Quba,Azerbaijan,5,50,relaxation,low,1,sunny,Cooking class,food|social|culture,indoor,3.8,35,10.0,178.0026064885672,0.0,0.2,1.0,1,0.28089476320792756,0.531,1
+997,Baku,Azerbaijan,5,295,nature,low,1,mild,City walking tour,culture|history|social,outdoor,1.5,8,59.0,37.412392010859776,257.5876079891402,0.2,0.45,1,1.0,0.55,0
+998,Sumqayit,Azerbaijan,3,80,social,medium,1,sunny,Spa & wellness,relaxation,indoor,3.0,50,26.666666666666668,147.7554947850284,0.0,0.2,0.9,1,0.5414350249132404,0.557,0
+999,Lankaran,Azerbaijan,3,25,music,medium,0,sunny,Forest hiking,nature|adventure|sports,outdoor,4.9,15,8.333333333333334,45.50223460766339,0.0,0.2,0.75,1,0.5494235660195368,0.529,1
+1000,Sumqayit,Azerbaijan,6,70,adventure,high,0,rainy,Photography walk,art|nature|culture,outdoor,3.3,10,11.666666666666666,58.18587923322427,11.81412076677573,0.55,1.0,1,1.0,0.807,1
